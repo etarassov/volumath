@@ -1,0 +1,16 @@
+{
+  "unit": "zemlyanye-2026-08-18-desyatichnaya-zapis",
+  "source": "mathcool",
+  "title": "Десятичная запись числа, groupe « Земляные элементали », 18 août 2026 (А. А. Пронина)",
+  "files": ["sources/originals/mathcool/mathcool-2026-08-18-desyatichnaya-zapis.pdf"],
+  "scope": "exemples 0 et 00, problèmes 1 à 8",
+  "id_block": ["41181", "41200"],
+  "status": "done",
+  "imported": ["41181", "41182", "41183", "41184", "41185", "41186", "41187", "41188"],
+  "skipped": [
+    {"ref": "problème 1", "reason": "dernier chiffre de x² quand x finit par 4 : en dessous du niveau 4e"},
+    {"ref": "exemple 00", "reason": "fusionné dans 41185, question b)"}
+  ],
+  "notes": "Feuille sans solutions : réponses établies à l'import et vérifiées par ordinateur (22, 4, 432, 1 2 4, 29 38 … 92, 1349). Exemple 0 = 41181. Tous en 4e. Sept d'entre eux sont intercalés avec la géométrie 41161–41168 dans la séance seances/group2/2026-12-05 (exercices pairs) ; 41183 en a été retiré pour que la feuille élève tienne en recto verso.",
+  "updated": "2026-12-04"
+}

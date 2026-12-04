@@ -1084,6 +1084,69 @@
     ]
   },
   {
+    "id": "41182",
+    "title": "Ajouter 4 à chacun des deux chiffres",
+    "grade": 8,
+    "theme": "algebra",
+    "difficulty": 2,
+    "duration_min": 10,
+    "tags": [
+      "ecriture-decimale",
+      "mise-en-equation"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41184"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Земляные элементали», листок «Десятичная запись числа» (А. А. Пронина)",
+      "reference": "mathcool-2026-08-18-desyatichnaya-zapis.pdf, задача 2",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-18-desyatichnaya-zapis.pdf"
+    },
+    "path": "grade-08/algebra/2/41182-add-four-to-both-digits.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41184",
+    "title": "Le 4 qui passe à la fin",
+    "grade": 8,
+    "theme": "algebra",
+    "difficulty": 2,
+    "duration_min": 15,
+    "tags": [
+      "ecriture-decimale",
+      "mise-en-equation"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41182",
+      "0181"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Земляные элементали», листок «Десятичная запись числа» (А. А. Пронина)",
+      "reference": "mathcool-2026-08-18-desyatichnaya-zapis.pdf, задача 4",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-18-desyatichnaya-zapis.pdf"
+    },
+    "path": "grade-08/algebra/2/41184-the-leading-four-moves-to-the-end.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
     "id": "4405",
     "title": "Deux remises de 15 % ou une remise de 30 %",
     "grade": 8,
@@ -1445,7 +1508,9 @@
       "chiffres"
     ],
     "adapted_from": null,
-    "see_also": [],
+    "see_also": [
+      "41184"
+    ],
     "same_as": [],
     "created": "2026-09-18",
     "source": {
@@ -1918,7 +1983,9 @@
       "mise-en-equation"
     ],
     "adapted_from": null,
-    "see_also": [],
+    "see_also": [
+      "41187"
+    ],
     "same_as": [],
     "created": "2026-09-19",
     "source": {
@@ -3213,6 +3280,69 @@
       "local_copy": "sources/originals/mathcool/mathcool-2026-08-17-delimost.pdf"
     },
     "path": "grade-08/arithmetic/1/41128-robinson-crusoe-busy-days.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41181",
+    "title": "Un nombre de trois chiffres moins son renversé",
+    "grade": 8,
+    "theme": "arithmetic",
+    "difficulty": 1,
+    "duration_min": 10,
+    "tags": [
+      "ecriture-decimale",
+      "divisibilite"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41183",
+      "41185",
+      "41187"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Земляные элементали», листок «Десятичная запись числа» (А. А. Пронина)",
+      "reference": "mathcool-2026-08-18-desyatichnaya-zapis.pdf, задача 0 (разобрана на доске)",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-18-desyatichnaya-zapis.pdf"
+    },
+    "path": "grade-08/arithmetic/1/41181-a-three-digit-number-minus-its-reverse.md",
+    "sections": [
+      "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41188",
+    "title": "Un nombre de quatre chiffres en quatre indices",
+    "grade": 8,
+    "theme": "arithmetic",
+    "difficulty": 1,
+    "duration_min": 10,
+    "tags": [
+      "ecriture-decimale",
+      "chiffres"
+    ],
+    "adapted_from": null,
+    "see_also": [],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Земляные элементали», листок «Десятичная запись числа» (А. А. Пронина)",
+      "reference": "mathcool-2026-08-18-desyatichnaya-zapis.pdf, задача 8",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-18-desyatichnaya-zapis.pdf"
+    },
+    "path": "grade-08/arithmetic/1/41188-a-four-digit-number-from-four-clues.md",
     "sections": [
       "Hints",
       "Solution",
@@ -4809,6 +4939,100 @@
       "local_copy": "sources/originals/mathcool/mathcool-2026-08-17-delimost.pdf"
     },
     "path": "grade-08/arithmetic/2/41131-numbered-chessboard-and-chess-pieces.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41185",
+    "title": "Deux chiffres de somme 7 ou 13",
+    "grade": 8,
+    "theme": "arithmetic",
+    "difficulty": 2,
+    "duration_min": 15,
+    "tags": [
+      "ecriture-decimale",
+      "divisibilite"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41181"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Земляные элементали», листок «Десятичная запись числа» (А. А. Пронина)",
+      "reference": "mathcool-2026-08-18-desyatichnaya-zapis.pdf, задачи 00 (разобрана на доске) и 5",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-18-desyatichnaya-zapis.pdf"
+    },
+    "path": "grade-08/arithmetic/2/41185-digits-adding-up-to-seven-or-thirteen.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41186",
+    "title": "Tous les nombres de deux chiffres avec trois chiffres donnés",
+    "grade": 8,
+    "theme": "arithmetic",
+    "difficulty": 2,
+    "duration_min": 15,
+    "tags": [
+      "ecriture-decimale",
+      "somme"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "7401"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Земляные элементали», листок «Десятичная запись числа» (А. А. Пронина)",
+      "reference": "mathcool-2026-08-18-desyatichnaya-zapis.pdf, задача 6",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-18-desyatichnaya-zapis.pdf"
+    },
+    "path": "grade-08/arithmetic/2/41186-all-two-digit-numbers-from-three-digits.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41187",
+    "title": "Un nombre plus son renversé donne un carré",
+    "grade": 8,
+    "theme": "arithmetic",
+    "difficulty": 2,
+    "duration_min": 10,
+    "tags": [
+      "ecriture-decimale",
+      "carre-parfait"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41181",
+      "4821"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Земляные элементали», листок «Десятичная запись числа» (А. А. Пронина)",
+      "reference": "mathcool-2026-08-18-desyatichnaya-zapis.pdf, задача 7",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-18-desyatichnaya-zapis.pdf"
+    },
+    "path": "grade-08/arithmetic/2/41187-a-number-plus-its-reverse-is-a-square.md",
     "sections": [
       "Hints",
       "Solution",
@@ -7271,6 +7495,38 @@
     ]
   },
   {
+    "id": "41183",
+    "title": "Un chiffre barré après avoir retranché la somme des chiffres",
+    "grade": 8,
+    "theme": "arithmetic",
+    "difficulty": 3,
+    "duration_min": 15,
+    "tags": [
+      "somme-des-chiffres",
+      "criteres-de-divisibilite",
+      "restes"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41181"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Земляные элементали», листок «Десятичная запись числа» (А. А. Пронина)",
+      "reference": "mathcool-2026-08-18-desyatichnaya-zapis.pdf, задача 3",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-18-desyatichnaya-zapis.pdf"
+    },
+    "path": "grade-08/arithmetic/3/41183-a-digit-crossed-out-after-subtracting-the-digit-sum.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
     "id": "4409",
     "title": "La croix de cinq nombres",
     "grade": 8,
@@ -7602,7 +7858,9 @@
       "algebre-litterale"
     ],
     "adapted_from": null,
-    "see_also": [],
+    "see_also": [
+      "41186"
+    ],
     "same_as": [],
     "created": "2026-09-20",
     "source": {
@@ -15131,6 +15389,39 @@
     ]
   },
   {
+    "id": "41162",
+    "title": "Un cercle de diamètre [AC] et une bissectrice",
+    "grade": 8,
+    "theme": "geometry",
+    "difficulty": 2,
+    "duration_min": 10,
+    "tags": [
+      "cercle-de-diametre",
+      "bissectrice",
+      "triangle-isocele",
+      "cas-d-egalite"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41168"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Маги и Джинны», листок «Углы в окружности» (К. Т. Гадахабадзе)",
+      "reference": "mathcool-2026-08-10-ugly-v-okruzhnosti.pdf, задача 2",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-10-ugly-v-okruzhnosti.pdf"
+    },
+    "path": "grade-08/geometry/2/41162-a-circle-on-ac-and-a-bisector.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
     "id": "4210",
     "title": "Sept et trois dans un triangle isocèle",
     "grade": 8,
@@ -18133,6 +18424,71 @@
     ]
   },
   {
+    "id": "41141",
+    "title": "La course du collège",
+    "grade": 8,
+    "theme": "logic-reasoning",
+    "difficulty": 1,
+    "duration_min": 10,
+    "tags": [
+      "negation",
+      "logique",
+      "quantificateurs"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41142"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, feuille « Construire des négations » (A. A. Pronina), adaptation française",
+      "reference": "Fiche élève « Construire des négations », exercice 0 ; corrigé dans le guide de l'animateur",
+      "url": "",
+      "original_language": "fr",
+      "local_copy": "seances/group1/2026-12-05/eleves.pdf"
+    },
+    "path": "grade-08/logic-reasoning/1/41141-the-school-cross-country-race.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41142",
+    "title": "Nier sans tricher",
+    "grade": 8,
+    "theme": "logic-reasoning",
+    "difficulty": 1,
+    "duration_min": 10,
+    "tags": [
+      "negation",
+      "logique",
+      "inegalite"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41141"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, feuille « Construire des négations » (A. A. Pronina), adaptation française",
+      "reference": "Fiche élève « Construire des négations », exercice 1 ; corrigé dans le guide de l'animateur",
+      "url": "",
+      "original_language": "fr",
+      "local_copy": "seances/group1/2026-12-05/eleves.pdf"
+    },
+    "path": "grade-08/logic-reasoning/1/41142-negate-without-cheating.md",
+    "sections": [
+      "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
     "id": "0180",
     "title": "Une démonstration qui prouve que 2 + 2 = 5",
     "grade": 8,
@@ -18564,6 +18920,210 @@
     "path": "grade-08/logic-reasoning/2/3805-three-liars-and-their-stones.md",
     "sections": [
       "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41143",
+    "title": "Téléphone sans fil",
+    "grade": 8,
+    "theme": "logic-reasoning",
+    "difficulty": 2,
+    "duration_min": 10,
+    "tags": [
+      "quantificateurs",
+      "logique",
+      "contre-exemple"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41144",
+      "41149"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, feuille « Construire des négations » (A. A. Pronina), adaptation française",
+      "reference": "Fiche élève « Construire des négations », exercice 2 ; corrigé dans le guide de l'animateur",
+      "url": "",
+      "original_language": "fr",
+      "local_copy": "seances/group1/2026-12-05/eleves.pdf"
+    },
+    "path": "grade-08/logic-reasoning/2/41143-broken-telephone.md",
+    "sections": [
+      "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41144",
+    "title": "Le professeur sévère",
+    "grade": 8,
+    "theme": "logic-reasoning",
+    "difficulty": 2,
+    "duration_min": 15,
+    "tags": [
+      "negation",
+      "quantificateurs",
+      "logique"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41143",
+      "41149"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, feuille « Construire des négations » (A. A. Pronina), adaptation française",
+      "reference": "Fiche élève « Construire des négations », exercice 3 (les notes russes 4 et 5 de l'original remplacées par 19 et 20). Le guide de l'animateur se trompe au d) : il répond « chaque très bonne note a été obtenue par au moins un élève », qui est la négation d'« il existe une très bonne note que personne n'a obtenue », pas de la phrase de l'énoncé. Corrigé ici.",
+      "url": "",
+      "original_language": "fr",
+      "local_copy": "seances/group1/2026-12-05/eleves.pdf"
+    },
+    "path": "grade-08/logic-reasoning/2/41144-the-strict-teacher.md",
+    "sections": [
+      "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41145",
+    "title": "Le filtre à nombres",
+    "grade": 8,
+    "theme": "logic-reasoning",
+    "difficulty": 2,
+    "duration_min": 15,
+    "tags": [
+      "negation",
+      "chiffres",
+      "denombrement"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41146",
+      "41147",
+      "41148"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, feuille « Construire des négations » (A. A. Pronina), adaptation française",
+      "reference": "Fiche élève « Construire des négations », exercice 4 ; corrigé dans le guide de l'animateur (réponse 11, vérifiée)",
+      "url": "",
+      "original_language": "fr",
+      "local_copy": "seances/group1/2026-12-05/eleves.pdf"
+    },
+    "path": "grade-08/logic-reasoning/2/41145-the-number-filter.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41146",
+    "title": "Le plus grand suspect",
+    "grade": 8,
+    "theme": "logic-reasoning",
+    "difficulty": 2,
+    "duration_min": 10,
+    "tags": [
+      "negation",
+      "chiffres",
+      "maximum"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41145",
+      "41147"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, feuille « Construire des négations » (A. A. Pronina), adaptation française",
+      "reference": "Fiche élève « Construire des négations », exercice 5 ; corrigé dans le guide de l'animateur (réponse 875, vérifiée)",
+      "url": "",
+      "original_language": "fr",
+      "local_copy": "seances/group1/2026-12-05/eleves.pdf"
+    },
+    "path": "grade-08/logic-reasoning/2/41146-the-largest-suspect.md",
+    "sections": [
+      "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41147",
+    "title": "Le plus petit suspect",
+    "grade": 8,
+    "theme": "logic-reasoning",
+    "difficulty": 2,
+    "duration_min": 10,
+    "tags": [
+      "negation",
+      "chiffres",
+      "minimum"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41145",
+      "41146",
+      "41148"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, feuille « Construire des négations » (A. A. Pronina), adaptation française",
+      "reference": "Fiche élève « Construire des négations », exercice 6 ; corrigé dans le guide de l'animateur (réponse 134, vérifiée par ordinateur pour toutes les façons de lire la phrase)",
+      "url": "",
+      "original_language": "fr",
+      "local_copy": "seances/group1/2026-12-05/eleves.pdf"
+    },
+    "path": "grade-08/logic-reasoning/2/41147-the-smallest-suspect.md",
+    "sections": [
+      "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41149",
+    "title": "Les exercices difficiles",
+    "grade": 8,
+    "theme": "logic-reasoning",
+    "difficulty": 2,
+    "duration_min": 15,
+    "tags": [
+      "negation",
+      "quantificateurs",
+      "contre-exemple"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41143",
+      "41144"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, feuille « Construire des négations » (A. A. Pronina), adaptation française",
+      "reference": "Fiche élève « Construire des négations », bonus 2 ; corrigé dans le guide de l'animateur",
+      "url": "",
+      "original_language": "fr",
+      "local_copy": "seances/group1/2026-12-05/eleves.pdf"
+    },
+    "path": "grade-08/logic-reasoning/2/41149-the-hard-exercises.md",
+    "sections": [
       "Hints",
       "Solution",
       "Statement"
@@ -19806,6 +20366,40 @@
     "path": "grade-08/logic-reasoning/3/4007-one-hundred-bags-one-weighing.md",
     "sections": [
       "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41148",
+    "title": "Le coffre-fort logique",
+    "grade": 8,
+    "theme": "logic-reasoning",
+    "difficulty": 3,
+    "duration_min": 15,
+    "tags": [
+      "negation",
+      "chiffres",
+      "somme-des-chiffres",
+      "minimum"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41145",
+      "41147"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, feuille « Construire des négations » (A. A. Pronina), adaptation française",
+      "reference": "Fiche élève « Construire des négations », bonus 1 ; corrigé dans le guide de l'animateur (réponse 137, vérifiée)",
+      "url": "",
+      "original_language": "fr",
+      "local_copy": "seances/group1/2026-12-05/eleves.pdf"
+    },
+    "path": "grade-08/logic-reasoning/3/41148-the-logical-safe.md",
+    "sections": [
       "Hints",
       "Solution",
       "Statement"
@@ -73526,6 +74120,38 @@
     ]
   },
   {
+    "id": "41161",
+    "title": "Deux angles inscrits sur papier quadrillé",
+    "grade": 10,
+    "theme": "geometry",
+    "difficulty": 1,
+    "duration_min": 10,
+    "tags": [
+      "angle-inscrit",
+      "quadrillage",
+      "cercle"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41163"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Маги и Джинны», листок «Углы в окружности» (К. Т. Гадахабадзе)",
+      "reference": "mathcool-2026-08-10-ugly-v-okruzhnosti.pdf, задача 1",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-10-ugly-v-okruzhnosti.pdf"
+    },
+    "path": "grade-10/geometry/1/41161-two-inscribed-angles-on-squared-paper.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
     "id": "10020",
     "title": "Deux centres de cercles et un carré",
     "grade": 10,
@@ -73814,6 +74440,139 @@
     "path": "grade-10/geometry/2/17804-centroid-and-a-sum-of-three-vectors.md",
     "sections": [
       "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41163",
+    "title": "Trois angles entre les diagonales d'un pentagone",
+    "grade": 10,
+    "theme": "geometry",
+    "difficulty": 2,
+    "duration_min": 15,
+    "tags": [
+      "angle-inscrit",
+      "pentagone",
+      "cercle"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41161",
+      "41165"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Маги и Джинны», листок «Углы в окружности» (К. Т. Гадахабадзе)",
+      "reference": "mathcool-2026-08-10-ugly-v-okruzhnosti.pdf, задача 3",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-10-ugly-v-okruzhnosti.pdf"
+    },
+    "path": "grade-10/geometry/2/41163-three-angles-between-the-diagonals-of-a-pentagon.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41164",
+    "title": "Un hexagone inscrit avec quatre côtés égaux",
+    "grade": 10,
+    "theme": "geometry",
+    "difficulty": 2,
+    "duration_min": 15,
+    "tags": [
+      "angle-inscrit",
+      "hexagone",
+      "arcs",
+      "corde"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41165"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Маги и Джинны», листок «Углы в окружности» (К. Т. Гадахабадзе)",
+      "reference": "mathcool-2026-08-10-ugly-v-okruzhnosti.pdf, задача 4",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-10-ugly-v-okruzhnosti.pdf"
+    },
+    "path": "grade-10/geometry/2/41164-an-inscribed-hexagon-with-four-equal-sides.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41165",
+    "title": "Un pentagone dont un côté est égal au rayon",
+    "grade": 10,
+    "theme": "geometry",
+    "difficulty": 2,
+    "duration_min": 15,
+    "tags": [
+      "angle-inscrit",
+      "pentagone",
+      "arcs",
+      "triangle-equilateral"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41163",
+      "41164"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Маги и Джинны», листок «Углы в окружности» (К. Т. Гадахабадзе)",
+      "reference": "mathcool-2026-08-10-ugly-v-okruzhnosti.pdf, задача 5",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-10-ugly-v-okruzhnosti.pdf"
+    },
+    "path": "grade-10/geometry/2/41165-a-pentagon-with-a-side-equal-to-the-radius.md",
+    "sections": [
+      "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41166",
+    "title": "Deux cordes perpendiculaires et un angle de 20°",
+    "grade": 10,
+    "theme": "geometry",
+    "difficulty": 2,
+    "duration_min": 15,
+    "tags": [
+      "angle-inscrit",
+      "perpendiculaire",
+      "somme-des-angles"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41167"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Маги и Джинны», листок «Углы в окружности» (К. Т. Гадахабадзе)",
+      "reference": "mathcool-2026-08-10-ugly-v-okruzhnosti.pdf, задача 6",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-10-ugly-v-okruzhnosti.pdf"
+    },
+    "path": "grade-10/geometry/2/41166-two-perpendicular-chords-and-an-angle-of-twenty-degrees.md",
+    "sections": [
       "Hints",
       "Solution",
       "Statement"
@@ -75735,6 +76494,76 @@
     ]
   },
   {
+    "id": "41167",
+    "title": "Les milieux de quatre arcs et deux cordes perpendiculaires",
+    "grade": 10,
+    "theme": "geometry",
+    "difficulty": 3,
+    "duration_min": 20,
+    "tags": [
+      "angle-inscrit",
+      "arcs",
+      "corde",
+      "perpendiculaire"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41166"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Маги и Джинны», листок «Углы в окружности» (К. Т. Гадахабадзе)",
+      "reference": "mathcool-2026-08-10-ugly-v-okruzhnosti.pdf, задача 7",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-10-ugly-v-okruzhnosti.pdf"
+    },
+    "path": "grade-10/geometry/3/41167-midpoints-of-four-arcs-and-two-perpendicular-chords.md",
+    "sections": [
+      "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41168",
+    "title": "Un cercle tangent et une corde parallèle",
+    "grade": 10,
+    "theme": "geometry",
+    "difficulty": 3,
+    "duration_min": 20,
+    "tags": [
+      "tangente",
+      "angle-inscrit",
+      "bissectrice",
+      "corde",
+      "paralleles",
+      "angle-tangentiel"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41162",
+      "7225"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Маги и Джинны», листок «Углы в окружности» (К. Т. Гадахабадзе)",
+      "reference": "mathcool-2026-08-10-ugly-v-okruzhnosti.pdf, задача 8",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-10-ugly-v-okruzhnosti.pdf"
+    },
+    "path": "grade-10/geometry/3/41168-a-tangent-circle-and-a-parallel-chord.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
     "id": "4815",
     "title": "Des angles qui se suivent régulièrement",
     "grade": 10,
@@ -76238,7 +77067,8 @@
     ],
     "adapted_from": null,
     "see_also": [
-      "7438"
+      "7438",
+      "41168"
     ],
     "same_as": [],
     "created": "2026-09-20",

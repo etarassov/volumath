@@ -7,7 +7,7 @@ difficulty: 3
 duration_min: 25
 tags: [angle-inscrit, bissectrice, triangle-isocele, cercle-circonscrit, pole-sud]
 adapted_from: null
-see_also: ["7438"]
+see_also: ["7438", "41168"]
 same_as: []
 created: 2026-09-20
 source:

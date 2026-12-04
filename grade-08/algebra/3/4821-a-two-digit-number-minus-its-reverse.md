@@ -7,7 +7,7 @@ difficulty: 3
 duration_min: 25
 tags: [chiffres, ecriture-decimale, multiples-de-9, mise-en-equation]
 adapted_from: null
-see_also: []
+see_also: ["41187"]
 same_as: []
 created: 2026-09-19
 source:

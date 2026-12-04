@@ -2,7 +2,7 @@
 
 Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 
-3942 exercice(s).
+3967 exercice(s).
 
 ## 4e
 
@@ -48,6 +48,8 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●○○○○ | 41125 | Divisible par 4 et par 6, donc par 24 ? | [md](grade-08/arithmetic/1/41125-divisible-by-four-and-six-so-by-twenty-four.md) |
 | ●○○○○ | 41127 | Le cow-boy Bill et le barman | [md](grade-08/arithmetic/1/41127-cowboy-bill-and-the-barman.md) |
 | ●○○○○ | 41128 | Les journées chargées de Robinson | [md](grade-08/arithmetic/1/41128-robinson-crusoe-busy-days.md) |
+| ●○○○○ | 41181 | Un nombre de trois chiffres moins son renversé | [md](grade-08/arithmetic/1/41181-a-three-digit-number-minus-its-reverse.md) |
+| ●○○○○ | 41188 | Un nombre de quatre chiffres en quatre indices | [md](grade-08/arithmetic/1/41188-a-four-digit-number-from-four-clues.md) |
 | ●●○○○ | 0102 | Les bonbons des trois amies | [md](grade-08/arithmetic/2/0102-candies-for-three-friends.md) |
 | ●●○○○ | 0606 | Comparer des puissances | [md](grade-08/arithmetic/2/0606-comparing-powers.md) |
 | ●●○○○ | 0686 | Deux nombres premiers qui diffèrent de 11 | [md](grade-08/arithmetic/2/0686-two-primes-eleven-apart.md) |
@@ -117,6 +119,9 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●○○○ | 41126 | 2013 × 15 × 77 sans le calculer | [md](grade-08/arithmetic/2/41126-without-computing-2013-times-15-times-77.md) |
 | ●●○○○ | 41130 | Deux affirmations vraies, deux fausses | [md](grade-08/arithmetic/2/41130-two-true-statements-two-false.md) |
 | ●●○○○ | 41131 | L'échiquier numéroté et les pièces | [md](grade-08/arithmetic/2/41131-numbered-chessboard-and-chess-pieces.md) |
+| ●●○○○ | 41185 | Deux chiffres de somme 7 ou 13 | [md](grade-08/arithmetic/2/41185-digits-adding-up-to-seven-or-thirteen.md) |
+| ●●○○○ | 41186 | Tous les nombres de deux chiffres avec trois chiffres donnés | [md](grade-08/arithmetic/2/41186-all-two-digit-numbers-from-three-digits.md) |
+| ●●○○○ | 41187 | Un nombre plus son renversé donne un carré | [md](grade-08/arithmetic/2/41187-a-number-plus-its-reverse-is-a-square.md) |
 | ●●●○○ | 0001 | Parité de n² + n | [md](grade-08/arithmetic/3/0001-parity-of-n-squared-plus-n.md) |
 | ●●●○○ | 0104 | Le nombre écrit au tableau | [md](grade-08/arithmetic/3/0104-the-number-on-the-board.md) |
 | ●●●○○ | 0106 | La pyramide de carreaux | [md](grade-08/arithmetic/3/0106-pyramid-of-odd-numbers.md) |
@@ -189,6 +194,7 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●●○○ | 40721 | Les nombres pointus : premiers exemples | [md](grade-08/arithmetic/3/40721-sharp-numbers-first-examples.md) |
 | ●●●○○ | 40964 | Tout entier est une somme de carrés consécutifs signés | [md](grade-08/arithmetic/3/40964-every-integer-is-a-signed-sum-of-squares.md) |
 | ●●●○○ | 41129 | Trois nombres dont aucun ne divise un autre | [md](grade-08/arithmetic/3/41129-three-numbers-none-dividing-another.md) |
+| ●●●○○ | 41183 | Un chiffre barré après avoir retranché la somme des chiffres | [md](grade-08/arithmetic/3/41183-a-digit-crossed-out-after-subtracting-the-digit-sum.md) |
 | ●●●●○ | 0105 | Le plus petit nombre à somme de chiffres imposée | [md](grade-08/arithmetic/4/0105-smallest-number-with-a-given-digit-sum.md) |
 | ●●●●○ | 0127 | Faut-il marcher jusqu'à l'arrêt suivant ? | [md](grade-08/arithmetic/4/0127-walk-to-the-next-bus-stop.md) |
 | ●●●●○ | 0129 | Combien d'élèves ont passé le contrôle ? | [md](grade-08/arithmetic/4/0129-how-many-pupils-took-the-test.md) |
@@ -256,6 +262,8 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●○○○ | 17816 | La somme des carrés de 0 à n | [md](grade-08/algebra/2/17816-the-sum-of-the-squares-from-zero-to-n.md) |
 | ●●○○○ | 17817 | 1 + x + x² + ⋯ + xⁿ | [md](grade-08/algebra/2/17817-one-plus-x-plus-x-squared-up-to-x-to-the-n.md) |
 | ●●○○○ | 17818 | 2ⁿ dépasse n, et n! dépasse 2ⁿ | [md](grade-08/algebra/2/17818-two-to-the-n-beats-n-and-factorial-beats-two-to-the-n.md) |
+| ●●○○○ | 41182 | Ajouter 4 à chacun des deux chiffres | [md](grade-08/algebra/2/41182-add-four-to-both-digits.md) |
+| ●●○○○ | 41184 | Le 4 qui passe à la fin | [md](grade-08/algebra/2/41184-the-leading-four-moves-to-the-end.md) |
 | ●●●○○ | 0181 | Le 2 qui passe à la fin | [md](grade-08/algebra/3/0181-six-digit-number-moving-the-leading-two.md) |
 | ●●●○○ | 0204 | L'escalier mécanique qui s'allonge | [md](grade-08/algebra/3/0204-escalator-that-gets-longer.md) |
 | ●●●○○ | 0230 | L'argent de Marie | [md](grade-08/algebra/3/0230-maries-coins-and-notes.md) |
@@ -355,6 +363,7 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●○○○ | 13848 | L'aire d'un losange de périmètre 52 | [md](grade-08/geometry/2/13848-area-of-a-rhombus-of-perimeter-52.md) |
 | ●●○○○ | 13850 | Un angle de 117° au coin d'un carré | [md](grade-08/geometry/2/13850-an-angle-of-117-degrees-at-the-corner-of-a-square.md) |
 | ●●○○○ | 22001 | La tangente au milieu de l'arc est parallèle au côté | [md](grade-08/geometry/2/22001-the-tangent-at-the-south-pole.md) |
+| ●●○○○ | 41162 | Un cercle de diamètre [AC] et une bissectrice | [md](grade-08/geometry/2/41162-a-circle-on-ac-and-a-bisector.md) |
 | ●●●○○ | 0226 | Deux bissectrices perpendiculaires | [md](grade-08/geometry/3/0226-two-perpendicular-bisectors.md) |
 | ●●●○○ | 0452 | Le carré recouvert en partie | [md](grade-08/geometry/3/0452-rectangle-laid-over-a-square.md) |
 | ●●●○○ | 0633 | Un point au bout de la diagonale | [md](grade-08/geometry/3/0633-a-point-beyond-the-diagonal.md) |
@@ -581,6 +590,8 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●○○○○ | 0653 | Sept cent trente-trois élèves | [md](grade-08/logic-reasoning/1/0653-seven-hundred-thirty-three-pupils.md) |
 | ●○○○○ | 13220 | Qui a cassé la vitre ? | [md](grade-08/logic-reasoning/1/13220-who-broke-the-window.md) |
 | ●○○○○ | 13267 | Deux chaussettes de couleurs différentes | [md](grade-08/logic-reasoning/1/13267-two-socks-of-different-colours.md) |
+| ●○○○○ | 41141 | La course du collège | [md](grade-08/logic-reasoning/1/41141-the-school-cross-country-race.md) |
+| ●○○○○ | 41142 | Nier sans tricher | [md](grade-08/logic-reasoning/1/41142-negate-without-cheating.md) |
 | ●●○○○ | 0180 | Une démonstration qui prouve que 2 + 2 = 5 | [md](grade-08/logic-reasoning/2/0180-find-the-error-two-plus-two-equals-five.md) |
 | ●●○○○ | 0426 | L'âge de Théo | [md](grade-08/logic-reasoning/2/0426-theos-age.md) |
 | ●●○○○ | 0707 | Les carottes du potager | [md](grade-08/logic-reasoning/2/0707-the-carrots-in-the-vegetable-patch.md) |
@@ -611,6 +622,12 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●○○○ | 13013 | Des matins et des après-midis de pluie | [md](grade-08/logic-reasoning/2/13013-rainy-mornings-and-rainy-afternoons.md) |
 | ●●○○○ | 13826 | Les chats tricolores | [md](grade-08/logic-reasoning/2/13826-the-tricolour-cats.md) |
 | ●●○○○ | 22043 | Cinq 1 et quatre 0 sur un cercle | [md](grade-08/logic-reasoning/2/22043-five-ones-and-four-zeros-on-a-circle.md) |
+| ●●○○○ | 41143 | Téléphone sans fil | [md](grade-08/logic-reasoning/2/41143-broken-telephone.md) |
+| ●●○○○ | 41144 | Le professeur sévère | [md](grade-08/logic-reasoning/2/41144-the-strict-teacher.md) |
+| ●●○○○ | 41145 | Le filtre à nombres | [md](grade-08/logic-reasoning/2/41145-the-number-filter.md) |
+| ●●○○○ | 41146 | Le plus grand suspect | [md](grade-08/logic-reasoning/2/41146-the-largest-suspect.md) |
+| ●●○○○ | 41147 | Le plus petit suspect | [md](grade-08/logic-reasoning/2/41147-the-smallest-suspect.md) |
+| ●●○○○ | 41149 | Les exercices difficiles | [md](grade-08/logic-reasoning/2/41149-the-hard-exercises.md) |
 | ●●●○○ | 0101 | Quatre lundis et quatre vendredis | [md](grade-08/logic-reasoning/3/0101-four-mondays-and-four-fridays.md) |
 | ●●●○○ | 0132 | Mesurer le temps avec des cordons qui brûlent | [md](grade-08/logic-reasoning/3/0132-measuring-time-with-burning-cords.md) |
 | ●●●○○ | 0228 | Trente par ligne, dix par colonne | [md](grade-08/logic-reasoning/3/0228-thirty-per-row-ten-per-column.md) |
@@ -667,6 +684,7 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●●○○ | 13014 | Cent ampoules et trois interrupteurs | [md](grade-08/logic-reasoning/3/13014-a-hundred-bulbs-and-three-switches.md) |
 | ●●●○○ | 13268 | Des tas de trois billes | [md](grade-08/logic-reasoning/3/13268-piles-of-three-marbles.md) |
 | ●●●○○ | 13618 | Le prisonnier, le gardien et le cercle | [md](grade-08/logic-reasoning/3/13618-the-prisoner-the-guard-and-the-circle.md) |
+| ●●●○○ | 41148 | Le coffre-fort logique | [md](grade-08/logic-reasoning/3/41148-the-logical-safe.md) |
 | ●●●●○ | 0107 | Soixante-huit pièces, cent pesées | [md](grade-08/logic-reasoning/4/0107-sixty-eight-coins-in-a-hundred-weighings.md) |
 | ●●●●○ | 0131 | Vingt-cinq nombres, quatre par quatre | [md](grade-08/logic-reasoning/4/0131-twenty-five-numbers-four-at-a-time.md) |
 | ●●●●○ | 0133 | Huit verres à égaliser | [md](grade-08/logic-reasoning/4/0133-eight-glasses-to-equalize.md) |
@@ -2140,6 +2158,7 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 
 | Difficulté | N° | Titre | Fichier |
 | --- | --- | --- | --- |
+| ●○○○○ | 41161 | Deux angles inscrits sur papier quadrillé | [md](grade-10/geometry/1/41161-two-inscribed-angles-on-squared-paper.md) |
 | ●●○○○ | 1220 | Les trois distances aux côtés | [md](grade-10/geometry/2/1220-the-three-distances-to-the-sides.md) |
 | ●●○○○ | 7222 | Deux tangentes et l'angle qu'elles forment | [md](grade-10/geometry/2/7222-the-two-tangents-and-the-angle.md) |
 | ●●○○○ | 7223 | L'angle entre un côté et le rayon | [md](grade-10/geometry/2/7223-the-angle-to-the-circumcentre.md) |
@@ -2152,6 +2171,10 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●○○○ | 10282 | Un triangle isocèle et une tangente | [md](grade-10/geometry/2/10282-an-isosceles-triangle-and-a-tangent.md) |
 | ●●○○○ | 13866 | La grande diagonale d'un pavé | [md](grade-10/geometry/2/13866-the-long-diagonal-of-a-box.md) |
 | ●●○○○ | 17804 | Le centre de gravité et une somme de trois vecteurs | [md](grade-10/geometry/2/17804-centroid-and-a-sum-of-three-vectors.md) |
+| ●●○○○ | 41163 | Trois angles entre les diagonales d'un pentagone | [md](grade-10/geometry/2/41163-three-angles-between-the-diagonals-of-a-pentagon.md) |
+| ●●○○○ | 41164 | Un hexagone inscrit avec quatre côtés égaux | [md](grade-10/geometry/2/41164-an-inscribed-hexagon-with-four-equal-sides.md) |
+| ●●○○○ | 41165 | Un pentagone dont un côté est égal au rayon | [md](grade-10/geometry/2/41165-a-pentagon-with-a-side-equal-to-the-radius.md) |
+| ●●○○○ | 41166 | Deux cordes perpendiculaires et un angle de 20° | [md](grade-10/geometry/2/41166-two-perpendicular-chords-and-an-angle-of-twenty-degrees.md) |
 | ●●●○○ | 0358 | Le meilleur point d'un quadrilatère | [md](grade-10/geometry/3/0358-best-point-of-a-convex-quadrilateral.md) |
 | ●●●○○ | 1218 | Le triangle rayé | [md](grade-10/geometry/3/1218-the-striped-triangle.md) |
 | ●●●○○ | 1622 | Les milieux de toutes les cordes passant par un point | [md](grade-10/geometry/3/1622-the-midpoints-of-all-chords-through-a-point.md) |
@@ -2244,6 +2267,8 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●●○○ | 13443 | Deux triangles équilatéraux sur un carré et le rapport NM/NC | [md](grade-10/geometry/3/13443-two-equilateral-triangles-on-a-square-and-the-ratio-nm-nc.md) |
 | ●●●○○ | 13624 | Une tangente et deux longueurs égales | [md](grade-10/geometry/3/13624-a-tangent-and-two-equal-lengths.md) |
 | ●●●○○ | 40921 | Une addition sur la parabole y = x² est associative | [md](grade-10/geometry/3/40921-an-addition-on-the-parabola-is-associative.md) |
+| ●●●○○ | 41167 | Les milieux de quatre arcs et deux cordes perpendiculaires | [md](grade-10/geometry/3/41167-midpoints-of-four-arcs-and-two-perpendicular-chords.md) |
+| ●●●○○ | 41168 | Un cercle tangent et une corde parallèle | [md](grade-10/geometry/3/41168-a-tangent-circle-and-a-parallel-chord.md) |
 | ●●●●○ | 0259 | Sept segments, un triangle | [md](grade-10/geometry/4/0259-seven-segments-form-a-triangle.md) |
 | ●●●●○ | 0360 | Construire toutes les racines carrées | [md](grade-10/geometry/4/0360-constructing-every-square-root.md) |
 | ●●●●○ | 0381 | Le triangle des points de partage | [md](grade-10/geometry/4/0381-triangle-of-the-division-points.md) |
