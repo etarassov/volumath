@@ -8,25 +8,26 @@ blocks:
     exercises: ["41161", "41181", "41162", "41188", "41163", "41182", "41164", "41185", "41165", "41184"]
   2:
     title: "Cordes, sécantes et tangente"
-    exercises: ["41166", "41187", "41167", "41186", "41168", "41183"]
+    exercises: ["41166", "41187", "41167", "41186", "41168"]
 ---
 
 ## Overview
 
-**D'où viennent les exercices.** Deux feuilles du stage MathCool d'août 2026, traduites en
-entier :
+**D'où viennent les exercices.** Deux feuilles du stage MathCool d'août 2026 :
 
 - les exercices impairs (1, 3, 5, ..., 15) sont la feuille de géométrie « Углы в окружности »
   (groupe « Маги и Джинны », K. T. Gadakhabadze), problèmes 1 à 8 dans l'ordre ;
-- les exercices pairs (2, 4, ..., 16) viennent de la feuille « Десятичная запись числа »
+- les exercices pairs (2, 4, ..., 14) viennent de la feuille « Десятичная запись числа »
   (groupe « Земляные элементали », A. A. Pronina), sur l'écriture décimale. Son problème 1 (le
   dernier chiffre de $x^2$ quand $x$ finit par $4$) est laissé de côté, trop facile ; son
-  exemple 00 est devenu la question b) de l'exercice 8.
+  exemple 00 est devenu la question b) de l'exercice 8. Son problème 3 (41183, un
+  chiffre barré après avoir retranché la somme des chiffres) a été retiré pour que la feuille
+  tienne sur une page recto verso.
 
 **Pourquoi ce mélange.** La géométrie est le cœur de la séance. Les exercices d'écriture
 décimale sont courts et d'un niveau 4e : ils servent de respiration entre deux chasses aux
 angles, et chacun repose sur la même idée, écrire $\overline{abc} = 100a + 10b + c$. Ils sont
-faciles pour des élèves de 1re et de Terminale, sauf le 16, qui demande une idée. Un élève
+faciles pour des élèves de 1re et de Terminale. Un élève
 bloqué sur un exercice de géométrie peut passer au suivant et revenir ensuite.
 
 **Pourquoi la géométrie.** Le théorème de l'angle inscrit n'est plus au programme, ni au
@@ -109,5 +110,3 @@ laisser chercher aux plus rapides.
   tangente-corde : le rayon $[OE]$ est perpendiculaire à la tangente, donc à $(MK)$, donc $E$
   est sur la médiatrice de $[MK]$. C'est la même idée que « le pôle Sud » (milieu de l'arc et
   bissectrice), à signaler aux élèves qui le connaissent.
-- Le 16 demande une idée : un nombre moins la somme de ses chiffres est toujours un multiple
-  de $9$. Le relier à l'exercice 2, où un nombre moins son renversé est un multiple de $99$.
