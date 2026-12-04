@@ -1,0 +1,13 @@
+{
+  "unit": "negations-2026-12-05",
+  "source": "mathcool",
+  "title": "Construire des négations, adaptation française d'une feuille MathCool (A. A. Pronina)",
+  "files": ["seances/group1/2026-12-05/eleves.pdf", "seances/group1/2026-12-05/prof.pdf"],
+  "scope": "exercices 0 à 6 et bonus 1 et 2 de la fiche élève, corrigés du guide de l'animateur",
+  "id_block": ["41141", "41160"],
+  "status": "done",
+  "imported": ["41141", "41142", "41143", "41144", "41145", "41146", "41147", "41148", "41149"],
+  "skipped": [],
+  "notes": "Fiche et guide reçus déjà rédigés en français, gardés tels quels comme eleves.pdf et prof.pdf de la séance seances/group1/2026-12-05 (pas de seance.md : vm.py seance écraserait ces deux PDF). Ordre dans la séance : 41141 (ex. 0), 41142 (ex. 1), 41143 (ex. 2), 41144 (ex. 3), 41145 (ex. 4), 41146 (ex. 5), 41147 (ex. 6), 41148 (bonus 1), 41149 (bonus 2). Réponses numériques du guide vérifiées par ordinateur. Erreur du guide à l'ex. 3 d), corrigée dans 41144.",
+  "updated": "2026-12-04"
+}

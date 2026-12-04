@@ -18133,6 +18133,71 @@
     ]
   },
   {
+    "id": "41141",
+    "title": "La course du collège",
+    "grade": 8,
+    "theme": "logic-reasoning",
+    "difficulty": 1,
+    "duration_min": 10,
+    "tags": [
+      "negation",
+      "logique",
+      "quantificateurs"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41142"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, feuille « Construire des négations » (A. A. Pronina), adaptation française",
+      "reference": "Fiche élève « Construire des négations », exercice 0 ; corrigé dans le guide de l'animateur",
+      "url": "",
+      "original_language": "fr",
+      "local_copy": "seances/group1/2026-12-05/eleves.pdf"
+    },
+    "path": "grade-08/logic-reasoning/1/41141-the-school-cross-country-race.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41142",
+    "title": "Nier sans tricher",
+    "grade": 8,
+    "theme": "logic-reasoning",
+    "difficulty": 1,
+    "duration_min": 10,
+    "tags": [
+      "negation",
+      "logique",
+      "inegalite"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41141"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, feuille « Construire des négations » (A. A. Pronina), adaptation française",
+      "reference": "Fiche élève « Construire des négations », exercice 1 ; corrigé dans le guide de l'animateur",
+      "url": "",
+      "original_language": "fr",
+      "local_copy": "seances/group1/2026-12-05/eleves.pdf"
+    },
+    "path": "grade-08/logic-reasoning/1/41142-negate-without-cheating.md",
+    "sections": [
+      "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
     "id": "0180",
     "title": "Une démonstration qui prouve que 2 + 2 = 5",
     "grade": 8,
@@ -18564,6 +18629,210 @@
     "path": "grade-08/logic-reasoning/2/3805-three-liars-and-their-stones.md",
     "sections": [
       "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41143",
+    "title": "Téléphone sans fil",
+    "grade": 8,
+    "theme": "logic-reasoning",
+    "difficulty": 2,
+    "duration_min": 10,
+    "tags": [
+      "quantificateurs",
+      "logique",
+      "contre-exemple"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41144",
+      "41149"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, feuille « Construire des négations » (A. A. Pronina), adaptation française",
+      "reference": "Fiche élève « Construire des négations », exercice 2 ; corrigé dans le guide de l'animateur",
+      "url": "",
+      "original_language": "fr",
+      "local_copy": "seances/group1/2026-12-05/eleves.pdf"
+    },
+    "path": "grade-08/logic-reasoning/2/41143-broken-telephone.md",
+    "sections": [
+      "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41144",
+    "title": "Le professeur sévère",
+    "grade": 8,
+    "theme": "logic-reasoning",
+    "difficulty": 2,
+    "duration_min": 15,
+    "tags": [
+      "negation",
+      "quantificateurs",
+      "logique"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41143",
+      "41149"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, feuille « Construire des négations » (A. A. Pronina), adaptation française",
+      "reference": "Fiche élève « Construire des négations », exercice 3 (les notes russes 4 et 5 de l'original remplacées par 19 et 20). Le guide de l'animateur se trompe au d) : il répond « chaque très bonne note a été obtenue par au moins un élève », qui est la négation d'« il existe une très bonne note que personne n'a obtenue », pas de la phrase de l'énoncé. Corrigé ici.",
+      "url": "",
+      "original_language": "fr",
+      "local_copy": "seances/group1/2026-12-05/eleves.pdf"
+    },
+    "path": "grade-08/logic-reasoning/2/41144-the-strict-teacher.md",
+    "sections": [
+      "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41145",
+    "title": "Le filtre à nombres",
+    "grade": 8,
+    "theme": "logic-reasoning",
+    "difficulty": 2,
+    "duration_min": 15,
+    "tags": [
+      "negation",
+      "chiffres",
+      "denombrement"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41146",
+      "41147",
+      "41148"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, feuille « Construire des négations » (A. A. Pronina), adaptation française",
+      "reference": "Fiche élève « Construire des négations », exercice 4 ; corrigé dans le guide de l'animateur (réponse 11, vérifiée)",
+      "url": "",
+      "original_language": "fr",
+      "local_copy": "seances/group1/2026-12-05/eleves.pdf"
+    },
+    "path": "grade-08/logic-reasoning/2/41145-the-number-filter.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41146",
+    "title": "Le plus grand suspect",
+    "grade": 8,
+    "theme": "logic-reasoning",
+    "difficulty": 2,
+    "duration_min": 10,
+    "tags": [
+      "negation",
+      "chiffres",
+      "maximum"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41145",
+      "41147"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, feuille « Construire des négations » (A. A. Pronina), adaptation française",
+      "reference": "Fiche élève « Construire des négations », exercice 5 ; corrigé dans le guide de l'animateur (réponse 875, vérifiée)",
+      "url": "",
+      "original_language": "fr",
+      "local_copy": "seances/group1/2026-12-05/eleves.pdf"
+    },
+    "path": "grade-08/logic-reasoning/2/41146-the-largest-suspect.md",
+    "sections": [
+      "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41147",
+    "title": "Le plus petit suspect",
+    "grade": 8,
+    "theme": "logic-reasoning",
+    "difficulty": 2,
+    "duration_min": 10,
+    "tags": [
+      "negation",
+      "chiffres",
+      "minimum"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41145",
+      "41146",
+      "41148"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, feuille « Construire des négations » (A. A. Pronina), adaptation française",
+      "reference": "Fiche élève « Construire des négations », exercice 6 ; corrigé dans le guide de l'animateur (réponse 134, vérifiée par ordinateur pour toutes les façons de lire la phrase)",
+      "url": "",
+      "original_language": "fr",
+      "local_copy": "seances/group1/2026-12-05/eleves.pdf"
+    },
+    "path": "grade-08/logic-reasoning/2/41147-the-smallest-suspect.md",
+    "sections": [
+      "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41149",
+    "title": "Les exercices difficiles",
+    "grade": 8,
+    "theme": "logic-reasoning",
+    "difficulty": 2,
+    "duration_min": 15,
+    "tags": [
+      "negation",
+      "quantificateurs",
+      "contre-exemple"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41143",
+      "41144"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, feuille « Construire des négations » (A. A. Pronina), adaptation française",
+      "reference": "Fiche élève « Construire des négations », bonus 2 ; corrigé dans le guide de l'animateur",
+      "url": "",
+      "original_language": "fr",
+      "local_copy": "seances/group1/2026-12-05/eleves.pdf"
+    },
+    "path": "grade-08/logic-reasoning/2/41149-the-hard-exercises.md",
+    "sections": [
       "Hints",
       "Solution",
       "Statement"
@@ -19806,6 +20075,40 @@
     "path": "grade-08/logic-reasoning/3/4007-one-hundred-bags-one-weighing.md",
     "sections": [
       "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41148",
+    "title": "Le coffre-fort logique",
+    "grade": 8,
+    "theme": "logic-reasoning",
+    "difficulty": 3,
+    "duration_min": 15,
+    "tags": [
+      "negation",
+      "chiffres",
+      "somme-des-chiffres",
+      "minimum"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41145",
+      "41147"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, feuille « Construire des négations » (A. A. Pronina), adaptation française",
+      "reference": "Fiche élève « Construire des négations », bonus 1 ; corrigé dans le guide de l'animateur (réponse 137, vérifiée)",
+      "url": "",
+      "original_language": "fr",
+      "local_copy": "seances/group1/2026-12-05/eleves.pdf"
+    },
+    "path": "grade-08/logic-reasoning/3/41148-the-logical-safe.md",
+    "sections": [
       "Hints",
       "Solution",
       "Statement"

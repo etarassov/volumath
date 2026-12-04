@@ -2,7 +2,7 @@
 
 Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 
-3942 exercice(s).
+3951 exercice(s).
 
 ## 4e
 
@@ -581,6 +581,8 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●○○○○ | 0653 | Sept cent trente-trois élèves | [md](grade-08/logic-reasoning/1/0653-seven-hundred-thirty-three-pupils.md) |
 | ●○○○○ | 13220 | Qui a cassé la vitre ? | [md](grade-08/logic-reasoning/1/13220-who-broke-the-window.md) |
 | ●○○○○ | 13267 | Deux chaussettes de couleurs différentes | [md](grade-08/logic-reasoning/1/13267-two-socks-of-different-colours.md) |
+| ●○○○○ | 41141 | La course du collège | [md](grade-08/logic-reasoning/1/41141-the-school-cross-country-race.md) |
+| ●○○○○ | 41142 | Nier sans tricher | [md](grade-08/logic-reasoning/1/41142-negate-without-cheating.md) |
 | ●●○○○ | 0180 | Une démonstration qui prouve que 2 + 2 = 5 | [md](grade-08/logic-reasoning/2/0180-find-the-error-two-plus-two-equals-five.md) |
 | ●●○○○ | 0426 | L'âge de Théo | [md](grade-08/logic-reasoning/2/0426-theos-age.md) |
 | ●●○○○ | 0707 | Les carottes du potager | [md](grade-08/logic-reasoning/2/0707-the-carrots-in-the-vegetable-patch.md) |
@@ -611,6 +613,12 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●○○○ | 13013 | Des matins et des après-midis de pluie | [md](grade-08/logic-reasoning/2/13013-rainy-mornings-and-rainy-afternoons.md) |
 | ●●○○○ | 13826 | Les chats tricolores | [md](grade-08/logic-reasoning/2/13826-the-tricolour-cats.md) |
 | ●●○○○ | 22043 | Cinq 1 et quatre 0 sur un cercle | [md](grade-08/logic-reasoning/2/22043-five-ones-and-four-zeros-on-a-circle.md) |
+| ●●○○○ | 41143 | Téléphone sans fil | [md](grade-08/logic-reasoning/2/41143-broken-telephone.md) |
+| ●●○○○ | 41144 | Le professeur sévère | [md](grade-08/logic-reasoning/2/41144-the-strict-teacher.md) |
+| ●●○○○ | 41145 | Le filtre à nombres | [md](grade-08/logic-reasoning/2/41145-the-number-filter.md) |
+| ●●○○○ | 41146 | Le plus grand suspect | [md](grade-08/logic-reasoning/2/41146-the-largest-suspect.md) |
+| ●●○○○ | 41147 | Le plus petit suspect | [md](grade-08/logic-reasoning/2/41147-the-smallest-suspect.md) |
+| ●●○○○ | 41149 | Les exercices difficiles | [md](grade-08/logic-reasoning/2/41149-the-hard-exercises.md) |
 | ●●●○○ | 0101 | Quatre lundis et quatre vendredis | [md](grade-08/logic-reasoning/3/0101-four-mondays-and-four-fridays.md) |
 | ●●●○○ | 0132 | Mesurer le temps avec des cordons qui brûlent | [md](grade-08/logic-reasoning/3/0132-measuring-time-with-burning-cords.md) |
 | ●●●○○ | 0228 | Trente par ligne, dix par colonne | [md](grade-08/logic-reasoning/3/0228-thirty-per-row-ten-per-column.md) |
@@ -667,6 +675,7 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●●○○ | 13014 | Cent ampoules et trois interrupteurs | [md](grade-08/logic-reasoning/3/13014-a-hundred-bulbs-and-three-switches.md) |
 | ●●●○○ | 13268 | Des tas de trois billes | [md](grade-08/logic-reasoning/3/13268-piles-of-three-marbles.md) |
 | ●●●○○ | 13618 | Le prisonnier, le gardien et le cercle | [md](grade-08/logic-reasoning/3/13618-the-prisoner-the-guard-and-the-circle.md) |
+| ●●●○○ | 41148 | Le coffre-fort logique | [md](grade-08/logic-reasoning/3/41148-the-logical-safe.md) |
 | ●●●●○ | 0107 | Soixante-huit pièces, cent pesées | [md](grade-08/logic-reasoning/4/0107-sixty-eight-coins-in-a-hundred-weighings.md) |
 | ●●●●○ | 0131 | Vingt-cinq nombres, quatre par quatre | [md](grade-08/logic-reasoning/4/0131-twenty-five-numbers-four-at-a-time.md) |
 | ●●●●○ | 0133 | Huit verres à égaliser | [md](grade-08/logic-reasoning/4/0133-eight-glasses-to-equalize.md) |
