@@ -2,7 +2,7 @@
 
 Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 
-3959 exercice(s).
+3967 exercice(s).
 
 ## 4e
 
@@ -48,6 +48,8 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●○○○○ | 41125 | Divisible par 4 et par 6, donc par 24 ? | [md](grade-08/arithmetic/1/41125-divisible-by-four-and-six-so-by-twenty-four.md) |
 | ●○○○○ | 41127 | Le cow-boy Bill et le barman | [md](grade-08/arithmetic/1/41127-cowboy-bill-and-the-barman.md) |
 | ●○○○○ | 41128 | Les journées chargées de Robinson | [md](grade-08/arithmetic/1/41128-robinson-crusoe-busy-days.md) |
+| ●○○○○ | 41181 | Un nombre de trois chiffres moins son renversé | [md](grade-08/arithmetic/1/41181-a-three-digit-number-minus-its-reverse.md) |
+| ●○○○○ | 41188 | Un nombre de quatre chiffres en quatre indices | [md](grade-08/arithmetic/1/41188-a-four-digit-number-from-four-clues.md) |
 | ●●○○○ | 0102 | Les bonbons des trois amies | [md](grade-08/arithmetic/2/0102-candies-for-three-friends.md) |
 | ●●○○○ | 0606 | Comparer des puissances | [md](grade-08/arithmetic/2/0606-comparing-powers.md) |
 | ●●○○○ | 0686 | Deux nombres premiers qui diffèrent de 11 | [md](grade-08/arithmetic/2/0686-two-primes-eleven-apart.md) |
@@ -117,6 +119,9 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●○○○ | 41126 | 2013 × 15 × 77 sans le calculer | [md](grade-08/arithmetic/2/41126-without-computing-2013-times-15-times-77.md) |
 | ●●○○○ | 41130 | Deux affirmations vraies, deux fausses | [md](grade-08/arithmetic/2/41130-two-true-statements-two-false.md) |
 | ●●○○○ | 41131 | L'échiquier numéroté et les pièces | [md](grade-08/arithmetic/2/41131-numbered-chessboard-and-chess-pieces.md) |
+| ●●○○○ | 41185 | Deux chiffres de somme 7 ou 13 | [md](grade-08/arithmetic/2/41185-digits-adding-up-to-seven-or-thirteen.md) |
+| ●●○○○ | 41186 | Tous les nombres de deux chiffres avec trois chiffres donnés | [md](grade-08/arithmetic/2/41186-all-two-digit-numbers-from-three-digits.md) |
+| ●●○○○ | 41187 | Un nombre plus son renversé donne un carré | [md](grade-08/arithmetic/2/41187-a-number-plus-its-reverse-is-a-square.md) |
 | ●●●○○ | 0001 | Parité de n² + n | [md](grade-08/arithmetic/3/0001-parity-of-n-squared-plus-n.md) |
 | ●●●○○ | 0104 | Le nombre écrit au tableau | [md](grade-08/arithmetic/3/0104-the-number-on-the-board.md) |
 | ●●●○○ | 0106 | La pyramide de carreaux | [md](grade-08/arithmetic/3/0106-pyramid-of-odd-numbers.md) |
@@ -189,6 +194,7 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●●○○ | 40721 | Les nombres pointus : premiers exemples | [md](grade-08/arithmetic/3/40721-sharp-numbers-first-examples.md) |
 | ●●●○○ | 40964 | Tout entier est une somme de carrés consécutifs signés | [md](grade-08/arithmetic/3/40964-every-integer-is-a-signed-sum-of-squares.md) |
 | ●●●○○ | 41129 | Trois nombres dont aucun ne divise un autre | [md](grade-08/arithmetic/3/41129-three-numbers-none-dividing-another.md) |
+| ●●●○○ | 41183 | Un chiffre barré après avoir retranché la somme des chiffres | [md](grade-08/arithmetic/3/41183-a-digit-crossed-out-after-subtracting-the-digit-sum.md) |
 | ●●●●○ | 0105 | Le plus petit nombre à somme de chiffres imposée | [md](grade-08/arithmetic/4/0105-smallest-number-with-a-given-digit-sum.md) |
 | ●●●●○ | 0127 | Faut-il marcher jusqu'à l'arrêt suivant ? | [md](grade-08/arithmetic/4/0127-walk-to-the-next-bus-stop.md) |
 | ●●●●○ | 0129 | Combien d'élèves ont passé le contrôle ? | [md](grade-08/arithmetic/4/0129-how-many-pupils-took-the-test.md) |
@@ -256,6 +262,8 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●○○○ | 17816 | La somme des carrés de 0 à n | [md](grade-08/algebra/2/17816-the-sum-of-the-squares-from-zero-to-n.md) |
 | ●●○○○ | 17817 | 1 + x + x² + ⋯ + xⁿ | [md](grade-08/algebra/2/17817-one-plus-x-plus-x-squared-up-to-x-to-the-n.md) |
 | ●●○○○ | 17818 | 2ⁿ dépasse n, et n! dépasse 2ⁿ | [md](grade-08/algebra/2/17818-two-to-the-n-beats-n-and-factorial-beats-two-to-the-n.md) |
+| ●●○○○ | 41182 | Ajouter 4 à chacun des deux chiffres | [md](grade-08/algebra/2/41182-add-four-to-both-digits.md) |
+| ●●○○○ | 41184 | Le 4 qui passe à la fin | [md](grade-08/algebra/2/41184-the-leading-four-moves-to-the-end.md) |
 | ●●●○○ | 0181 | Le 2 qui passe à la fin | [md](grade-08/algebra/3/0181-six-digit-number-moving-the-leading-two.md) |
 | ●●●○○ | 0204 | L'escalier mécanique qui s'allonge | [md](grade-08/algebra/3/0204-escalator-that-gets-longer.md) |
 | ●●●○○ | 0230 | L'argent de Marie | [md](grade-08/algebra/3/0230-maries-coins-and-notes.md) |

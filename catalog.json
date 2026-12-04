@@ -1084,6 +1084,69 @@
     ]
   },
   {
+    "id": "41182",
+    "title": "Ajouter 4 à chacun des deux chiffres",
+    "grade": 8,
+    "theme": "algebra",
+    "difficulty": 2,
+    "duration_min": 10,
+    "tags": [
+      "ecriture-decimale",
+      "mise-en-equation"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41184"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Земляные элементали», листок «Десятичная запись числа» (А. А. Пронина)",
+      "reference": "mathcool-2026-08-18-desyatichnaya-zapis.pdf, задача 2",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-18-desyatichnaya-zapis.pdf"
+    },
+    "path": "grade-08/algebra/2/41182-add-four-to-both-digits.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41184",
+    "title": "Le 4 qui passe à la fin",
+    "grade": 8,
+    "theme": "algebra",
+    "difficulty": 2,
+    "duration_min": 15,
+    "tags": [
+      "ecriture-decimale",
+      "mise-en-equation"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41182",
+      "0181"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Земляные элементали», листок «Десятичная запись числа» (А. А. Пронина)",
+      "reference": "mathcool-2026-08-18-desyatichnaya-zapis.pdf, задача 4",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-18-desyatichnaya-zapis.pdf"
+    },
+    "path": "grade-08/algebra/2/41184-the-leading-four-moves-to-the-end.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
     "id": "4405",
     "title": "Deux remises de 15 % ou une remise de 30 %",
     "grade": 8,
@@ -1445,7 +1508,9 @@
       "chiffres"
     ],
     "adapted_from": null,
-    "see_also": [],
+    "see_also": [
+      "41184"
+    ],
     "same_as": [],
     "created": "2026-09-18",
     "source": {
@@ -1918,7 +1983,9 @@
       "mise-en-equation"
     ],
     "adapted_from": null,
-    "see_also": [],
+    "see_also": [
+      "41187"
+    ],
     "same_as": [],
     "created": "2026-09-19",
     "source": {
@@ -3213,6 +3280,69 @@
       "local_copy": "sources/originals/mathcool/mathcool-2026-08-17-delimost.pdf"
     },
     "path": "grade-08/arithmetic/1/41128-robinson-crusoe-busy-days.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41181",
+    "title": "Un nombre de trois chiffres moins son renversé",
+    "grade": 8,
+    "theme": "arithmetic",
+    "difficulty": 1,
+    "duration_min": 10,
+    "tags": [
+      "ecriture-decimale",
+      "divisibilite"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41183",
+      "41185",
+      "41187"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Земляные элементали», листок «Десятичная запись числа» (А. А. Пронина)",
+      "reference": "mathcool-2026-08-18-desyatichnaya-zapis.pdf, задача 0 (разобрана на доске)",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-18-desyatichnaya-zapis.pdf"
+    },
+    "path": "grade-08/arithmetic/1/41181-a-three-digit-number-minus-its-reverse.md",
+    "sections": [
+      "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41188",
+    "title": "Un nombre de quatre chiffres en quatre indices",
+    "grade": 8,
+    "theme": "arithmetic",
+    "difficulty": 1,
+    "duration_min": 10,
+    "tags": [
+      "ecriture-decimale",
+      "chiffres"
+    ],
+    "adapted_from": null,
+    "see_also": [],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Земляные элементали», листок «Десятичная запись числа» (А. А. Пронина)",
+      "reference": "mathcool-2026-08-18-desyatichnaya-zapis.pdf, задача 8",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-18-desyatichnaya-zapis.pdf"
+    },
+    "path": "grade-08/arithmetic/1/41188-a-four-digit-number-from-four-clues.md",
     "sections": [
       "Hints",
       "Solution",
@@ -4809,6 +4939,100 @@
       "local_copy": "sources/originals/mathcool/mathcool-2026-08-17-delimost.pdf"
     },
     "path": "grade-08/arithmetic/2/41131-numbered-chessboard-and-chess-pieces.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41185",
+    "title": "Deux chiffres de somme 7 ou 13",
+    "grade": 8,
+    "theme": "arithmetic",
+    "difficulty": 2,
+    "duration_min": 15,
+    "tags": [
+      "ecriture-decimale",
+      "divisibilite"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41181"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Земляные элементали», листок «Десятичная запись числа» (А. А. Пронина)",
+      "reference": "mathcool-2026-08-18-desyatichnaya-zapis.pdf, задачи 00 (разобрана на доске) и 5",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-18-desyatichnaya-zapis.pdf"
+    },
+    "path": "grade-08/arithmetic/2/41185-digits-adding-up-to-seven-or-thirteen.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41186",
+    "title": "Tous les nombres de deux chiffres avec trois chiffres donnés",
+    "grade": 8,
+    "theme": "arithmetic",
+    "difficulty": 2,
+    "duration_min": 15,
+    "tags": [
+      "ecriture-decimale",
+      "somme"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "7401"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Земляные элементали», листок «Десятичная запись числа» (А. А. Пронина)",
+      "reference": "mathcool-2026-08-18-desyatichnaya-zapis.pdf, задача 6",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-18-desyatichnaya-zapis.pdf"
+    },
+    "path": "grade-08/arithmetic/2/41186-all-two-digit-numbers-from-three-digits.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41187",
+    "title": "Un nombre plus son renversé donne un carré",
+    "grade": 8,
+    "theme": "arithmetic",
+    "difficulty": 2,
+    "duration_min": 10,
+    "tags": [
+      "ecriture-decimale",
+      "carre-parfait"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41181",
+      "4821"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Земляные элементали», листок «Десятичная запись числа» (А. А. Пронина)",
+      "reference": "mathcool-2026-08-18-desyatichnaya-zapis.pdf, задача 7",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-18-desyatichnaya-zapis.pdf"
+    },
+    "path": "grade-08/arithmetic/2/41187-a-number-plus-its-reverse-is-a-square.md",
     "sections": [
       "Hints",
       "Solution",
@@ -7271,6 +7495,38 @@
     ]
   },
   {
+    "id": "41183",
+    "title": "Un chiffre barré après avoir retranché la somme des chiffres",
+    "grade": 8,
+    "theme": "arithmetic",
+    "difficulty": 3,
+    "duration_min": 15,
+    "tags": [
+      "somme-des-chiffres",
+      "criteres-de-divisibilite",
+      "restes"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41181"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Земляные элементали», листок «Десятичная запись числа» (А. А. Пронина)",
+      "reference": "mathcool-2026-08-18-desyatichnaya-zapis.pdf, задача 3",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-18-desyatichnaya-zapis.pdf"
+    },
+    "path": "grade-08/arithmetic/3/41183-a-digit-crossed-out-after-subtracting-the-digit-sum.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
     "id": "4409",
     "title": "La croix de cinq nombres",
     "grade": 8,
@@ -7602,7 +7858,9 @@
       "algebre-litterale"
     ],
     "adapted_from": null,
-    "see_also": [],
+    "see_also": [
+      "41186"
+    ],
     "same_as": [],
     "created": "2026-09-20",
     "source": {
