@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 462 240" width="462" height="240">
+  <line x1="30" y1="34" x2="30" y2="194" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="30" y1="34" x2="190" y2="34" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="62" y1="34" x2="62" y2="194" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="30" y1="66" x2="190" y2="66" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="94" y1="34" x2="94" y2="194" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="30" y1="98" x2="190" y2="98" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="126" y1="34" x2="126" y2="194" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="30" y1="130" x2="190" y2="130" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="158" y1="34" x2="158" y2="194" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="30" y1="162" x2="190" y2="162" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="190" y1="34" x2="190" y2="194" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="30" y1="194" x2="190" y2="194" stroke="#c8c8c8" stroke-width="1"/>
+  <circle cx="110.0" cy="114.0" r="67.9" fill="none" stroke="#000" stroke-width="1.4"/>
+  <polyline points="62.0,162.0 94.0,48.0 158.0,162.0" fill="none" stroke="#000" stroke-width="1.6"/>
+  <path d="M 94.0 48.0 L 90.8 59.6 A 12 12 0 0 0 99.9 58.5 Z" fill="#d8d8d8" stroke="none"/>
+  <path d="M 90.8 59.6 A 12 12 0 0 0 99.9 58.5" fill="none" stroke="#000" stroke-width="1"/>
+  <circle cx="62.0" cy="162.0" r="3" fill="#000"/>
+  <circle cx="94.0" cy="48.0" r="3" fill="#000"/>
+  <circle cx="158.0" cy="162.0" r="3" fill="#000"/>
+  <text x="26" y="26" font-family="Helvetica, Arial, sans-serif" font-size="15">a)</text>
+  <text x="45.0" y="179.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-style="italic">A</text>
+  <text x="78.0" y="44.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-style="italic">B</text>
+  <text x="164.0" y="179.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-style="italic">C</text>
+  <line x1="250" y1="34" x2="250" y2="226" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="250" y1="34" x2="442" y2="34" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="282" y1="34" x2="282" y2="226" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="250" y1="66" x2="442" y2="66" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="314" y1="34" x2="314" y2="226" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="250" y1="98" x2="442" y2="98" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="346" y1="34" x2="346" y2="226" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="250" y1="130" x2="442" y2="130" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="378" y1="34" x2="378" y2="226" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="250" y1="162" x2="442" y2="162" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="410" y1="34" x2="410" y2="226" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="250" y1="194" x2="442" y2="194" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="442" y1="34" x2="442" y2="226" stroke="#c8c8c8" stroke-width="1"/>
+  <line x1="250" y1="226" x2="442" y2="226" stroke="#c8c8c8" stroke-width="1"/>
+  <circle cx="346.0" cy="130.0" r="90.5" fill="none" stroke="#000" stroke-width="1.4"/>
+  <polyline points="282.0,194.0 378.0,214.7 410.0,194.0" fill="none" stroke="#000" stroke-width="1.6"/>
+  <path d="M 378.0 214.7 L 366.3 212.1 A 12 12 0 0 1 388.1 208.2 Z" fill="#d8d8d8" stroke="none"/>
+  <path d="M 366.3 212.1 A 12 12 0 0 1 388.1 208.2" fill="none" stroke="#000" stroke-width="1"/>
+  <circle cx="282.0" cy="194.0" r="3" fill="#000"/>
+  <circle cx="378.0" cy="214.7" r="3" fill="#000"/>
+  <circle cx="410.0" cy="194.0" r="3" fill="#000"/>
+  <text x="246" y="26" font-family="Helvetica, Arial, sans-serif" font-size="15">b)</text>
+  <text x="265.0" y="211.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-style="italic">A</text>
+  <text x="381.0" y="230.7" font-family="Helvetica, Arial, sans-serif" font-size="15" font-style="italic">B</text>
+  <text x="416.0" y="211.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-style="italic">C</text>
+</svg>

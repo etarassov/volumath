@@ -2,7 +2,7 @@
 
 Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 
-3951 exercice(s).
+3959 exercice(s).
 
 ## 4e
 
@@ -355,6 +355,7 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●○○○ | 13848 | L'aire d'un losange de périmètre 52 | [md](grade-08/geometry/2/13848-area-of-a-rhombus-of-perimeter-52.md) |
 | ●●○○○ | 13850 | Un angle de 117° au coin d'un carré | [md](grade-08/geometry/2/13850-an-angle-of-117-degrees-at-the-corner-of-a-square.md) |
 | ●●○○○ | 22001 | La tangente au milieu de l'arc est parallèle au côté | [md](grade-08/geometry/2/22001-the-tangent-at-the-south-pole.md) |
+| ●●○○○ | 41162 | Un cercle de diamètre [AC] et une bissectrice | [md](grade-08/geometry/2/41162-a-circle-on-ac-and-a-bisector.md) |
 | ●●●○○ | 0226 | Deux bissectrices perpendiculaires | [md](grade-08/geometry/3/0226-two-perpendicular-bisectors.md) |
 | ●●●○○ | 0452 | Le carré recouvert en partie | [md](grade-08/geometry/3/0452-rectangle-laid-over-a-square.md) |
 | ●●●○○ | 0633 | Un point au bout de la diagonale | [md](grade-08/geometry/3/0633-a-point-beyond-the-diagonal.md) |
@@ -2149,6 +2150,7 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 
 | Difficulté | N° | Titre | Fichier |
 | --- | --- | --- | --- |
+| ●○○○○ | 41161 | Deux angles inscrits sur papier quadrillé | [md](grade-10/geometry/1/41161-two-inscribed-angles-on-squared-paper.md) |
 | ●●○○○ | 1220 | Les trois distances aux côtés | [md](grade-10/geometry/2/1220-the-three-distances-to-the-sides.md) |
 | ●●○○○ | 7222 | Deux tangentes et l'angle qu'elles forment | [md](grade-10/geometry/2/7222-the-two-tangents-and-the-angle.md) |
 | ●●○○○ | 7223 | L'angle entre un côté et le rayon | [md](grade-10/geometry/2/7223-the-angle-to-the-circumcentre.md) |
@@ -2161,6 +2163,10 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●○○○ | 10282 | Un triangle isocèle et une tangente | [md](grade-10/geometry/2/10282-an-isosceles-triangle-and-a-tangent.md) |
 | ●●○○○ | 13866 | La grande diagonale d'un pavé | [md](grade-10/geometry/2/13866-the-long-diagonal-of-a-box.md) |
 | ●●○○○ | 17804 | Le centre de gravité et une somme de trois vecteurs | [md](grade-10/geometry/2/17804-centroid-and-a-sum-of-three-vectors.md) |
+| ●●○○○ | 41163 | Trois angles entre les diagonales d'un pentagone | [md](grade-10/geometry/2/41163-three-angles-between-the-diagonals-of-a-pentagon.md) |
+| ●●○○○ | 41164 | Un hexagone inscrit avec quatre côtés égaux | [md](grade-10/geometry/2/41164-an-inscribed-hexagon-with-four-equal-sides.md) |
+| ●●○○○ | 41165 | Un pentagone dont un côté est égal au rayon | [md](grade-10/geometry/2/41165-a-pentagon-with-a-side-equal-to-the-radius.md) |
+| ●●○○○ | 41166 | Deux cordes perpendiculaires et un angle de 20° | [md](grade-10/geometry/2/41166-two-perpendicular-chords-and-an-angle-of-twenty-degrees.md) |
 | ●●●○○ | 0358 | Le meilleur point d'un quadrilatère | [md](grade-10/geometry/3/0358-best-point-of-a-convex-quadrilateral.md) |
 | ●●●○○ | 1218 | Le triangle rayé | [md](grade-10/geometry/3/1218-the-striped-triangle.md) |
 | ●●●○○ | 1622 | Les milieux de toutes les cordes passant par un point | [md](grade-10/geometry/3/1622-the-midpoints-of-all-chords-through-a-point.md) |
@@ -2253,6 +2259,8 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●●○○ | 13443 | Deux triangles équilatéraux sur un carré et le rapport NM/NC | [md](grade-10/geometry/3/13443-two-equilateral-triangles-on-a-square-and-the-ratio-nm-nc.md) |
 | ●●●○○ | 13624 | Une tangente et deux longueurs égales | [md](grade-10/geometry/3/13624-a-tangent-and-two-equal-lengths.md) |
 | ●●●○○ | 40921 | Une addition sur la parabole y = x² est associative | [md](grade-10/geometry/3/40921-an-addition-on-the-parabola-is-associative.md) |
+| ●●●○○ | 41167 | Les milieux de quatre arcs et deux cordes perpendiculaires | [md](grade-10/geometry/3/41167-midpoints-of-four-arcs-and-two-perpendicular-chords.md) |
+| ●●●○○ | 41168 | Un cercle tangent et une corde parallèle | [md](grade-10/geometry/3/41168-a-tangent-circle-and-a-parallel-chord.md) |
 | ●●●●○ | 0259 | Sept segments, un triangle | [md](grade-10/geometry/4/0259-seven-segments-form-a-triangle.md) |
 | ●●●●○ | 0360 | Construire toutes les racines carrées | [md](grade-10/geometry/4/0360-constructing-every-square-root.md) |
 | ●●●●○ | 0381 | Le triangle des points de partage | [md](grade-10/geometry/4/0381-triangle-of-the-division-points.md) |

@@ -15131,6 +15131,39 @@
     ]
   },
   {
+    "id": "41162",
+    "title": "Un cercle de diamètre [AC] et une bissectrice",
+    "grade": 8,
+    "theme": "geometry",
+    "difficulty": 2,
+    "duration_min": 10,
+    "tags": [
+      "cercle-de-diametre",
+      "bissectrice",
+      "triangle-isocele",
+      "cas-d-egalite"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41168"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Маги и Джинны», листок «Углы в окружности» (К. Т. Гадахабадзе)",
+      "reference": "mathcool-2026-08-10-ugly-v-okruzhnosti.pdf, задача 2",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-10-ugly-v-okruzhnosti.pdf"
+    },
+    "path": "grade-08/geometry/2/41162-a-circle-on-ac-and-a-bisector.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
     "id": "4210",
     "title": "Sept et trois dans un triangle isocèle",
     "grade": 8,
@@ -73829,6 +73862,38 @@
     ]
   },
   {
+    "id": "41161",
+    "title": "Deux angles inscrits sur papier quadrillé",
+    "grade": 10,
+    "theme": "geometry",
+    "difficulty": 1,
+    "duration_min": 10,
+    "tags": [
+      "angle-inscrit",
+      "quadrillage",
+      "cercle"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41163"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Маги и Джинны», листок «Углы в окружности» (К. Т. Гадахабадзе)",
+      "reference": "mathcool-2026-08-10-ugly-v-okruzhnosti.pdf, задача 1",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-10-ugly-v-okruzhnosti.pdf"
+    },
+    "path": "grade-10/geometry/1/41161-two-inscribed-angles-on-squared-paper.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
     "id": "10020",
     "title": "Deux centres de cercles et un carré",
     "grade": 10,
@@ -74117,6 +74182,139 @@
     "path": "grade-10/geometry/2/17804-centroid-and-a-sum-of-three-vectors.md",
     "sections": [
       "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41163",
+    "title": "Trois angles entre les diagonales d'un pentagone",
+    "grade": 10,
+    "theme": "geometry",
+    "difficulty": 2,
+    "duration_min": 15,
+    "tags": [
+      "angle-inscrit",
+      "pentagone",
+      "cercle"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41161",
+      "41165"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Маги и Джинны», листок «Углы в окружности» (К. Т. Гадахабадзе)",
+      "reference": "mathcool-2026-08-10-ugly-v-okruzhnosti.pdf, задача 3",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-10-ugly-v-okruzhnosti.pdf"
+    },
+    "path": "grade-10/geometry/2/41163-three-angles-between-the-diagonals-of-a-pentagon.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41164",
+    "title": "Un hexagone inscrit avec quatre côtés égaux",
+    "grade": 10,
+    "theme": "geometry",
+    "difficulty": 2,
+    "duration_min": 15,
+    "tags": [
+      "angle-inscrit",
+      "hexagone",
+      "arcs",
+      "corde"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41165"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Маги и Джинны», листок «Углы в окружности» (К. Т. Гадахабадзе)",
+      "reference": "mathcool-2026-08-10-ugly-v-okruzhnosti.pdf, задача 4",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-10-ugly-v-okruzhnosti.pdf"
+    },
+    "path": "grade-10/geometry/2/41164-an-inscribed-hexagon-with-four-equal-sides.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41165",
+    "title": "Un pentagone dont un côté est égal au rayon",
+    "grade": 10,
+    "theme": "geometry",
+    "difficulty": 2,
+    "duration_min": 15,
+    "tags": [
+      "angle-inscrit",
+      "pentagone",
+      "arcs",
+      "triangle-equilateral"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41163",
+      "41164"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Маги и Джинны», листок «Углы в окружности» (К. Т. Гадахабадзе)",
+      "reference": "mathcool-2026-08-10-ugly-v-okruzhnosti.pdf, задача 5",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-10-ugly-v-okruzhnosti.pdf"
+    },
+    "path": "grade-10/geometry/2/41165-a-pentagon-with-a-side-equal-to-the-radius.md",
+    "sections": [
+      "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41166",
+    "title": "Deux cordes perpendiculaires et un angle de 20°",
+    "grade": 10,
+    "theme": "geometry",
+    "difficulty": 2,
+    "duration_min": 15,
+    "tags": [
+      "angle-inscrit",
+      "perpendiculaire",
+      "somme-des-angles"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41167"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Маги и Джинны», листок «Углы в окружности» (К. Т. Гадахабадзе)",
+      "reference": "mathcool-2026-08-10-ugly-v-okruzhnosti.pdf, задача 6",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-10-ugly-v-okruzhnosti.pdf"
+    },
+    "path": "grade-10/geometry/2/41166-two-perpendicular-chords-and-an-angle-of-twenty-degrees.md",
+    "sections": [
       "Hints",
       "Solution",
       "Statement"
@@ -76038,6 +76236,76 @@
     ]
   },
   {
+    "id": "41167",
+    "title": "Les milieux de quatre arcs et deux cordes perpendiculaires",
+    "grade": 10,
+    "theme": "geometry",
+    "difficulty": 3,
+    "duration_min": 20,
+    "tags": [
+      "angle-inscrit",
+      "arcs",
+      "corde",
+      "perpendiculaire"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41166"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Маги и Джинны», листок «Углы в окружности» (К. Т. Гадахабадзе)",
+      "reference": "mathcool-2026-08-10-ugly-v-okruzhnosti.pdf, задача 7",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-10-ugly-v-okruzhnosti.pdf"
+    },
+    "path": "grade-10/geometry/3/41167-midpoints-of-four-arcs-and-two-perpendicular-chords.md",
+    "sections": [
+      "Going further",
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
+    "id": "41168",
+    "title": "Un cercle tangent et une corde parallèle",
+    "grade": 10,
+    "theme": "geometry",
+    "difficulty": 3,
+    "duration_min": 20,
+    "tags": [
+      "tangente",
+      "angle-inscrit",
+      "bissectrice",
+      "corde",
+      "paralleles",
+      "angle-tangentiel"
+    ],
+    "adapted_from": null,
+    "see_also": [
+      "41162",
+      "7225"
+    ],
+    "same_as": [],
+    "created": "2026-12-04",
+    "source": {
+      "name": "MathCool, Грузия, август 2026 г., группа «Маги и Джинны», листок «Углы в окружности» (К. Т. Гадахабадзе)",
+      "reference": "mathcool-2026-08-10-ugly-v-okruzhnosti.pdf, задача 8",
+      "url": "",
+      "original_language": "ru",
+      "local_copy": "sources/originals/mathcool/mathcool-2026-08-10-ugly-v-okruzhnosti.pdf"
+    },
+    "path": "grade-10/geometry/3/41168-a-tangent-circle-and-a-parallel-chord.md",
+    "sections": [
+      "Hints",
+      "Solution",
+      "Statement"
+    ]
+  },
+  {
     "id": "4815",
     "title": "Des angles qui se suivent régulièrement",
     "grade": 10,
@@ -76541,7 +76809,8 @@
     ],
     "adapted_from": null,
     "see_also": [
-      "7438"
+      "7438",
+      "41168"
     ],
     "same_as": [],
     "created": "2026-09-20",

@@ -1,0 +1,13 @@
+{
+  "unit": "dzhinny-2026-08-10-ugly-v-okruzhnosti",
+  "source": "mathcool",
+  "title": "Углы в окружности, groupe « Маги и Джинны », 10 août 2026 (К. Т. Гадахабадзе)",
+  "files": ["sources/originals/mathcool/mathcool-2026-08-10-ugly-v-okruzhnosti.pdf"],
+  "scope": "problèmes 1 à 8, deux pages",
+  "id_block": ["41161", "41180"],
+  "status": "done",
+  "imported": ["41161", "41162", "41163", "41164", "41165", "41166", "41167", "41168"],
+  "skipped": [],
+  "notes": "Feuille sans solutions : réponses établies à l'import (45° et 135°, l'angle B, 100°, 210°, 35°). Les deux figures (cercles sur quadrillage, pentagone et ses diagonales) sont redessinées en SVG ; les positions de A, B, C ont été relevées sur l'image et vérifiées sur le cercle. Problème 2 en 4e (seul l'angle droit dans un demi-cercle sert), les autres en 2de comme les autres exercices sur l'angle inscrit. Les huit problèmes forment la séance seances/group2/2026-12-05, dans l'ordre de la feuille. Le fichier PDF reçu s'appelle Джинны-geometry-2026-08-08-…, mais l'en-tête de la feuille dit 10 августа.",
+  "updated": "2026-12-04"
+}
