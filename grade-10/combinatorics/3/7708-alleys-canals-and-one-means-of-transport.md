@@ -7,7 +7,7 @@ difficulty: 3
 duration_min: 35
 tags: [graphe, connexite, deux-couleurs, raisonnement-par-l-absurde]
 adapted_from: null
-see_also: []
+see_also: ["41931"]
 same_as: []
 created: 2026-09-20
 source:

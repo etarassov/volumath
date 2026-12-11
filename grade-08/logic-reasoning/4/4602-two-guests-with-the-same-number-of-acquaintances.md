@@ -7,7 +7,7 @@ difficulty: 4
 duration_min: 25
 tags: [tiroirs, connaissances, demonstration, cas-extreme]
 adapted_from: null
-see_also: ["0285"]
+see_also: ["0285", "42309"]
 same_as: []
 created: 2026-09-19
 source:

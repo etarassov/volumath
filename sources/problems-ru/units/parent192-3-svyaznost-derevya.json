@@ -1,0 +1,210 @@
+{
+  "unit": "parent192-3-svyaznost-derevya",
+  "source": "problems-ru",
+  "title": "Теория графов (parent=192), part 3",
+  "files": [
+    "sources/originals/problems-ru-192/problems.json"
+  ],
+  "scope": "problèmes 31098, 31354, 31355, 35089, 64656, 64724, 65392, 65735, 65816, 67175, 73723, 78492, 78653, 79244, 79305, 79307, 97787, 97890, 97990, 98053, 98057, 98111, 98192, 98465, 98596, 98603, 104056, 105148, 107854, 109698, 109740, 109755, 109778, 109800, 110030, 110038, 110068, 110200, 111260, 30759, 30784, 30785, 30786, 30787, 30788, 30789, 30790, 30791, 30793, 30794, 30806, 30812, 30813, 31099, 32995, 35199",
+  "problems": [
+    "31098",
+    "31354",
+    "31355",
+    "35089",
+    "64656",
+    "64724",
+    "65392",
+    "65735",
+    "65816",
+    "67175",
+    "73723",
+    "78492",
+    "78653",
+    "79244",
+    "79305",
+    "79307",
+    "97787",
+    "97890",
+    "97990",
+    "98053",
+    "98057",
+    "98111",
+    "98192",
+    "98465",
+    "98596",
+    "98603",
+    "104056",
+    "105148",
+    "107854",
+    "109698",
+    "109740",
+    "109755",
+    "109778",
+    "109800",
+    "110030",
+    "110038",
+    "110068",
+    "110200",
+    "111260",
+    "30759",
+    "30784",
+    "30785",
+    "30786",
+    "30787",
+    "30788",
+    "30789",
+    "30790",
+    "30791",
+    "30793",
+    "30794",
+    "30806",
+    "30812",
+    "30813",
+    "31099",
+    "32995",
+    "35199"
+  ],
+  "id_block": [
+    "42001",
+    "42100"
+  ],
+  "status": "done",
+  "imported": [
+    "42001",
+    "42002",
+    "42003",
+    "42004",
+    "42005",
+    "42006",
+    "42007",
+    "42008",
+    "42009",
+    "42010",
+    "42011",
+    "42012",
+    "42013",
+    "42014",
+    "42015",
+    "42016",
+    "42017",
+    "42018",
+    "42019",
+    "42020",
+    "42021",
+    "42022",
+    "42023",
+    "42024",
+    "42025",
+    "42026",
+    "42027",
+    "42028",
+    "42029",
+    "42030",
+    "42031",
+    "42032"
+  ],
+  "skipped": [
+    {
+      "ref": "35089",
+      "reason": "Doublon d'un exercice déjà en base au même niveau : 8118 (« L'avion ou le bateau, il en reste toujours un ») et 7708."
+    },
+    {
+      "ref": "79305",
+      "reason": "Doublon de 8708 (« Routes en béton et sentiers de terre »), même niveau (2de)."
+    },
+    {
+      "ref": "30786",
+      "reason": "Déjà couvert : la question 1 de 32995 (importé en 42004) et la question 2 de 31098 (42013) demandent la même existence d'une feuille."
+    },
+    {
+      "ref": "30789",
+      "reason": "Cas particulier de la question 2 de 32995 (42004) : mêmes données, 101 villes au lieu de 57."
+    },
+    {
+      "ref": "30790",
+      "reason": "Réciproque déjà traitée par la question 5 de 31098 (42013)."
+    },
+    {
+      "ref": "30793",
+      "reason": "Même problème que 79244 (importé en 42011), énoncé en termes de graphe ; l'indice (arbre couvrant, feuille) figure dans 42011."
+    },
+    {
+      "ref": "31099",
+      "reason": "Fusionné avec 30791 dans 42009 (question 1 : filet 5 × 10)."
+    },
+    {
+      "ref": "30784",
+      "reason": "Fusionné avec 30785 et 30788 dans 42014."
+    },
+    {
+      "ref": "30785",
+      "reason": "Fusionné avec 30784 et 30788 dans 42014."
+    },
+    {
+      "ref": "30788",
+      "reason": "Fusionné avec 30784 et 30785 dans 42014."
+    },
+    {
+      "ref": "64724",
+      "reason": "L'exemple à 21 composantes (fig. de 98192) est à construire à la main ; non réglé, non importé."
+    },
+    {
+      "ref": "98192",
+      "reason": "Même sujet que 64724 : contre-exemple à 21 parties dont la figure n'est pas disponible en SVG et que je n'ai pas reconstruit."
+    },
+    {
+      "ref": "97890",
+      "reason": "Géométrie (angles autour d'un point, polyèdre en dimension 3), niveau très élevé, hors du thème graphes."
+    },
+    {
+      "ref": "98053",
+      "reason": "Géométrie des solides (dodécaèdre et icosaèdre) : demande des figures de solides, pas un problème de graphes à portée du club."
+    },
+    {
+      "ref": "98596",
+      "reason": "Preuve fondée sur le théorème d'intersection des lignes brisées et sur des figures de grilles 3 × 3 et 5 × 5 : trop long pour un club, non importé."
+    },
+    {
+      "ref": "98603",
+      "reason": "Même sujet que 98596 (grilles 3 × 3 et 7 × 7), même raison."
+    },
+    {
+      "ref": "109698",
+      "reason": "Preuve par étude de cas très longue (cycles impairs minimaux), niveau recherche pour le club."
+    },
+    {
+      "ref": "109740",
+      "reason": "Niveau Tournoi des villes 5 étoiles, preuve d'extremum sur des appariements d'arbres, trop avancé pour le club."
+    },
+    {
+      "ref": "109755",
+      "reason": "Coloration de graphes orientés en 1014 classes : trop technique."
+    },
+    {
+      "ref": "109778",
+      "reason": "Chemin hamiltonien et dominations, plusieurs pages de cas, trop technique."
+    },
+    {
+      "ref": "109800",
+      "reason": "Déjà en base : 11429 (« Des compagnies aériennes et k + 2 groupes de villes »), même niveau."
+    },
+    {
+      "ref": "110030",
+      "reason": "Coloration des graphes à nombre borné de cycles impairs, récurrence très technique."
+    },
+    {
+      "ref": "110038",
+      "reason": "Même sujet que 110030, même raison."
+    },
+    {
+      "ref": "110068",
+      "reason": "Récurrence sur ensembles reliés à la tour, preuve par parties M, N, L délicate ; non importé."
+    },
+    {
+      "ref": "110200",
+      "reason": "Jeu des deux ministres sur graphe orienté, preuve avec ensembles U et V, trop technique pour le club."
+    }
+  ],
+  "notes": "32 exercices importés (42001 à 42032) à partir de 31 problèmes ou groupes de problèmes sur 56 ; 25 références écartées : 4 doublons de la base, 10 fusionnées ou subsumées dans un exercice importé, 11 écartées pour difficulté ou figures. Vérifications par script : 97787 (25 jetons : deux composantes à 25, une seule à 26), 65816 (composantes de 1, 14, 14 et 196 cases, chemin hamiltonien dans les 196), 67175 (simulation de l'exemple : Guépards 100, Tortues 50), 73723 (force brute pour n = 2 et 3 : aucun cas ne casse avec n − 1 annulations, les cas à n annulations sont bien ceux décrits), 111260 (force brute sur les grilles 1×1, 1×2, 2×2, 1×3, 2×3 : le gagnant suit la parité de m + n), 30812 (20 000 arbres aléatoires), 30813 (il y a bien 6 arbres à 6 sommets), 30794 (borne 2n − 4), 65735 (jeu minimax : 6 requêtes pour n = 4, 10 pour n = 5), 105148 (exemple de 3 × 7 arêtes en moulin à vent, vérifié connexe), 64656 (force brute : minimum 13 cubes). Erreur de la source : sur la page de 64656 la réponse est « 14 cubes » mais la solution décrit 13 cubes conservés ; les deux sont cohérents (on enlève 14 cubes), mais l'énoncé demande ce qu'on enlève. Doublons possibles entre unités : 31098 ↔ 32995/35199/30786/30789/30790 (même théorie des arbres, tous dans ce lot) ; 105148 (trois compagnies) proche de 41775/41776 mais problème différent ; 98057/104056 (tartes) liés par see_also 42026/42027 ; 109800 (k compagnies, k + 2 groupes) déjà en base sous 11429. Liens see_also ajoutés dans des fichiers existants : 0234, 2021, 2023, 2025, 4224.",
+  "updated": "2026-12-11"
+}

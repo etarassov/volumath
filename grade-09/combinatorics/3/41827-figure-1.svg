@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 250" width="290" height="250">
+<rect width="290" height="250" fill="#fff"/>
+<line x1="50" y1="210" x2="50" y2="90" stroke="#000" stroke-width="2"/>
+<line x1="50" y1="210" x2="120" y2="165" stroke="#000" stroke-width="2" stroke-dasharray="5,4"/>
+<line x1="50" y1="210" x2="170" y2="210" stroke="#000" stroke-width="2"/>
+<line x1="50" y1="90" x2="120" y2="45" stroke="#000" stroke-width="2"/>
+<line x1="50" y1="90" x2="170" y2="90" stroke="#000" stroke-width="2"/>
+<line x1="120" y1="165" x2="120" y2="45" stroke="#000" stroke-width="2" stroke-dasharray="5,4"/>
+<line x1="120" y1="165" x2="240" y2="165" stroke="#000" stroke-width="2" stroke-dasharray="5,4"/>
+<line x1="120" y1="45" x2="240" y2="45" stroke="#000" stroke-width="2"/>
+<line x1="170" y1="210" x2="170" y2="90" stroke="#000" stroke-width="2"/>
+<line x1="170" y1="210" x2="240" y2="165" stroke="#000" stroke-width="2"/>
+<line x1="170" y1="90" x2="240" y2="45" stroke="#000" stroke-width="2"/>
+<line x1="240" y1="165" x2="240" y2="45" stroke="#000" stroke-width="2"/>
+<circle cx="50" cy="210" r="3.5" fill="#000"/>
+<circle cx="170" cy="210" r="3.5" fill="#000"/>
+<circle cx="240" cy="165" r="3.5" fill="#000"/>
+<circle cx="120" cy="165" r="3.5" fill="#000"/>
+<circle cx="50" cy="90" r="3.5" fill="#000"/>
+<circle cx="170" cy="90" r="3.5" fill="#000"/>
+<circle cx="240" cy="45" r="3.5" fill="#000"/>
+<circle cx="120" cy="45" r="3.5" fill="#000"/>
+<text x="38" y="224" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#000">A</text>
+<text x="182" y="226" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#000">B</text>
+<text x="254" y="169" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#000">C</text>
+<text x="110" y="159" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#000">D</text>
+<text x="38" y="86" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#000">E</text>
+<text x="182" y="84" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#000">F</text>
+<text x="252" y="41" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#000">G</text>
+<text x="112" y="35" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#000">H</text>
+<text x="50.0" y="155.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#1a4fa0" stroke="#fff" stroke-width="5" paint-order="stroke">−6</text>
+<text x="85.0" y="192.5" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#1a4fa0" stroke="#fff" stroke-width="5" paint-order="stroke">1</text>
+<text x="110.0" y="215.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#1a4fa0" stroke="#fff" stroke-width="5" paint-order="stroke">5</text>
+<text x="85.0" y="72.5" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#1a4fa0" stroke="#fff" stroke-width="5" paint-order="stroke">2</text>
+<text x="95.6" y="95.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#1a4fa0" stroke="#fff" stroke-width="5" paint-order="stroke">4</text>
+<text x="120.0" y="134.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#1a4fa0" stroke="#fff" stroke-width="5" paint-order="stroke">3</text>
+<text x="180.0" y="170.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#1a4fa0" stroke="#fff" stroke-width="5" paint-order="stroke">−4</text>
+<text x="180.0" y="50.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#1a4fa0" stroke="#fff" stroke-width="5" paint-order="stroke">−5</text>
+<text x="170.0" y="155.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#1a4fa0" stroke="#fff" stroke-width="5" paint-order="stroke">−3</text>
+<text x="205.0" y="192.5" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#1a4fa0" stroke="#fff" stroke-width="5" paint-order="stroke">−2</text>
+<text x="205.0" y="72.5" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#1a4fa0" stroke="#fff" stroke-width="5" paint-order="stroke">−1</text>
+<text x="240.0" y="110.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#1a4fa0" stroke="#fff" stroke-width="5" paint-order="stroke">6</text>
+</svg>

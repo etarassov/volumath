@@ -7,7 +7,7 @@ difficulty: 3
 duration_min: 25
 tags: [double-comptage, triangulation, somme-des-angles, carre]
 adapted_from: null
-see_also: []
+see_also: ["42118"]
 same_as: []
 created: 2026-10-25
 source:

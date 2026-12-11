@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 230" width="300" height="230">
+<line x1="30" y1="200" x2="270" y2="200" stroke="#000" stroke-width="2" stroke-linecap="round" />
+<line x1="270" y1="200" x2="150" y2="20" stroke="#000" stroke-width="2" stroke-linecap="round" />
+<line x1="150" y1="20" x2="30" y2="200" stroke="#000" stroke-width="2" stroke-linecap="round" />
+<line x1="150.0" y1="170.0" x2="180.0" y2="125.0" stroke="#000" stroke-width="2" stroke-linecap="round" />
+<line x1="180.0" y1="125.0" x2="120.0" y2="125.0" stroke="#000" stroke-width="2" stroke-linecap="round" />
+<line x1="120.0" y1="125.0" x2="150.0" y2="170.0" stroke="#000" stroke-width="2" stroke-linecap="round" />
+<line x1="150.0" y1="170.0" x2="30" y2="200" stroke="#000" stroke-width="2" stroke-linecap="round" />
+<line x1="150.0" y1="170.0" x2="270" y2="200" stroke="#000" stroke-width="2" stroke-linecap="round" />
+<line x1="180.0" y1="125.0" x2="270" y2="200" stroke="#000" stroke-width="2" stroke-linecap="round" />
+<line x1="180.0" y1="125.0" x2="150" y2="20" stroke="#000" stroke-width="2" stroke-linecap="round" />
+<line x1="120.0" y1="125.0" x2="150" y2="20" stroke="#000" stroke-width="2" stroke-linecap="round" />
+<line x1="120.0" y1="125.0" x2="30" y2="200" stroke="#000" stroke-width="2" stroke-linecap="round" />
+<circle cx="30" cy="200" r="5" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="270" cy="200" r="5" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="150" cy="20" r="5" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="150.0" cy="170.0" r="5" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="180.0" cy="125.0" r="5" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="120.0" cy="125.0" r="5" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="16" y="214" font-size="14" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">A</text>
+<text x="284" y="214" font-size="14" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">B</text>
+<text x="150" y="10" font-size="14" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">C</text>
+<text x="150.0" y="188.0" font-size="14" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">D</text>
+<text x="196.0" y="125.0" font-size="14" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">E</text>
+<text x="104.0" y="125.0" font-size="14" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">F</text>
+</svg>

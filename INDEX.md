@@ -2,7 +2,7 @@
 
 Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 
-4294 exercice(s).
+4507 exercice(s).
 
 ## 4e
 
@@ -125,6 +125,7 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●○○○ | 41255 | Toute somme de plus de sept euros avec des billets de 3 et de 5 | [md](grade-08/arithmetic/2/41255-every-sum-above-seven-with-notes-of-three-and-five.md) |
 | ●●○○○ | 41729 | Les nombres remarquables à trois chiffres | [md](grade-08/arithmetic/2/41729-remarkable-three-digit-numbers.md) |
 | ●●○○○ | 41742 | Le double du nombre de chiffres écrits | [md](grade-08/arithmetic/2/41742-twice-the-number-of-digits-written.md) |
+| ●●○○○ | 41819 | Les lettres de l'équipe | [md](grade-08/arithmetic/2/41819-the-letters-of-the-friends.md) |
 | ●●●○○ | 0001 | Parité de n² + n | [md](grade-08/arithmetic/3/0001-parity-of-n-squared-plus-n.md) |
 | ●●●○○ | 0104 | Le nombre écrit au tableau | [md](grade-08/arithmetic/3/0104-the-number-on-the-board.md) |
 | ●●●○○ | 0106 | La pyramide de carreaux | [md](grade-08/arithmetic/3/0106-pyramid-of-odd-numbers.md) |
@@ -500,6 +501,8 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●○○○○ | 41626 | Les nombres sympathiques : quatre chiffres, tous impairs | [md](grade-08/combinatorics/1/41626-four-digit-numbers-with-only-odd-digits.md) |
 | ●○○○○ | 41627 | Une tour noire et une tour blanche qui ne se menacent pas | [md](grade-08/combinatorics/1/41627-black-and-white-rooks-that-do-not-attack.md) |
 | ●○○○○ | 41628 | Dix-sept parallèles et vingt-quatre méridiens sur un globe | [md](grade-08/combinatorics/1/41628-seventeen-parallels-and-twenty-four-meridians.md) |
+| ●○○○○ | 41903 | Six joueurs, une partie chacun contre chacun | [md](grade-08/combinatorics/1/41903-six-chess-players.md) |
+| ●○○○○ | 42003 | Cinq points reliés : chaque segment compte | [md](grade-08/combinatorics/1/42003-five-points-joined-so-that-every-segment-matters.md) |
 | ●●○○○ | 0206 | Comparer sans compter | [md](grade-08/combinatorics/2/0206-compare-without-counting-pairs.md) |
 | ●●○○○ | 0607 | Les mots de la langue aayyaa | [md](grade-08/combinatorics/2/0607-words-of-the-aayyaa-language.md) |
 | ●●○○○ | 0705 | Pair, impair, pair, impair | [md](grade-08/combinatorics/2/0705-even-odd-even-odd.md) |
@@ -576,6 +579,30 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●○○○ | 41751 | Sans carrés ni cubes, qui est le centième ? | [md](grade-08/combinatorics/2/41751-no-squares-no-cubes-the-hundredth.md) |
 | ●●○○○ | 41759 | Repeindre les maisons après le déménagement | [md](grade-08/combinatorics/2/41759-repainting-the-houses-after-the-move.md) |
 | ●●○○○ | 41760 | Le va-et-vient d'un point sur une droite | [md](grade-08/combinatorics/2/41760-a-walk-on-a-line-the-range.md) |
+| ●●○○○ | 41801 | Neuf élèves à trois amis, onze à quatre, dix à cinq | [md](grade-08/combinatorics/2/41801-nine-pupils-with-three-friends-eleven-with-four-ten-with-five.md) |
+| ●●○○○ | 41802 | Quinze téléphones et leurs fils | [md](grade-08/combinatorics/2/41802-fifteen-telephones-and-their-wires.md) |
+| ●●○○○ | 41803 | Dix-neuf baronnies voisines | [md](grade-08/combinatorics/2/41803-nineteen-neighbouring-baronies.md) |
+| ●●○○○ | 41806 | Neuf segments qui en coupent chacun exactement trois autres | [md](grade-08/combinatorics/2/41806-nine-segments-each-crossing-exactly-three-others.md) |
+| ●●○○○ | 41809 | Points bleus et points verts reliés | [md](grade-08/combinatorics/2/41809-blue-points-and-green-points-joined.md) |
+| ●●○○○ | 41810 | Trois routes par ville et 1990 routes | [md](grade-08/combinatorics/2/41810-three-roads-per-town-and-1990-roads.md) |
+| ●●○○○ | 41811 | Quinze États et leurs voisins amis | [md](grade-08/combinatorics/2/41811-fifteen-states-and-their-friendly-neighbours.md) |
+| ●●○○○ | 41813 | Sept téléphones, trois fils chacun | [md](grade-08/combinatorics/2/41813-seven-telephones-three-wires-each.md) |
+| ●●○○○ | 41901 | Le nombre de mains serrées | [md](grade-08/combinatorics/2/41901-handshake-lemma.md) |
+| ●●○○○ | 41904 | Dix-sept élèves au club de maths | [md](grade-08/combinatorics/2/41904-seventeen-club-members.md) |
+| ●●○○○ | 41905 | Les Elfes et les Nains | [md](grade-08/combinatorics/2/41905-elves-and-dwarves.md) |
+| ●●○○○ | 41912 | Les vingt-quatre souris et la réserve de fromage | [md](grade-08/combinatorics/2/41912-mice-and-the-cheese-store.md) |
+| ●●○○○ | 42001 | L'ascenseur à deux boutons : « +7 » et « −9 » | [md](grade-08/combinatorics/2/42001-lift-with-two-buttons-plus-7-minus-9.md) |
+| ●●○○○ | 42101 | Les descendants du roi Gvidon | [md](grade-08/combinatorics/2/42101-the-descendants-of-king-gvidon.md) |
+| ●●○○○ | 42102 | Voyages gratuits pour ceux qui amènent quatre amis | [md](grade-08/combinatorics/2/42102-free-holidays-for-those-who-bring-four-friends.md) |
+| ●●○○○ | 42103 | Des segments qui se ramifient : 1001 extrémités libres ? | [md](grade-08/combinatorics/2/42103-segments-that-branch-1001-free-ends.md) |
+| ●●○○○ | 42106 | Relier des points sans croisement | [md](grade-08/combinatorics/2/42106-joining-points-without-crossings.md) |
+| ●●○○○ | 42108 | Le roi fou et ses routes à sens unique | [md](grade-08/combinatorics/2/42108-the-mad-kings-one-way-roads.md) |
+| ●●○○○ | 42115 | Trois carrés d'un seul trait | [md](grade-08/combinatorics/2/42115-three-squares-in-one-stroke.md) |
+| ●●○○○ | 42201 | Lacs et rivières : trois qui partent, quatre qui arrivent | [md](grade-08/combinatorics/2/42201-lakes-three-out-four-in.md) |
+| ●●○○○ | 42203 | Flèches sur les côtés d'un polygone | [md](grade-08/combinatorics/2/42203-arrows-on-a-polygon-two-in-two-out.md) |
+| ●●○○○ | 42204 | Chaque garçon a trois amies, chaque fille a cinq amis | [md](grade-08/combinatorics/2/42204-class-boys-three-girls-girls-five-boys.md) |
+| ●●○○○ | 42211 | Rendre les routes à sens unique pour atteindre toutes les villes | [md](grade-08/combinatorics/2/42211-one-way-roads-reaching-every-town.md) |
+| ●●○○○ | 42228 | Les chiffres de 1 à 9 en file, deux par deux multiples de 7 ou de 13 | [md](grade-08/combinatorics/2/42228-digits-one-to-nine-divisible-by-seven-or-thirteen.md) |
 | ●●●○○ | 0103 | Un bouquet de vingt et une fleurs | [md](grade-08/combinatorics/3/0103-bouquet-of-twenty-one-flowers.md) |
 | ●●●○○ | 0153 | Combien de triangles avec dix points ? | [md](grade-08/combinatorics/3/0153-triangles-from-ten-points.md) |
 | ●●●○○ | 0155 | Chemins dans un quadrillage | [md](grade-08/combinatorics/3/0155-paths-in-a-grid.md) |
@@ -655,6 +682,44 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●●○○ | 41765 | Mille neuf cent quatre-vingt-neuf échanges peuvent-ils tout remettre en place ? | [md](grade-08/combinatorics/3/41765-can-1989-swaps-restore-the-order.md) |
 | ●●●○○ | 41774 | Huit tours et deux distances égales | [md](grade-08/combinatorics/3/41774-eight-rooks-and-two-equal-distances.md) |
 | ●●●○○ | 41775 | Au plus trois vols par ville et une seule correspondance | [md](grade-08/combinatorics/3/41775-ten-cities-three-flights-one-change.md) |
+| ●●●○○ | 41804 | Sept îles, des ponts, et la rive du lac | [md](grade-08/combinatorics/3/41804-seven-islands-bridges-and-the-shore.md) |
+| ●●●○○ | 41807 | Vingt-cinq cases coloriées à voisins impairs | [md](grade-08/combinatorics/3/41807-twenty-five-shaded-cells-with-an-odd-number-of-shaded-neighbours.md) |
+| ●●●○○ | 41808 | Des degrés possibles ou non pour huit points | [md](grade-08/combinatorics/3/41808-possible-degrees-for-eight-points.md) |
+| ●●●○○ | 41812 | Trois amis jouent aux dames | [md](grade-08/combinatorics/3/41812-three-friends-play-draughts.md) |
+| ●●●○○ | 41814 | Deux mille un abonnés reliés à n autres | [md](grade-08/combinatorics/3/41814-two-thousand-and-one-subscribers-each-linked-to-n-others.md) |
+| ●●●○○ | 41815 | Un polyèdre à sept arêtes n'existe pas | [md](grade-08/combinatorics/3/41815-no-polyhedron-has-exactly-seven-edges.md) |
+| ●●●○○ | 41816 | Chevaliers et menteurs, amis et pairs | [md](grade-08/combinatorics/3/41816-knights-and-liars-friends-and-parity.md) |
+| ●●●○○ | 41817 | Trente équipes, quatre-vingt-deux matchs, deux conférences | [md](grade-08/combinatorics/3/41817-thirty-teams-eighty-two-games-two-conferences.md) |
+| ●●●○○ | 41818 | Dessiner d'un seul trait : le carré et ses diagonales | [md](grade-08/combinatorics/3/41818-drawing-in-one-stroke-the-square-and-its-diagonals.md) |
+| ●●●○○ | 41906 | Chats et chattes à l'exposition | [md](grade-08/combinatorics/3/41906-cats-at-the-show.md) |
+| ●●●○○ | 41907 | Sept garçons qui ont au moins trois frères | [md](grade-08/combinatorics/3/41907-seven-boys-three-brothers.md) |
+| ●●●○○ | 41908 | Des villes qui ont au moins la moitié des routes | [md](grade-08/combinatorics/3/41908-degree-at-least-half-connected.md) |
+| ●●●○○ | 41910 | Le tapis volant vers la ville Lointaine | [md](grade-08/combinatorics/3/41910-flying-carpet-capital-and-far-town.md) |
+| ●●●○○ | 41911 | Cent routes par ville, et une route fermée | [md](grade-08/combinatorics/3/41911-hundred-roads-one-closed.md) |
+| ●●●○○ | 41913 | Six ordinateurs et cinq couleurs de câbles | [md](grade-08/combinatorics/3/41913-six-computers-five-colours.md) |
+| ●●●○○ | 41914 | L'engin qui goudronne toutes les rues du village | [md](grade-08/combinatorics/3/41914-paving-machine-three-by-three-village.md) |
+| ●●●○○ | 41915 | Huit villes, au plus un arrêt | [md](grade-08/combinatorics/3/41915-eight-cities-one-stop.md) |
+| ●●●○○ | 42002 | L'ascenseur à deux boutons dans un immeuble de quinze étages | [md](grade-08/combinatorics/3/42002-lift-with-fifteen-floors.md) |
+| ●●●○○ | 42104 | Chevaliers, vassaux et barons | [md](grade-08/combinatorics/3/42104-knights-vassals-and-barons.md) |
+| ●●●○○ | 42105 | Un polyèdre colorié en deux couleurs | [md](grade-08/combinatorics/3/42105-a-polyhedron-painted-in-two-colours.md) |
+| ●●●○○ | 42107 | Cent cercles tracés d'un seul trait | [md](grade-08/combinatorics/3/42107-one-hundred-circles-in-one-stroke.md) |
+| ●●●○○ | 42109 | Un cube en fil de fer : combien de morceaux, quelle longueur ? | [md](grade-08/combinatorics/3/42109-a-cube-frame-from-wire-pieces.md) |
+| ●●●○○ | 42110 | Quatre cavaliers sur un échiquier de 3 cases sur 3 | [md](grade-08/combinatorics/3/42110-four-knights-on-a-three-by-three-board.md) |
+| ●●●○○ | 42112 | Des diagonales sur un Rubik's cube | [md](grade-08/combinatorics/3/42112-diagonals-on-the-rubiks-cube.md) |
+| ●●●○○ | 42113 | Un chemin fermé sur un Rubik's cube | [md](grade-08/combinatorics/3/42113-a-closed-path-on-the-rubiks-cube.md) |
+| ●●●○○ | 42116 | Un quadrillage découpé en lignes brisées | [md](grade-08/combinatorics/3/42116-a-grid-cut-into-broken-lines.md) |
+| ●●●○○ | 42140 | La Ville Parfaite | [md](grade-08/combinatorics/3/42140-the-perfect-city.md) |
+| ●●●○○ | 42202 | Une capitale que l'on ne peut pas atteindre | [md](grade-08/combinatorics/3/42202-capital-and-hundred-cities-one-way.md) |
+| ●●●○○ | 42206 | Cinq connaissances communes : le nombre de paires de connaissances est un multiple de 3 | [md](grade-08/combinatorics/3/42206-five-common-acquaintances-pairs-divisible-by-three.md) |
+| ●●●○○ | 42207 | Deux équipes à égalité : un cycle de trois équipes | [md](grade-08/combinatorics/3/42207-equal-scores-forces-a-cycle-of-three.md) |
+| ●●●○○ | 42209 | Sept nombres sur un cercle et la divisibilité | [md](grade-08/combinatorics/3/42209-seven-numbers-on-a-circle-and-divisibility.md) |
+| ●●●○○ | 42212 | Une équipe plus forte que toutes les autres | [md](grade-08/combinatorics/3/42212-a-team-stronger-than-all-and-the-winner.md) |
+| ●●●○○ | 42230 | Le criquet qui saute de 50 cm : huit points à visiter | [md](grade-08/combinatorics/3/42230-grasshopper-jumps-fifty-centimetres-eight-points.md) |
+| ●●●○○ | 42302 | Six invités, et la table ronde pour six | [md](grade-08/combinatorics/3/42302-six-guests-any-five-can-sit-round.md) |
+| ●●●○○ | 42310 | Dix lignes de bus et leurs arrêts | [md](grade-08/combinatorics/3/42310-ten-bus-routes-any-eight-miss-a-stop.md) |
+| ●●●○○ | 42311 | Effacer des segments pour qu'il en reste trois par nœud | [md](grade-08/combinatorics/3/42311-erase-segments-grid-eleven-by-eleven.md) |
+| ●●●○○ | 42314 | Colorier un prisme avec trois couleurs | [md](grade-08/combinatorics/3/42314-prism-three-colours-every-vertex-sees-all.md) |
+| ●●●○○ | 42315 | Un cube dont les sommets portent des entiers | [md](grade-08/combinatorics/3/42315-cube-integers-divisibility-on-edges.md) |
 | ●●●●○ | 0154 | Huit tours qui ne se prennent pas | [md](grade-08/combinatorics/4/0154-eight-non-attacking-rooks.md) |
 | ●●●●○ | 0157 | Des plus et des moins dans le triangle de Pascal | [md](grade-08/combinatorics/4/0157-alternating-sum-in-pascal-triangle.md) |
 | ●●●●○ | 0183 | Découper des carrés 2 × 2 | [md](grade-08/combinatorics/4/0183-cutting-two-by-two-squares.md) |
@@ -680,6 +745,10 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●●●○ | 41330 | Les nombres intéressants à dix chiffres | [md](grade-08/combinatorics/4/41330-interesting-ten-digit-numbers.md) |
 | ●●●●○ | 41414 | Dix enfants en cercle à ranger par taille | [md](grade-08/combinatorics/4/41414-ten-children-in-a-circle-by-height.md) |
 | ●●●●○ | 41777 | Un réseau de bus où deux lignes se croisent exactement une fois | [md](grade-08/combinatorics/4/41777-a-bus-network-where-two-routes-share-one-stop.md) |
+| ●●●●○ | 41820 | Fermer des routes sans couper le pays | [md](grade-08/combinatorics/4/41820-closing-roads-without-cutting-the-country.md) |
+| ●●●●○ | 41916 | Les agrafes en U et l'armature du cube | [md](grade-08/combinatorics/4/41916-u-shaped-wire-pieces-cube-frame.md) |
+| ●●●●○ | 41917 | Numéroter les arêtes du cube, avec un numéro de trop | [md](grade-08/combinatorics/4/41917-cube-edges-twelve-of-thirteen.md) |
+| ●●●●○ | 42114 | Neuf convives, quatre repas | [md](grade-08/combinatorics/4/42114-nine-guests-four-dinners.md) |
 | ●●●●● | 0235 | Trois amis ou trois inconnus | [md](grade-08/combinatorics/5/0235-three-friends-or-three-strangers.md) |
 | ●●●●● | 0585 | Le tournoi du baron de Münchhausen | [md](grade-08/combinatorics/5/0585-baron-chess-tournament-replays.md) |
 | ●●●●● | 17834 | Des juges qui ne sont pas d'accord | [md](grade-08/combinatorics/5/17834-judges-who-disagree.md) |
@@ -845,6 +914,9 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●●○○ | 8634 | Six nids et six oiseaux | [md](grade-08/coloring/3/8634-six-nests-and-six-birds.md) |
 | ●●●○○ | 11233 | Rassembler les pièces en diagonale | [md](grade-08/coloring/3/11233-gathering-the-pieces-diagonally.md) |
 | ●●●○○ | 11639 | Faire apparaître 2017 dans les neuf cases | [md](grade-08/coloring/3/11639-writing-2017-in-all-nine-cells.md) |
+| ●●●○○ | 42111 | Une tour qui avance d'une case à la fois | [md](grade-08/coloring/3/42111-a-rook-that-moves-one-square-at-a-time.md) |
+| ●●●○○ | 42210 | Une fourmi sur les arêtes d'un cube : 25 passages, puis 20 | [md](grade-08/coloring/3/42210-ant-on-the-cube-twenty-five-and-twenty.md) |
+| ●●●○○ | 42229 | Le plus long trajet du touriste dans la vieille ville | [md](grade-08/coloring/3/42229-tourist-longest-walk-in-the-old-town.md) |
 | ●●●●○ | 0184 | La case qui reste libre | [md](grade-08/coloring/4/0184-uncovered-cell-in-a-five-by-five-square.md) |
 | ●●●●○ | 0810 | Le carrelage cassé | [md](grade-08/coloring/4/0810-the-broken-floor-tile.md) |
 | ●●●●○ | 0815 | Un chemin par les quatorze villes | [md](grade-08/coloring/4/0815-a-path-through-fourteen-towns.md) |
@@ -1499,6 +1571,7 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●○○○ | 41514 | Colorier exactement un tiers du carré | [md](grade-09/combinatorics/2/41514-colouring-a-third-of-the-square.md) |
 | ●●○○○ | 41522 | Vingt espions et des dénonciations réciproques | [md](grade-09/combinatorics/2/41522-twenty-spies-and-mutual-denunciations.md) |
 | ●●○○○ | 41637 | Une commission de huit personnes avec au moins un mathématicien | [md](grade-09/combinatorics/2/41637-a-committee-with-at-least-one-mathematician.md) |
+| ●●○○○ | 42119 | Sept lacs, dix canaux : le pays des îles | [md](grade-09/combinatorics/2/42119-seven-lakes-ten-canals-with-euler.md) |
 | ●●●○○ | 0252 | Trois, quatre ou cinq amis dans la classe | [md](grade-09/combinatorics/3/0252-counting-friendships-in-a-class.md) |
 | ●●●○○ | 0279 | Neuf segments qui se croisent | [md](grade-09/combinatorics/3/0279-nine-segments-each-crossing-three.md) |
 | ●●●○○ | 0280 | Le ballon de football | [md](grade-09/combinatorics/3/0280-football-ball-patches.md) |
@@ -1614,6 +1687,45 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●●○○ | 41783 | Tout entier est un terme ou une somme de deux termes | [md](grade-09/combinatorics/3/41783-every-integer-is-a-term-or-a-sum-of-two-terms.md) |
 | ●●●○○ | 41785 | Sommes de produits de mille nombres, parmi 1959 nombres de somme 1 | [md](grade-09/combinatorics/3/41785-sum-of-products-of-one-thousand-numbers-is-below-one.md) |
 | ●●●○○ | 41787 | Un cube de côté 20 dont tous les « bâtonnets » ont pour somme 1 | [md](grade-09/combinatorics/3/41787-cube-twenty-by-twenty-by-twenty-column-sums.md) |
+| ●●●○○ | 41823 | Parcourir chaque route exactement deux fois | [md](grade-09/combinatorics/3/41823-walking-along-each-road-exactly-twice.md) |
+| ●●●○○ | 41826 | La mouche sur l'octaèdre et sur le cube | [md](grade-09/combinatorics/3/41826-the-fly-on-the-octahedron-and-the-cube.md) |
+| ●●●○○ | 41827 | Numéroter les arêtes du cube pour égaliser les sommets | [md](grade-09/combinatorics/3/41827-numbering-the-edges-of-a-cube-to-equalise-the-vertices.md) |
+| ●●●○○ | 41828 | Deux réseaux identiques ? | [md](grade-09/combinatorics/3/41828-two-identical-networks.md) |
+| ●●●○○ | 41829 | Cinquante savants et la table ronde | [md](grade-09/combinatorics/3/41829-fifty-scientists-and-the-round-table.md) |
+| ●●●○○ | 41832 | Un ami, un ennemi, et deux clubs neutres | [md](grade-09/combinatorics/3/41832-one-friend-one-enemy-and-two-neutral-clubs.md) |
+| ●●●○○ | 41834 | Colorier avec k + 1 couleurs des points reliés par des segments | [md](grade-09/combinatorics/3/41834-colouring-points-joined-by-segments-with-k-plus-1-colours.md) |
+| ●●●○○ | 41836 | Vingt élèves, au moins quatorze amis chacun : quatre amis à la fois ? | [md](grade-09/combinatorics/3/41836-twenty-pupils-fourteen-friends-each-four-mutual-friends.md) |
+| ●●●○○ | 41837 | Des chevaliers, trois ennemis chacun | [md](grade-09/combinatorics/3/41837-knights-with-three-enemies-each.md) |
+| ●●●○○ | 41909 | Cent villes et quatre-vingt-dix-huit routes fermées | [md](grade-09/combinatorics/3/41909-hundred-towns-ninety-eight-roads-closed.md) |
+| ●●●○○ | 41920 | Vingt élèves, vingt problèmes, un problème exposé chacun | [md](grade-09/combinatorics/3/41920-twenty-pupils-twenty-problems.md) |
+| ●●●○○ | 41924 | Plus de filles que de garçons, et des connaissances toutes différentes | [md](grade-09/combinatorics/3/41924-girls-boys-different-acquaintances.md) |
+| ●●●○○ | 41925 | Une boule de neige chacun, trois équipes | [md](grade-09/combinatorics/3/41925-snowballs-three-teams.md) |
+| ●●●○○ | 41926 | La ville aux trois couleurs de rues | [md](grade-09/combinatorics/3/41926-three-streets-three-colours-three-roads-out.md) |
+| ●●●○○ | 41929 | Des cubes blancs et noirs à trois voisins | [md](grade-09/combinatorics/3/41929-white-black-cubes-three-neighbours.md) |
+| ●●●○○ | 42004 | Cinquante-sept villages et un seul itinéraire | [md](grade-09/combinatorics/3/42004-villages-with-a-unique-route.md) |
+| ●●●○○ | 42005 | Au moins deux villes en impasse | [md](grade-09/combinatorics/3/42005-two-dead-end-towns.md) |
+| ●●●○○ | 42006 | Trois routes au départ de chaque ville : il y a une boucle | [md](grade-09/combinatorics/3/42006-every-town-has-three-roads.md) |
+| ●●●○○ | 42007 | Cinquante villes et au plus deux escales | [md](grade-09/combinatorics/3/42007-fifty-cities-fewest-airlines.md) |
+| ●●●○○ | 42008 | Vingt-trois couleurs sur une feuille : les paires de voisines | [md](grade-09/combinatorics/3/42008-twenty-three-colours-good-pairs.md) |
+| ●●●○○ | 42009 | Les cordes d'un filet de volley qu'on peut couper | [md](grade-09/combinatorics/3/42009-volleyball-net-ropes-to-cut.md) |
+| ●●●○○ | 42017 | Sept arbres à six sommets : deux sont identiques | [md](grade-09/combinatorics/3/42017-seven-trees-with-six-vertices.md) |
+| ●●●○○ | 42020 | Les clubs « Guépards » et « Tortues » | [md](grade-09/combinatorics/3/42020-clubs-cheetahs-and-turtles.md) |
+| ●●●○○ | 42117 | Un arbre : n points, n − 1 segments | [md](grade-09/combinatorics/3/42117-n-points-n-minus-1-segments.md) |
+| ●●●○○ | 42118 | Un carré découpé en triangles avec vingt points | [md](grade-09/combinatorics/3/42118-a-square-cut-into-triangles-with-twenty-points.md) |
+| ●●●○○ | 42121 | Cinq points reliés deux à deux sans croisement ? | [md](grade-09/combinatorics/3/42121-five-points-joined-in-pairs-no-crossing.md) |
+| ●●●○○ | 42122 | Dix points, cinq lignes par point | [md](grade-09/combinatorics/3/42122-ten-points-five-lines-each.md) |
+| ●●●○○ | 42128 | Les panneaux de chaque ville | [md](grade-09/combinatorics/3/42128-the-signs-in-every-town.md) |
+| ●●●○○ | 42129 | Autant de flèches qui arrivent que de flèches qui partent | [md](grade-09/combinatorics/3/42129-as-many-arrows-in-as-out.md) |
+| ●●●○○ | 42130 | Passer une fois par chaque ville | [md](grade-09/combinatorics/3/42130-a-tour-of-all-the-towns.md) |
+| ●●●○○ | 42208 | Les agents secrets qui se surveillent : n est impair | [md](grade-09/combinatorics/3/42208-the-agents-who-watch-each-other-n-is-odd.md) |
+| ●●●○○ | 42214 | Une route fermée pour travaux : toujours au plus trois routes | [md](grade-09/combinatorics/3/42214-a-road-closed-for-repairs-still-three-roads.md) |
+| ●●●○○ | 42216 | Deux villes ont toujours une destination commune | [md](grade-09/combinatorics/3/42216-flights-common-destination-all-reach-one-city.md) |
+| ●●●○○ | 42301 | Deux tours de tournoi, et m équipes qui ne se sont jamais rencontrées | [md](grade-09/combinatorics/3/42301-teams-two-rounds-pairwise-strangers.md) |
+| ●●●○○ | 42307 | Cent séances de club, et autant de connaissances que de séances | [md](grade-09/combinatorics/3/42307-club-hundred-meetings-acquaintances.md) |
+| ●●●○○ | 42309 | Faire connaissance sans jamais trois personnes à égalité | [md](grade-09/combinatorics/3/42309-no-three-people-with-same-number-of-acquaintances.md) |
+| ●●●○○ | 42318 | Des invités dont les connaissances sont régulièrement espacées | [md](grade-09/combinatorics/3/42318-guests-acquaintances-equally-spaced.md) |
+| ●●●○○ | 42323 | Dix enfants, et sept petits-enfants d'un même grand-père | [md](grade-09/combinatorics/3/42323-ten-children-seven-share-grandfather.md) |
+| ●●●○○ | 42325 | Un cercle de convives en nombre pair | [md](grade-09/combinatorics/3/42325-even-circle-of-acquaintances.md) |
 | ●●●●○ | 3222 | Les nombres montants divisibles par 15 | [md](grade-09/combinatorics/4/3222-climbing-numbers-divisible-by-fifteen.md) |
 | ●●●●○ | 4223 | Dix personnes et quatorze inimitiés | [md](grade-09/combinatorics/4/4223-ten-people-and-fourteen-feuds.md) |
 | ●●●●○ | 4420 | Cinq personnes, autant d'amis | [md](grade-09/combinatorics/4/4420-five-people-same-number-of-friends.md) |
@@ -1711,6 +1823,58 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●●●○ | 41779 | Dix cordes qui ne se coupent pas entre vingt points | [md](grade-09/combinatorics/4/41779-twenty-points-ten-non-crossing-chords.md) |
 | ●●●●○ | 41782 | Vingt et un points sur un cercle et cent petits arcs | [md](grade-09/combinatorics/4/41782-twenty-one-points-a-hundred-short-arcs.md) |
 | ●●●●○ | 41784 | Des un devant des zéros, avec un nombre pair ou impair de chiffres entre eux | [md](grade-09/combinatorics/4/41784-ones-and-zeros-even-and-odd-gaps.md) |
+| ●●●●○ | 41821 | Le facteur d'une ville en damier 5 × 5 | [md](grade-09/combinatorics/4/41821-the-postman-of-a-five-by-five-city.md) |
+| ●●●●○ | 41822 | Parcourir chaque route exactement une fois | [md](grade-09/combinatorics/4/41822-walking-along-each-road-exactly-once.md) |
+| ●●●●○ | 41824 | Tracer une figure en levant le crayon n − 1 fois | [md](grade-09/combinatorics/4/41824-drawing-a-figure-lifting-the-pencil-n-minus-1-times.md) |
+| ●●●●○ | 41825 | Des sens uniques sans rien perdre | [md](grade-09/combinatorics/4/41825-one-way-streets-without-losing-anything.md) |
+| ●●●●○ | 41830 | Cent deux élèves et quatre élèves au même nombre de connaissances | [md](grade-09/combinatorics/4/41830-one-hundred-and-two-pupils-and-four-with-the-same-number-of-acquaintances.md) |
+| ●●●●○ | 41831 | Trois amis ou quatre amis : neuf personnes, dix-huit personnes | [md](grade-09/combinatorics/4/41831-three-or-four-mutual-friends-nine-people-eighteen-people.md) |
+| ●●●●○ | 41833 | Vingt cartes dont les faces visibles sont toutes différentes | [md](grade-09/combinatorics/4/41833-twenty-cards-with-all-visible-numbers-different.md) |
+| ●●●●○ | 41835 | Un réseau de dix postes qui résiste à deux pannes | [md](grade-09/combinatorics/4/41835-a-network-of-ten-stations-that-survives-two-failures.md) |
+| ●●●●○ | 41838 | Les routes à sens unique de Léonardie | [md](grade-09/combinatorics/4/41838-the-one-way-roads-of-leonardia.md) |
+| ●●●●○ | 41839 | Sommets d'un polyèdre où se rencontrent trois couleurs | [md](grade-09/combinatorics/4/41839-polyhedron-vertices-where-three-colours-meet.md) |
+| ●●●●○ | 41918 | Une figure sur l'échiquier avec k cases noires | [md](grade-09/combinatorics/4/41918-polygon-on-chessboard-black-cells.md) |
+| ●●●●○ | 41919 | Les fils de vingt téléphones et leurs couleurs | [md](grade-09/combinatorics/4/41919-twenty-phones-wires-colours.md) |
+| ●●●●○ | 41921 | Au congrès, deux savants de même popularité n'ont pas d'ami commun | [md](grade-09/combinatorics/4/41921-congress-no-common-friends.md) |
+| ●●●●○ | 41922 | Vingt-cinq camarades, vingt-cinq nombres d'amis différents | [md](grade-09/combinatorics/4/41922-theo-class-different-numbers-of-friends.md) |
+| ●●●●○ | 41923 | Quatre cent cinquante députés se giflent, comment former une commission ? | [md](grade-09/combinatorics/4/41923-slapping-deputies-commission.md) |
+| ●●●●○ | 41927 | Le statisticien et les puissances de deux | [md](grade-09/combinatorics/4/41927-statistician-and-powers-of-two.md) |
+| ●●●●○ | 41928 | Les invités qui partent un par un | [md](grade-09/combinatorics/4/41928-party-leaving-guests.md) |
+| ●●●●○ | 41930 | Fermer une route et couper le pays en deux moitiés identiques | [md](grade-09/combinatorics/4/41930-cut-one-road-two-identical-halves.md) |
+| ●●●●○ | 41931 | Avion ou train : l'un des deux réseaux dessert tout le pays | [md](grade-09/combinatorics/4/41931-air-or-rail-every-pair.md) |
+| ●●●●○ | 41932 | Une chaîne de cinquante-quatre carrés articulés | [md](grade-09/combinatorics/4/41932-hinged-squares-covering-a-cube.md) |
+| ●●●●○ | 41933 | Une liaison fermée par compagnie | [md](grade-09/combinatorics/4/41933-airlines-one-flight-closed-each.md) |
+| ●●●●○ | 42011 | Fermer une station de métro pour travaux | [md](grade-09/combinatorics/4/42011-closing-a-metro-station.md) |
+| ●●●●○ | 42018 | Des jetons de deux couleurs, à dix ou quinze jetons d'écart | [md](grade-09/combinatorics/4/42018-tokens-with-gaps-ten-and-fifteen.md) |
+| ●●●●○ | 42019 | Une pièce qui avance de 8 ou 9 cases sur un échiquier 15 × 15 | [md](grade-09/combinatorics/4/42019-piece-moving-eight-or-nine-squares.md) |
+| ●●●●○ | 42024 | Quinze villes, trois compagnies : au moins 21 lignes | [md](grade-09/combinatorics/4/42024-fifteen-cities-three-airlines.md) |
+| ●●●●○ | 42027 | Un gâteau pour cinq ou sept personnes | [md](grade-09/combinatorics/4/42027-pie-for-five-or-seven.md) |
+| ●●●●○ | 42032 | Le cube 3 × 3 × 3 : combien de petits cubes enlever ? | [md](grade-09/combinatorics/4/42032-cube-three-by-three-by-three-removing-cubes.md) |
+| ●●●●○ | 42120 | Trois maisons, trois puits | [md](grade-09/combinatorics/4/42120-three-houses-three-wells.md) |
+| ●●●●○ | 42131 | Le chevalier du pays de Mara | [md](grade-09/combinatorics/4/42131-the-knight-of-the-land-of-mara.md) |
+| ●●●●○ | 42213 | Cent une villes, des routes à sens unique et au plus deux ou trois routes | [md](grade-09/combinatorics/4/42213-hundred-one-cities-fifty-in-fifty-out-two-roads.md) |
+| ●●●●○ | 42215 | Retourner une seule route pour pouvoir aller partout | [md](grade-09/combinatorics/4/42215-reverse-one-road-to-connect-all-cities.md) |
+| ●●●●○ | 42217 | Numéroter les joueurs : personne ne perd contre le suivant | [md](grade-09/combinatorics/4/42217-number-the-players-nobody-lost-to-the-next.md) |
+| ●●●●○ | 42218 | Le journaliste cherche la personne que tout le monde connaît | [md](grade-09/combinatorics/4/42218-the-journalist-finds-the-celebrity.md) |
+| ●●●●○ | 42221 | Mille neuf cent quatre-vingt-treize villes et au plus soixante-deux changements | [md](grade-09/combinatorics/4/42221-country-1993-towns-ninety-three-roads-sixty-two-changes.md) |
+| ●●●●○ | 42222 | Route ou rail : un seul changement de moyen de transport | [md](grade-09/combinatorics/4/42222-road-or-rail-one-change-of-transport.md) |
+| ●●●●○ | 42223 | Deux cents députés, deux cents bagarres : une commission de 67 députés sans bagarre | [md](grade-09/combinatorics/4/42223-two-hundred-deputies-two-hundred-brawls-committee-of-67.md) |
+| ●●●●○ | 42224 | Dix-sept points, trois couleurs : un triangle d'une seule couleur | [md](grade-09/combinatorics/4/42224-seventeen-points-three-colours-monochromatic-triangle.md) |
+| ●●●●○ | 42225 | Deux pays, des vols à sens unique et un circuit de quatre villes | [md](grade-09/combinatorics/4/42225-two-countries-flights-and-a-four-cycle.md) |
+| ●●●●○ | 42231 | Cent points sans triangle : combien de segments au maximum ? | [md](grade-09/combinatorics/4/42231-hundred-points-no-triangle-maximum-segments.md) |
+| ●●●●○ | 42232 | Ali Baba, la caverne en damier et les pièces sur les cases noires | [md](grade-09/combinatorics/4/42232-ali-baba-coins-on-the-black-squares.md) |
+| ●●●●○ | 42237 | Une place bleue, n places vertes et des rues à sens unique | [md](grade-09/combinatorics/4/42237-one-blue-square-and-n-green-squares.md) |
+| ●●●●○ | 42303 | Trois compagnies aériennes et un circuit qui les utilise toutes | [md](grade-09/combinatorics/4/42303-three-airlines-cycle-using-all.md) |
+| ●●●●○ | 42304 | Quarante convives et leurs connaissances communes | [md](grade-09/combinatorics/4/42304-forty-guests-common-acquaintances.md) |
+| ●●●●○ | 42305 | Le tournoi d'échecs des comédiens : combien de joueurs au plus ? | [md](grade-09/combinatorics/4/42305-actors-chess-tournament-one-and-a-half.md) |
+| ●●●●○ | 42306 | Allumer la lampe de poche avec des piles | [md](grade-09/combinatorics/4/42306-flashlight-batteries-pairs.md) |
+| ●●●●○ | 42316 | Six problèmes, mille réussites chacun | [md](grade-09/combinatorics/4/42316-six-problems-thousand-solvers-each.md) |
+| ●●●●○ | 42317 | Colorier les bouts d'allumettes | [md](grade-09/combinatorics/4/42317-matchsticks-colouring-ends.md) |
+| ●●●●○ | 42319 | Quinze segments, trois couleurs | [md](grade-09/combinatorics/4/42319-fifteen-segments-three-colours.md) |
+| ●●●●○ | 42320 | Quelqu'un qui connaît tout le monde, avec 2n + 1 personnes | [md](grade-09/combinatorics/4/42320-someone-knows-everyone-2n-plus-1.md) |
+| ●●●●○ | 42321 | Quatre couleurs de fils, trois couleurs seulement | [md](grade-09/combinatorics/4/42321-phones-four-colours-pick-exactly-three.md) |
+| ●●●●○ | 42322 | Vingt-cinq garçons, des filles et un compte exact | [md](grade-09/combinatorics/4/42322-twenty-five-boys-girls-exact-count.md) |
+| ●●●●○ | 42324 | Des routes principales en nombre impair | [md](grade-09/combinatorics/4/42324-main-roads-odd-degree-everywhere.md) |
 | ●●●●● | 12476 | Alice et les routes à sens unique | [md](grade-09/combinatorics/5/12476-alice-and-the-one-way-roads.md) |
 | ●●●●● | 12822 | Les 200 boîtes d'Alice | [md](grade-09/combinatorics/5/12822-alices-two-hundred-boxes.md) |
 | ●●●●● | 13277 | Aucune différence n'est un nombre premier | [md](grade-09/combinatorics/5/13277-no-difference-is-a-prime-number.md) |
@@ -1782,6 +1946,7 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●●○○ | 11414 | Le jeu des triangles sur un cercle | [md](grade-09/logic-reasoning/3/11414-the-game-of-triangles-on-a-circle.md) |
 | ●●●○○ | 11875 | La tondeuse et le tableau de pissenlits | [md](grade-09/logic-reasoning/3/11875-the-mower-and-the-dandelion-grid.md) |
 | ●●●○○ | 13024 | Multiplier par 9 ou effacer le dernier chiffre | [md](grade-09/logic-reasoning/3/13024-multiply-by-nine-or-erase-the-last-digit.md) |
+| ●●●○○ | 42220 | Le sorcier et les cinq jeunes filles ensorcelées | [md](grade-09/logic-reasoning/3/42220-the-sorcerer-and-the-five-enchanted-girls.md) |
 | ●●●●○ | 0257 | Trente et un examens en cinq années | [md](grade-09/logic-reasoning/4/0257-thirty-one-exams-in-five-years.md) |
 | ●●●●○ | 0431 | Cinq pêcheurs et neuf poissons | [md](grade-09/logic-reasoning/4/0431-five-fishermen-nine-fish.md) |
 | ●●●●○ | 0432 | Sherlock Holmes et les vingt-cinq insulaires | [md](grade-09/logic-reasoning/4/0432-knights-and-liars.md) |
@@ -2748,6 +2913,12 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●●○○ | 41647 | Une grenouille saute de sommet en sommet d'un triangle | [md](grade-10/combinatorics/3/41647-a-frog-jumping-around-a-triangle.md) |
 | ●●●○○ | 41654 | Un polyèdre à sommets entiers, sans autre point entier : au plus 8 sommets | [md](grade-10/combinatorics/3/41654-a-lattice-polyhedron-with-no-other-lattice-points.md) |
 | ●●●○○ | 41655 | Le nombre de façons de placer un maximum de fous est un carré parfait | [md](grade-10/combinatorics/3/41655-maximal-bishop-placements-are-a-perfect-square.md) |
+| ●●●○○ | 42014 | Un chemin unique, pas de cycle, une arête qui compte | [md](grade-10/combinatorics/3/42014-three-properties-of-trees.md) |
+| ●●●○○ | 42015 | La formule d'Euler : sommets − arêtes + faces = 2 | [md](grade-10/combinatorics/3/42015-eulers-formula-for-connected-planar-graphs.md) |
+| ●●●○○ | 42123 | Chaque région a au moins trois côtés : 2A ≥ 3F | [md](grade-10/combinatorics/3/42123-each-region-has-at-least-three-sides.md) |
+| ●●●○○ | 42124 | Au plus 3S − 6 lignes | [md](grade-10/combinatorics/3/42124-at-most-three-s-minus-six-segments.md) |
+| ●●●○○ | 42125 | Un point d'où partent au plus cinq lignes | [md](grade-10/combinatorics/3/42125-a-point-with-at-most-five-lines.md) |
+| ●●●○○ | 42126 | Dessin à deux couleurs de points : au plus A/2 régions | [md](grade-10/combinatorics/3/42126-bipartite-plane-drawings-have-few-regions.md) |
 | ●●●●○ | 0328 | En combien de morceaux n droites coupent-elles le plan ? | [md](grade-10/combinatorics/4/0328-n-lines-divide-the-plane.md) |
 | ●●●●○ | 0333 | Deux cases voisines de l'échiquier | [md](grade-10/combinatorics/4/0333-adjacent-cells-differ-by-five.md) |
 | ●●●●○ | 0383 | Les nombres qui résistent au demi-tour | [md](grade-10/combinatorics/4/0383-numbers-unchanged-upside-down.md) |
@@ -2878,6 +3049,36 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●●●○ | 41658 | Labyrinthes d'échiquier : y a-t-il plus de bons ou de mauvais ? | [md](grade-10/combinatorics/4/41658-good-mazes-and-bad-mazes-on-a-chessboard.md) |
 | ●●●●○ | 41661 | Vingt perles, dix boîtes : le nombre de choix est une puissance de 2 | [md](grade-10/combinatorics/4/41661-twenty-beads-ten-boxes-a-power-of-two.md) |
 | ●●●●○ | 41662 | Combien de triangles non isométriques dans un polygone régulier ? | [md](grade-10/combinatorics/4/41662-non-congruent-triangles-in-a-regular-polygon.md) |
+| ●●●●○ | 41840 | Un réseau dont les degrés sont 1, 1, 2, 2, ..., n, n | [md](grade-10/combinatorics/4/41840-a-network-with-degrees-1-1-2-2-up-to-n-n.md) |
+| ●●●●○ | 41841 | Vingt points, degré au moins dix : un chemin qui passe partout | [md](grade-10/combinatorics/4/41841-twenty-points-degree-at-least-ten-a-path-through-all.md) |
+| ●●●●○ | 41842 | Trente points, combien de segments sans triangle ni carré complet ? | [md](grade-10/combinatorics/4/41842-thirty-points-how-many-segments-without-a-triangle.md) |
+| ●●●●○ | 41843 | Les billets d'autocar d'Ivanov et de Petrov | [md](grade-10/combinatorics/4/41843-ivanov-and-petrovs-coach-tickets.md) |
+| ●●●●○ | 41934 | La capitale ferme la moitié de ses lignes | [md](grade-10/combinatorics/4/41934-capital-closes-half-its-flights.md) |
+| ●●●●○ | 41935 | Parmi cinquante personnes, deux ont un nombre pair de connaissances communes | [md](grade-10/combinatorics/4/41935-fifty-people-even-common-acquaintances.md) |
+| ●●●●○ | 41936 | Le plus court fil pour une armature de cube | [md](grade-10/combinatorics/4/41936-wire-cube-frame-minimal-length.md) |
+| ●●●●○ | 42010 | Visiter les cent villes en au plus 196 vols | [md](grade-10/combinatorics/4/42010-visit-all-cities-in-at-most-196-flights.md) |
+| ●●●●○ | 42012 | Dessiner sans lever le crayon : au plus deux sommets impairs | [md](grade-10/combinatorics/4/42012-draw-without-lifting-the-pencil.md) |
+| ●●●●○ | 42013 | Cinq propriétés des arbres : n − 1 arêtes et au moins deux feuilles | [md](grade-10/combinatorics/4/42013-five-facts-about-trees.md) |
+| ●●●●○ | 42016 | L'éloignement d'un sommet dans un arbre et la parité du nombre de sommets | [md](grade-10/combinatorics/4/42016-remoteness-in-a-tree.md) |
+| ●●●●○ | 42023 | Une route fermée : de 500 km à 1500 km | [md](grade-10/combinatorics/4/42023-five-hundred-kilometres.md) |
+| ●●●●○ | 42025 | Le filet de ficelles : celui qui détruit le dernier contour perd | [md](grade-10/combinatorics/4/42025-rope-grid-game-last-cut-loses.md) |
+| ●●●●○ | 42029 | Les deux marieuses : bruns et blondes en même temps | [md](grade-10/combinatorics/4/42029-two-matchmakers.md) |
+| ●●●●○ | 42127 | Un heptagone découpé en pentagones et hexagones | [md](grade-10/combinatorics/4/42127-a-heptagon-cut-into-pentagons-and-hexagons.md) |
+| ●●●●○ | 42132 | Autour de la table : jamais deux fois voisins | [md](grade-10/combinatorics/4/42132-round-table-no-two-neighbours-twice.md) |
+| ●●●●○ | 42133 | Cent villes, cent mesures | [md](grade-10/combinatorics/4/42133-a-hundred-cities-a-hundred-measurements.md) |
+| ●●●●○ | 42134 | Le scarabée et les portes à sens unique | [md](grade-10/combinatorics/4/42134-the-beetle-and-the-doors.md) |
+| ●●●●○ | 42135 | Deux découpages et la moitié de cases noires | [md](grade-10/combinatorics/4/42135-two-partitions-and-half-black.md) |
+| ●●●●○ | 42136 | Répartir des composants sur des cartes | [md](grade-10/combinatorics/4/42136-counting-placements-on-boards.md) |
+| ●●●●○ | 42138 | Les nombres de trois chiffres bout à bout | [md](grade-10/combinatorics/4/42138-three-digit-numbers-chained-end-to-start.md) |
+| ●●●●○ | 42139 | Découper un damier 9 × 9 le long des diagonales | [md](grade-10/combinatorics/4/42139-cutting-a-nine-by-nine-board-along-diagonals.md) |
+| ●●●●○ | 42219 | Les appels de la Saint-Valentin : un seul appariement possible | [md](grade-10/combinatorics/4/42219-boys-call-girls-unique-pairing-maximum-calls.md) |
+| ●●●●○ | 42226 | Le jeu de l'archipel : Olya peut toujours gagner | [md](grade-10/combinatorics/4/42226-the-archipelago-game-olya-wins.md) |
+| ●●●●○ | 42227 | Des pions sur l'échiquier 65 × 65 : au plus deux par ligne | [md](grade-10/combinatorics/4/42227-checkers-board-65-two-per-line-second-player-wins.md) |
+| ●●●●○ | 42236 | L'Anneau de pouvoir passe d'elfe en elfe | [md](grade-10/combinatorics/4/42236-the-ring-passed-among-elves-n-squared-over-four.md) |
+| ●●●●○ | 42238 | Cent juges et un classement qui plaît à la moitié d'entre eux | [md](grade-10/combinatorics/4/42238-judges-of-the-figure-cycling-contest.md) |
+| ●●●●○ | 42308 | Les chevaliers de Camelot et le sortilège de Morgane | [md](grade-10/combinatorics/4/42308-camelot-knights-morgana-spell.md) |
+| ●●●●○ | 42312 | Le Tigre et l'Âne, avec deux mille cinq points | [md](grade-10/combinatorics/4/42312-tiger-and-donkey-2005-points.md) |
+| ●●●●○ | 42326 | Deux compagnies d'arrêts pour un réseau de bus | [md](grade-10/combinatorics/4/42326-bus-routes-two-companies.md) |
 | ●●●●● | 0260 | Le plus petit club possible | [md](grade-10/combinatorics/5/0260-smallest-club-with-given-acquaintances.md) |
 | ●●●●● | 0285 | Quatre élèves qui ont autant de connaissances | [md](grade-10/combinatorics/5/0285-four-students-with-the-same-number-of-acquaintances.md) |
 | ●●●●● | 0385 | Une équation avec des factorielles | [md](grade-10/combinatorics/5/0385-a-factorial-equation.md) |
@@ -2928,6 +3129,14 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●●●● | 41619 | Le magicien et la rangée de pièces | [md](grade-10/combinatorics/5/41619-the-magician-and-the-row-of-coins.md) |
 | ●●●●● | 41623 | Le pays des linguistes | [md](grade-10/combinatorics/5/41623-the-country-of-linguists.md) |
 | ●●●●● | 41786 | Trois cents sages et vingt-cinq couleurs de chapeaux | [md](grade-10/combinatorics/5/41786-three-hundred-sages-and-twenty-five-hat-colours.md) |
+| ●●●●● | 42021 | Soixante-quatre villes : il faut 2016 questions | [md](grade-10/combinatorics/5/42021-sixty-four-towns-two-thousand-sixteen-questions.md) |
+| ●●●●● | 42022 | 2n villes, au moins n liaisons chacune : combien de vols peut-on annuler ? | [md](grade-10/combinatorics/5/42022-two-n-cities-flights-cancelled.md) |
+| ●●●●● | 42026 | Une tarte pour p ou q invités : combien de morceaux ? | [md](grade-10/combinatorics/5/42026-pie-for-p-or-q-guests.md) |
+| ●●●●● | 42028 | Partager m tablettes entre n élèves, en cassant chaque tablette au plus une fois | [md](grade-10/combinatorics/5/42028-sharing-chocolate-bars-with-one-break-each.md) |
+| ●●●●● | 42030 | Une figure de 2n cases d'un seul tenant se découpe en n rectangles | [md](grade-10/combinatorics/5/42030-rook-connected-figure-cut-into-rectangles.md) |
+| ●●●●● | 42234 | Des billes dans des boîtes autour d'un cercle | [md](grade-10/combinatorics/5/42234-balls-in-boxes-around-a-circle.md) |
+| ●●●●● | 42235 | Le ministre diabolique et les trente-deux villes | [md](grade-10/combinatorics/5/42235-the-evil-minister-and-thirty-two-cities.md) |
+| ●●●●● | 42313 | Retirer une colonne sans créer de doublon | [md](grade-10/combinatorics/5/42313-table-distinct-rows-remove-a-column.md) |
 
 ### Logique et raisonnement
 
@@ -3039,6 +3248,7 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●●●○ | 8731 | Paver un carré avec des tétraminos en T | [md](grade-10/coloring/4/8731-tiling-a-square-with-t-tetrominoes.md) |
 | ●●●●○ | 11416 | Les priorités à Metropolis | [md](grade-10/coloring/4/11416-priorities-in-metropolis.md) |
 | ●●●●○ | 12864 | Retourner des pièces trois par trois | [md](grade-10/coloring/4/12864-turning-coins-three-at-a-time.md) |
+| ●●●●○ | 42137 | Un cavalier qui alterne coups horizontaux et verticaux | [md](grade-10/coloring/4/42137-alternating-horizontal-and-vertical-knight-moves.md) |
 | ●●●●● | 5901 | Vingt et un trominos droits et une case libre | [md](grade-10/coloring/5/5901-straight-trominoes-on-the-chessboard.md) |
 | ●●●●● | 5903 | Combien de tétraminos en S sur un damier 9 × 9 ? | [md](grade-10/coloring/5/5903-s-tetrominoes-on-a-nine-by-nine-board.md) |
 | ●●●●● | 7220 | Ranger 1, 1, 2, 2, jusqu'à 50, 50 | [md](grade-10/coloring/5/7220-arranging-one-one-two-two.md) |
@@ -3379,6 +3589,7 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●●●○ | 13817 | 125 entiers qui dépassent la moyenne de leurs voisins | [md](grade-11/algebra/4/13817-125-integers-above-the-average-of-their-neighbours.md) |
 | ●●●●○ | 13869 | Passer de la puissance p à la puissance q | [md](grade-11/algebra/4/13869-from-the-power-p-to-the-power-q.md) |
 | ●●●●○ | 40846 | Un carré de centre O sur la courbe d'un polynôme de degré 3 | [md](grade-11/algebra/4/40846-a-square-centred-at-the-origin-on-a-cubic.md) |
+| ●●●●○ | 42141 | Un arbre avec des nombres aux sommets | [md](grade-11/algebra/4/42141-a-tree-with-numbers-on-the-vertices.md) |
 | ●●●●● | 3209 | Un diviseur de x²⁰²² + x¹⁰¹¹ + 1 | [md](grade-11/algebra/5/3209-a-divisor-of-a-huge-polynomial.md) |
 | ●●●●● | 7535 | Un polynôme de degré 3 qui a forcément une racine irrationnelle | [md](grade-11/algebra/5/7535-a-cubic-with-an-irrational-root.md) |
 | ●●●●● | 8411 | Le plus petit nombre de réels possible | [md](grade-11/algebra/5/8411-the-smallest-possible-number-of-reals.md) |
@@ -3748,6 +3959,7 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●●●○ | 41657 | Une grenouille sur un hexagone, et la mine au sommet opposé | [md](grade-11/combinatorics/4/41657-a-frog-on-a-hexagon-and-the-mine.md) |
 | ●●●●○ | 41780 | En combien de régions n plans découpent-ils l'espace ? | [md](grade-11/combinatorics/4/41780-regions-of-space-cut-by-n-planes.md) |
 | ●●●●○ | 41781 | Les billets de bus « heureux » à six chiffres | [md](grade-11/combinatorics/4/41781-lucky-bus-tickets-six-digits.md) |
+| ●●●●○ | 42233 | Colorier au minimum, puis trouver un chemin qui passe par toutes les couleurs | [md](grade-11/combinatorics/4/42233-minimal-colouring-and-a-path-through-all-colours.md) |
 | ●●●●● | 3014 | Deux élèves qui couvrent les six problèmes | [md](grade-11/combinatorics/5/3014-two-students-who-cover-all-six-problems.md) |
 | ●●●●● | 5221 | Cinq couples et les poignées de main | [md](grade-11/combinatorics/5/5221-five-couples-and-the-handshakes.md) |
 | ●●●●● | 7084 | Les deux plus grands de chaque ligne, les deux plus grands de chaque colonne | [md](grade-11/combinatorics/5/7084-two-largest-per-row-two-largest-per-column.md) |
@@ -3796,6 +4008,7 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●●●● | 13411 | Trois notes sur 7 et un élève qui en domine un autre | [md](grade-11/combinatorics/5/13411-three-marks-out-of-seven-and-one-pupil-above-another.md) |
 | ●●●●● | 13422 | Éviter les écarts égaux à 1 ou à α | [md](grade-11/combinatorics/5/13422-avoiding-gaps-equal-to-one-or-alpha.md) |
 | ●●●●● | 13802 | Aligner un million d'élèves amis | [md](grade-11/combinatorics/5/13802-lining-up-a-million-friends.md) |
+| ●●●●● | 42031 | Les ensembles stratégiques de routes | [md](grade-11/combinatorics/5/42031-strategic-sets-of-roads.md) |
 
 ### Logique et raisonnement
 

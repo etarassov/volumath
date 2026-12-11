@@ -1,0 +1,214 @@
+{
+  "unit": "parent192-6-prochee",
+  "source": "problems-ru",
+  "title": "Теория графов (parent=192), part 6",
+  "files": [
+    "sources/originals/problems-ru-192/problems.json"
+  ],
+  "scope": "problèmes 64514, 64633, 64663, 64727, 65073, 65077, 65093, 65124, 65323, 65640, 65731, 65762, 66088, 66122, 66165, 66555, 66856, 66880, 67076, 67312, 67384, 67456, 67496, 67595, 67614, 67618, 67628, 73550, 73751, 77917, 78163, 78514, 86105, 97761, 97897, 98230, 98469, 98470, 98500, 104033, 107849, 109490, 109750, 109813, 109834, 110750, 111780, 115467, 115509, 116047, 116272, 116409, 116640, 116762",
+  "problems": [
+    "64514",
+    "64633",
+    "64663",
+    "64727",
+    "65073",
+    "65077",
+    "65093",
+    "65124",
+    "65323",
+    "65640",
+    "65731",
+    "65762",
+    "66088",
+    "66122",
+    "66165",
+    "66555",
+    "66856",
+    "66880",
+    "67076",
+    "67312",
+    "67384",
+    "67456",
+    "67496",
+    "67595",
+    "67614",
+    "67618",
+    "67628",
+    "73550",
+    "73751",
+    "77917",
+    "78163",
+    "78514",
+    "86105",
+    "97761",
+    "97897",
+    "98230",
+    "98469",
+    "98470",
+    "98500",
+    "104033",
+    "107849",
+    "109490",
+    "109750",
+    "109813",
+    "109834",
+    "110750",
+    "111780",
+    "115467",
+    "115509",
+    "116047",
+    "116272",
+    "116409",
+    "116640",
+    "116762"
+  ],
+  "id_block": [
+    "42301",
+    "42400"
+  ],
+  "status": "done",
+  "imported": [
+    "42301",
+    "42302",
+    "42303",
+    "42304",
+    "42305",
+    "42306",
+    "42307",
+    "42308",
+    "42309",
+    "42310",
+    "42311",
+    "42312",
+    "42313",
+    "42314",
+    "42315",
+    "42316",
+    "42317",
+    "42318",
+    "42319",
+    "42320",
+    "42321",
+    "42322",
+    "42323",
+    "42324",
+    "42325",
+    "42326"
+  ],
+  "skipped": [
+    {
+      "ref": "64514+97897",
+      "reason": "97897 est la version à 20 équipes de 64514 (même solution, source Quant 1986 M987) : on garde 64514, plus général (42301)."
+    },
+    {
+      "ref": "64633",
+      "reason": "Récurrence sur les graphes (parité des degrés, 50×50) : difficulté 5, non traité faute de temps."
+    },
+    {
+      "ref": "64663",
+      "reason": "Graphes symétriques de 12 villes avec figure : très difficile (niveau 5), non traité."
+    },
+    {
+      "ref": "64727",
+      "reason": "Graphe symétrique (polyèdre tronqué) avec figure : très difficile, non traité."
+    },
+    {
+      "ref": "65124",
+      "reason": "Coloriage n×n, minimum 2n : preuve longue de niveau olympique, non traité."
+    },
+    {
+      "ref": "65323",
+      "reason": "Chaîne de Markov sur des états de rhinocéros, probabilités hors programme : écarté."
+    },
+    {
+      "ref": "65762",
+      "reason": "Dénombrement de numérotations croissantes sur un arbre, divisibilité par 2016 : très avancé, non traité."
+    },
+    {
+      "ref": "66088",
+      "reason": "Dual de 66122 (Moon-Moser, 3^12) : difficulté 5-, non traité."
+    },
+    {
+      "ref": "66122",
+      "reason": "Nombre maximal de bandes, 3^12 (Moon-Moser) : difficulté 5-, non traité."
+    },
+    {
+      "ref": "66165",
+      "reason": "Tour de magie avec 2017 couleurs, réponse 2018 : très difficile, non traité."
+    },
+    {
+      "ref": "66555",
+      "reason": "Jeu de cartes, théorème de Hall (15 points) : trop difficile, non traité."
+    },
+    {
+      "ref": "66856",
+      "reason": "Même problème que 66555 sans la variante de jeu, théorème de Hall : non traité."
+    },
+    {
+      "ref": "66880",
+      "reason": "Nains autour de deux tables, stratégie de deux magiciens : difficulté 5 avec figure, non traité."
+    },
+    {
+      "ref": "67076",
+      "reason": "Mots croisés dans un carré n×n, maximum 1 + n/2 : preuve technique, non traité."
+    },
+    {
+      "ref": "67384",
+      "reason": "Exemple trouvé par programme (4 carrefours, deux paires de routes parallèles, rotation planaire vérifiée), mais le sens gauche/droite sur un dessin plan est ambigu sans la figure officielle : non importé."
+    },
+    {
+      "ref": "67496",
+      "reason": "Merlin et les sages (1000 couloirs) : difficulté 5+, non traité."
+    },
+    {
+      "ref": "67595",
+      "reason": "Routes de plus court chemin, demande une figure et de la géométrie à reconstituer : non traité."
+    },
+    {
+      "ref": "67614",
+      "reason": "Nombre pair de répartitions (graphe de cycles) : long, niveau Terminale 5, non traité."
+    },
+    {
+      "ref": "67618",
+      "reason": "Ensemble de nombres consécutifs, diviseurs premiers distincts : arithmétique pure, pas de graphe, non traité."
+    },
+    {
+      "ref": "67628",
+      "reason": "Élèves qui se soufflent, n = k² : construction longue, non traité."
+    },
+    {
+      "ref": "73550",
+      "reason": "Matrice à sommes 1 : théorème de Hall (mariages), non traité."
+    },
+    {
+      "ref": "78163",
+      "reason": "Résistances et théorème de Menger : niveau Terminale+, non traité."
+    },
+    {
+      "ref": "98230",
+      "reason": "Doublon : même problème que 7321 (3e) et 8146 (1re) déjà dans la base."
+    },
+    {
+      "ref": "109834",
+      "reason": "Dix nombres, somme ou produit rationnel : mélange arithmétique/Ramsey, 5-, non traité."
+    },
+    {
+      "ref": "110750",
+      "reason": "Cliques et deux salles, solution très technique : non traité."
+    },
+    {
+      "ref": "115509",
+      "reason": "Graphe de distance unité, au moins 7n segments : difficulté 5+, non traité."
+    },
+    {
+      "ref": "116047",
+      "reason": "Distances entre 100 villes à reconstituer : niveau Terminale, non traité."
+    },
+    {
+      "ref": "116640",
+      "reason": "Graphes 3-chromatiques sans K4 : niveau très avancé, non traité."
+    }
+  ],
+  "notes": "26 exercices importés (42301–42326) : tous vérifiés à la main, et par programme quand c'était possible (73751 : degrés de la construction pour n < 60 ; 65731 : minimum par force brute pour n = 3, 4 ; 98470 : cube ; 78514 : les 41 segments laissent au plus 3 par nœud ; 98469 : prismes n = 3..7 ; 109490 : le graphe de Petersen n'est pas 3-arête-colorable ; 65640 : exemple à 5 joueurs). Aucune erreur de fond trouvée dans les sources ; l'énoncé de 65093 a une faute de frappe sans conséquence. 111780 : l'énoncé dit 'une fille de plus' (26 filles pour 25 garçons), conforme à la solution. Doublons : 98230 = 7321 (3e) et 8146 (1re) ; 109750 relié par same_as à 12005 (2de, qui pose en plus une question b) ; 64514 regroupe 97897. Liens ajoutés dans d'autres fichiers (liste see_also/same_as seulement) : 41268, 0235, 4602, 41777, 41775, 12005, 7321. Paires proches à arbitrer : 42323 (115467) et 7321/8146 (grands-pères communs), 42302 (65073) et 41268, 42320 et 12005. 42319 est la 3-coloration d'arêtes du graphe de Petersen, voisin de 41775.",
+  "updated": "2026-12-11"
+}

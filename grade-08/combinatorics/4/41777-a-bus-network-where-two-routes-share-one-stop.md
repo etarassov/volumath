@@ -7,7 +7,7 @@ difficulty: 4
 duration_min: 35
 tags: [double-comptage, graphe, denombrement, construction]
 adapted_from: null
-see_also: ["41778"]
+see_also: ["41778", "42310", "42326"]
 same_as: []
 created: 2026-12-11
 source:

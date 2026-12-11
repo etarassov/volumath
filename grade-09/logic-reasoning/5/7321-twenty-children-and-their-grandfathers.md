@@ -7,7 +7,7 @@ difficulty: 5
 duration_min: 50
 tags: [denombrement, raisonnement-par-l-absurde, principe-des-tiroirs, ensembles]
 adapted_from: null
-see_also: []
+see_also: ["42323"]
 same_as: ["8146"]
 created: 2026-09-20
 source:

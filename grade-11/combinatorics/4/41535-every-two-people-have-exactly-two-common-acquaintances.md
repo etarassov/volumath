@@ -7,7 +7,7 @@ difficulty: 4
 duration_min: 30
 tags: [graphe, double-comptage, denombrement, bijection, construction]
 adapted_from: null
-see_also: ["41521"]
+see_also: ["41521", "42206"]
 same_as: []
 created: 2026-12-11
 source:

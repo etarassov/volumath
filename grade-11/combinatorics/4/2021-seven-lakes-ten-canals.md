@@ -7,8 +7,8 @@ difficulty: 4
 duration_min: 35
 tags: [graphe, denombrement, connexite, invariant, demonstration]
 adapted_from: null
-see_also: []
-same_as: []
+see_also: ["42015"]
+same_as: ["42119"]
 created: 2026-09-19
 source:
   name: "Los Angeles Math Circle (UCLA), Advanced, Ramsey Theory (Oleg Gleizer)"

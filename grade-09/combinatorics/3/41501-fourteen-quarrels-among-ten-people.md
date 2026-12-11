@@ -7,7 +7,7 @@ difficulty: 3
 duration_min: 15
 tags: [denombrement, combinaisons, double-comptage, majoration, graphe]
 adapted_from: null
-see_also: []
+see_also: ["42223", "41836"]
 same_as: []
 created: 2026-12-11
 source:

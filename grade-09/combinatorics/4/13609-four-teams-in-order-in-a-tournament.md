@@ -7,7 +7,7 @@ difficulty: 4
 duration_min: 40
 tags: [tournoi, tiroirs, double-comptage, contre-exemple, graphe]
 adapted_from: null
-see_also: []
+see_also: ["42207"]
 same_as: []
 created: 2026-10-01
 source:

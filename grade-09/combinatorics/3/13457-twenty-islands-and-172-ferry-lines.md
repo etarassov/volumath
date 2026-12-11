@@ -7,7 +7,7 @@ difficulty: 3
 duration_min: 25
 tags: [graphe, denombrement, raisonnement-par-l-absurde, paires]
 adapted_from: null
-see_also: []
+see_also: ["41908", "41909"]
 same_as: []
 created: 2026-10-01
 source:

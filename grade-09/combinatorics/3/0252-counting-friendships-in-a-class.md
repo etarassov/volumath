@@ -8,7 +8,7 @@ duration_min: 15
 tags: [double-comptage, parite, amities, impossibilite]
 adapted_from: null
 see_also: []
-same_as: []
+same_as: ["41801"]
 created: 2026-09-18
 source:
   name: "Малый мехмат МГУ, математический кружок 8–9 класс, первое полугодие (Е. А. Асташов, Д. А. Удимов)"

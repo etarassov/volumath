@@ -7,7 +7,7 @@ difficulty: 3
 duration_min: 25
 tags: [graphe, parite, comptage, raisonnement-par-l-absurde]
 adapted_from: null
-see_also: []
+see_also: ["41806"]
 same_as: []
 created: 2026-09-18
 source:

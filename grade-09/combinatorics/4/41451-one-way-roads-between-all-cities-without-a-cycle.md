@@ -7,7 +7,7 @@ difficulty: 4
 duration_min: 30
 tags: [graphe, tournoi, permutations, bijection, ordre, denombrement]
 adapted_from: null
-see_also: []
+see_also: ["42215", "41838", "42235", "42108", "42130"]
 same_as: []
 created: 2026-12-11
 source:

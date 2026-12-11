@@ -7,7 +7,7 @@ difficulty: 3
 duration_min: 25
 tags: [graphe, maximum, majoration, construction, denombrement]
 adapted_from: null
-see_also: ["41776"]
+see_also: ["41776", "42319", "41915"]
 same_as: []
 created: 2026-12-11
 source:

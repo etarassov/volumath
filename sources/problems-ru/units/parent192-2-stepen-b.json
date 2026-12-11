@@ -1,0 +1,197 @@
+{
+  "unit": "parent192-2-stepen-b",
+  "source": "problems-ru",
+  "title": "Теория графов (parent=192), part 2",
+  "files": [
+    "sources/originals/problems-ru-192/problems.json"
+  ],
+  "scope": "problèmes 73677, 73716, 77930, 79259, 79293, 79450, 79528, 79570, 87972, 88006, 88021, 88117, 88269, 88280, 97779, 97840, 98089, 98099, 98170, 98211, 98270, 98315, 98326, 98544, 103986, 104078, 105077, 107762, 107986, 108403, 109574, 109663, 109700, 109726, 109736, 109762, 109829, 109870, 110023, 110048, 110054, 110136, 110222, 111833, 111840, 116645, 116911, 116993, 30428, 30429, 30430, 30783, 30814, 31072, 31074, 31078",
+  "problems": [
+    "73677",
+    "73716",
+    "77930",
+    "79259",
+    "79293",
+    "79450",
+    "79528",
+    "79570",
+    "87972",
+    "88006",
+    "88021",
+    "88117",
+    "88269",
+    "88280",
+    "97779",
+    "97840",
+    "98089",
+    "98099",
+    "98170",
+    "98211",
+    "98270",
+    "98315",
+    "98326",
+    "98544",
+    "103986",
+    "104078",
+    "105077",
+    "107762",
+    "107986",
+    "108403",
+    "109574",
+    "109663",
+    "109700",
+    "109726",
+    "109736",
+    "109762",
+    "109829",
+    "109870",
+    "110023",
+    "110048",
+    "110054",
+    "110136",
+    "110222",
+    "111833",
+    "111840",
+    "116645",
+    "116911",
+    "116993",
+    "30428",
+    "30429",
+    "30430",
+    "30783",
+    "30814",
+    "31072",
+    "31074",
+    "31078"
+  ],
+  "id_block": [
+    "41901",
+    "42000"
+  ],
+  "status": "done",
+  "imported": [
+    "41901",
+    "41903",
+    "41904",
+    "41905",
+    "41906",
+    "41907",
+    "41908",
+    "41909",
+    "41910",
+    "41911",
+    "41912",
+    "41913",
+    "41914",
+    "41915",
+    "41916",
+    "41917",
+    "41918",
+    "41919",
+    "41920",
+    "41921",
+    "41922",
+    "41923",
+    "41924",
+    "41925",
+    "41926",
+    "41927",
+    "41928",
+    "41929",
+    "41930",
+    "41931",
+    "41932",
+    "41933",
+    "41934",
+    "41935",
+    "41936"
+  ],
+  "skipped": [
+    {
+      "ref": "88006",
+      "reason": "Même énoncé que 87972 b) avec des joueurs d'échecs : copie du même niveau, un fichier 41902 avait été écrit puis retiré (id 41902 non réutilisé) ; voir aussi 41805 (autre unité) et 13604."
+    },
+    {
+      "ref": "88021",
+      "reason": "Doublon de 13604 (« Sept poignées de main chacun », 4e) : même idée de parité, mêmes nombres impairs."
+    },
+    {
+      "ref": "31072",
+      "reason": "Même problème que 30429 (capitale 89 routes, ville Dalny 1 route, les autres 20) avec d'autres nombres : une seule copie gardée (41910)."
+    },
+    {
+      "ref": "31078",
+      "reason": "Cas particulier (100 sommets, degré au moins 50) de 30428, gardé sous 41908 ; même idée que 4224."
+    },
+    {
+      "ref": "98315",
+      "reason": "Cas particuliers (n = 9 et n = 10) de 98326, gardé sous 41924."
+    },
+    {
+      "ref": "107986",
+      "reason": "Variante à 28 camarades de 98170 (même méthode) : intégrée dans « Pour aller plus loin » de 41922."
+    },
+    {
+      "ref": "107762",
+      "reason": "Même problème que 98211 avec 1994 députés et une commission de 665 : une seule copie gardée (41923)."
+    },
+    {
+      "ref": "105077",
+      "reason": "Doublon de 11210 (cavaliers sur un échiquier 5 × 5, 2de, même grade)."
+    },
+    {
+      "ref": "98544",
+      "reason": "Doublon de 11438 (compléter un rectangle latin (n−2) × n, 2de, même grade)."
+    },
+    {
+      "ref": "109574",
+      "reason": "Même problème que 12605 (au plus trois groupes, chacun a voté pour un autre, 2de) : même grade, 41925 est déjà une version 3e avec une preuve par récurrence qui couvre aussi ce cas."
+    },
+    {
+      "ref": "109726",
+      "reason": "Doublon de 12215 (circuit dont la longueur n'est pas un multiple de 3, 2de) : la preuve du corrigé (contraction d'un cycle) est longue, 12215 est déjà au même grade."
+    },
+    {
+      "ref": "98099",
+      "reason": "La partie b) (16 villes, au plus 4 routes : impossible) demande une étude de cas longue que je n'ai pas pu reconstruire proprement ; la partie a) (hypercube de dimension 4 avec diagonales) seule ne suffit pas."
+    },
+    {
+      "ref": "109663",
+      "reason": "Niveau Terminale difficulté 5 : lemme sur les cycles qui se croisent et suppression de 200 sommets, preuve longue non reconstruite."
+    },
+    {
+      "ref": "109736",
+      "reason": "Niveau olympiade, difficulté 5 : coloration d'un graphe avec condition sur les ensembles dominants, preuve longue en deux cas non reconstruite."
+    },
+    {
+      "ref": "109762",
+      "reason": "Niveau olympiade, difficulté 5 : opération sur les cycles et invariant de connexité, preuve trop technique pour le club."
+    },
+    {
+      "ref": "109829",
+      "reason": "Niveau olympiade, difficulté 5 : coloration par recoloriage de cycles, énoncé et preuve trop techniques."
+    },
+    {
+      "ref": "109870",
+      "reason": "Niveau olympiade, difficulté 5+ : rues positives et négatives, preuve par polygones colorés trop technique."
+    },
+    {
+      "ref": "111833",
+      "reason": "Niveau olympiade, difficulté 5 : critères de sous-ensembles critiques (lemme d'union), preuve trop longue."
+    },
+    {
+      "ref": "111840",
+      "reason": "Niveau olympiade, difficulté 5 : comptage de colorations modulo 5, preuve trop technique."
+    },
+    {
+      "ref": "116645",
+      "reason": "Niveau olympiade, difficulté 5 : découpage en L et marquage équilibré, preuve non reconstruite."
+    },
+    {
+      "ref": "116911",
+      "reason": "Le corrigé repose sur deux figures non décrites (ni le motif du cube 2 × 2 × 2 ni leur assemblage) : je n'ai pas pu reconstruire et vérifier la construction pour n pair ; la partie « n impair impossible » (poignées de main sur 3n² dominos) est un doublon de l'idée de 41901."
+    }
+  ],
+  "notes": "35 problèmes importés (ids 41901 à 41936, sauf 41902 retiré), 21 écartés. Erreurs et imprécisions des sources : 98089 : le corrigé compte « au plus six » villes atteignables pour k = 2 ; une ville à au plus deux routes en atteint au plus quatre (chaque voisin a au plus une autre route), la conclusion est la même, le raisonnement est corrigé dans 41915. 98211 : le corrigé justifie « dans C personne n'a giflé personne » de façon elliptique ; la raison est que chaque membre de C a donné sa seule gifle à un membre de A. 30814 : le corrigé de la partie г) est abrégé et suppose des villes distinctes ; la preuve de 41931 c) est reconstruite par couches (distance en avion à une ville A) et montre même que le train relie toute paire en au plus deux liaisons dès que l'avion n'y arrive pas en trois. Les parties b) et в) sont fusionnées. 73716 : l'énoncé d'origine autorise de plier le fil n'importe où ; le corrigé ne justifie pas ce cas (« nous ne décrirons pas le remaniement »). 41936 pose la version avec pliures aux sommets, ce qui est le cœur de la preuve. 73677 : l'exemple de la partie b) n'est pas donné (renvoi au problème 32006) ; trouvé par recherche exhaustive (il y a 144, 48 et 144 numérotations pour r = 3, 7, 11). 98170 : le résultat « 12 ou 13 » est correct, et les deux cas sont réalisés (graphe de seuil, vérifié par programme pour les petits cas) ; 107986 est la variante à 28 camarades. 110136 : réponse 98 vérifiée par énumération exhaustive de tous les graphes pour n ≤ 7 (le maximum est n − 2). Doublons entre unités à arbitrer : 41901 (87972) et 41805 (31069, autre unité, même énoncé, 4e) ; 41917 (73677) et 41827 (32006, 3e, la partie a) est identique et existe aussi en 0713, la partie b) est différente) ; 41930 (30783) et 41828 (30782) liés par see_also ; 41909 et 41820 (30792) liés par see_also ; 41919 et 41834 (35222) liés par see_also ; 41914 et 41821/41822/41823 (parcours eulériens) liés par see_also. Doublons avec la base existante liés par same_as : 41908 avec 4224 ; 41921 avec 7731 ; 41923 avec 11205 ; 41925 avec 12605.",
+  "updated": "2026-12-11"
+}

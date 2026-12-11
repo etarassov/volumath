@@ -1,0 +1,191 @@
+{
+  "unit": "parent192-5-obkhod-orientirovannye",
+  "source": "problems-ru",
+  "title": "Теория графов (parent=192), part 5",
+  "files": [
+    "sources/originals/problems-ru-192/problems.json"
+  ],
+  "scope": "problèmes 98166, 103766, 105069, 105083, 105119, 105123, 105160, 107990, 109536, 109579, 109644, 109791, 109869, 111685, 111897, 115497, 116261, 116673, 30819, 30820, 30822, 30825, 30826, 30827, 30829, 30830, 30831, 31086, 31088, 31364, 35146, 35501, 65244, 66147, 66584, 67609, 73746, 73799, 78303, 79589, 98278, 107630, 109427, 111793, 116766, 21995, 30815, 30816, 31083, 32994, 32996, 35108, 35163, 35438, 60367, 60874",
+  "problems": [
+    "98166",
+    "103766",
+    "105069",
+    "105083",
+    "105119",
+    "105123",
+    "105160",
+    "107990",
+    "109536",
+    "109579",
+    "109644",
+    "109791",
+    "109869",
+    "111685",
+    "111897",
+    "115497",
+    "116261",
+    "116673",
+    "30819",
+    "30820",
+    "30822",
+    "30825",
+    "30826",
+    "30827",
+    "30829",
+    "30830",
+    "30831",
+    "31086",
+    "31088",
+    "31364",
+    "35146",
+    "35501",
+    "65244",
+    "66147",
+    "66584",
+    "67609",
+    "73746",
+    "73799",
+    "78303",
+    "79589",
+    "98278",
+    "107630",
+    "109427",
+    "111793",
+    "116766",
+    "21995",
+    "30815",
+    "30816",
+    "31083",
+    "32994",
+    "32996",
+    "35108",
+    "35163",
+    "35438",
+    "60367",
+    "60874"
+  ],
+  "id_block": [
+    "42201",
+    "42300"
+  ],
+  "status": "done",
+  "imported": [
+    "42201",
+    "42202",
+    "42203",
+    "42204",
+    "42206",
+    "42207",
+    "42208",
+    "42209",
+    "42210",
+    "42211",
+    "42212",
+    "42213",
+    "42214",
+    "42215",
+    "42216",
+    "42217",
+    "42218",
+    "42219",
+    "42220",
+    "42221",
+    "42222",
+    "42223",
+    "42224",
+    "42225",
+    "42226",
+    "42227",
+    "42228",
+    "42229",
+    "42230",
+    "42231",
+    "42232",
+    "42233",
+    "42234",
+    "42235",
+    "42236",
+    "42237",
+    "42238"
+  ],
+  "skipped": [
+    {
+      "ref": "21995",
+      "reason": "Doublon de l'exercice 0235 (« Trois amis ou trois inconnus », même niveau 4e) : six personnes, deux couleurs, triangle monochrome."
+    },
+    {
+      "ref": "30815",
+      "reason": "Doublon de l'exercice 0235 (« Trois amis ou trois inconnus », même niveau 4e) : six personnes, deux couleurs, triangle monochrome."
+    },
+    {
+      "ref": "60367",
+      "reason": "Doublon de l'exercice 0235 (« Trois amis ou trois inconnus », même niveau 4e) : six personnes, deux couleurs, triangle monochrome."
+    },
+    {
+      "ref": "31364",
+      "reason": "Cas particulier de 30829 (importé en 42207) : deux équipes à égalité implique un cycle de trois équipes."
+    },
+    {
+      "ref": "31086",
+      "reason": "Même problème que 30830 b) (importé en 42213, partie b)."
+    },
+    {
+      "ref": "31088",
+      "reason": "Même problème que 30826 b) (importé en 42212) : l'équipe qui a le plus de victoires atteint toutes les autres en au plus deux étapes."
+    },
+    {
+      "ref": "30825",
+      "reason": "Contenu entièrement inclus dans 30826 / 31088 (importé en 42212, qui demande plus) ; même niveau."
+    },
+    {
+      "ref": "32996",
+      "reason": "Doublon de 41775 (« Dix villes, trois vols, une correspondance », même problème, 4e)."
+    },
+    {
+      "ref": "60874",
+      "reason": "Borne en [k!e] dont la preuve de la source renvoie au problème 60873 b) et reste incomplète ; non importé."
+    },
+    {
+      "ref": "105083",
+      "reason": "Hors du club : preuve de plus de deux pages (stratégie de la pièce d'artillerie sur les arbres, nombreux cas et tableau), non réduite à un niveau scolaire."
+    },
+    {
+      "ref": "105160",
+      "reason": "Preuve de la source trop elliptique (aucune justification des arêtes entre les villes ajoutées) pour être vérifiée proprement."
+    },
+    {
+      "ref": "109579",
+      "reason": "Preuve de la source par récurrence géométrique (enveloppe convexe) sommaire et non vérifiée ; non importé."
+    },
+    {
+      "ref": "109644",
+      "reason": "Preuve longue (flèches sur les cases impaires, récurrence sur des polygones) qui exige plusieurs figures ; hors club."
+    },
+    {
+      "ref": "109869",
+      "reason": "Dépend du critère d'Euler du problème 30806 et d'un graphe de sommets de cube dont la connexité est seulement affirmée ; non vérifié."
+    },
+    {
+      "ref": "115497",
+      "reason": "Niveau olympiade : lemme de la tour boiteuse ou indice d'un chemin ; hors club."
+    },
+    {
+      "ref": "116766",
+      "reason": "Niveau olympiade (graphe de polynômes, 2n+1 polynômes essentiels) ; hors club."
+    },
+    {
+      "ref": "73746",
+      "reason": "Construction par récurrence avec figures pour tous les n > 4, non vérifiée de façon fiable ; non importé."
+    },
+    {
+      "ref": "107990",
+      "reason": "Exige un parcours hamiltonien d'un château 27×27 troué, avec trois figures de raccordement ; non redessiné."
+    },
+    {
+      "ref": "111685",
+      "reason": "Le dessin de la source (cinq villes reliées par des arcs courbes) est nécessaire à la solution ; aucun tracé en lignes droites ne convient (vérifié par recherche exhaustive), et le tracé courbe n'a pas pu être vérifié."
+    }
+  ],
+  "notes": "Importé en 42201-42231 (sauf 42205 laissé inutilisé : doublon de 41775). Hypothèse ajoutée à l'énoncé « deux villes sont reliées par au plus une route » dans 42202 (30820), 42213 (30830) et 42214 (30831) : la source ne la dit pas et les preuves en dépendent. Source incomplète : dans 30831 la solution omet le trajet de A vers D, refait dans 42214. Paires entre unités / avec la base : 30826 (42212) contient 8119 (3e) ; 78303 (42217) = 2814 (Terminale, same_as) ; 35108 (42231) lié à 7078 et 8668 ; 30816 (42224) lié à 0235. Vérifications par force brute : 32994 (permutations, solution unique), 111897 (plus long chemin 34), 116673 (aucun chemin hamiltonien, trajet de 8 sauts vérifié), 111793 (n=2,3,4 : n(n+1)/2), 105123 (n=3, le second gagne), 116261 (graphes aléatoires 3 à 9 îles). Second passage : importés 42232-42238 (103766, 105069, 105119, 66584, 67609, 73799, 65244) ; les autres sont écartés avec raison dans skipped. Vérifications : 103766 par force brute (2x2 à 3x4), 105119 par force brute (4 boîtes, 4 billes), 66584 formule vérifiée pour 4 villes.",
+  "updated": "2026-12-11"
+}
