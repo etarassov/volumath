@@ -7,7 +7,7 @@ difficulty: 2
 duration_min: 20
 tags: [double-comptage, polyedre, euler]
 adapted_from: null
-see_also: ["5612", "11225"]
+see_also: ["5612", "11225", "41815"]
 same_as: []
 created: 2026-10-25
 source:

@@ -7,7 +7,7 @@ difficulty: 2
 duration_min: 15
 tags: [parite, double-comptage, graphe]
 adapted_from: null
-see_also: []
+see_also: ["41901", "41903", "41904"]
 same_as: []
 created: 2026-10-01
 source:

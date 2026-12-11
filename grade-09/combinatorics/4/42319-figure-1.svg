@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Helvetica, Arial, sans-serif" font-size="18">
+<rect width="400" height="400" fill="#fff"/>
+<line x1="200.0" y1="50.0" x2="342.7" y2="153.6" stroke="#000" stroke-width="2"/>
+<line x1="342.7" y1="153.6" x2="288.2" y2="321.4" stroke="#000" stroke-width="2"/>
+<line x1="288.2" y1="321.4" x2="111.8" y2="321.4" stroke="#000" stroke-width="2"/>
+<line x1="111.8" y1="321.4" x2="57.3" y2="153.6" stroke="#000" stroke-width="2"/>
+<line x1="57.3" y1="153.6" x2="200.0" y2="50.0" stroke="#000" stroke-width="2"/>
+<line x1="200.0" y1="50.0" x2="200.0" y2="125.0" stroke="#000" stroke-width="2"/>
+<line x1="342.7" y1="153.6" x2="271.3" y2="176.8" stroke="#000" stroke-width="2"/>
+<line x1="288.2" y1="321.4" x2="244.1" y2="260.7" stroke="#000" stroke-width="2"/>
+<line x1="111.8" y1="321.4" x2="155.9" y2="260.7" stroke="#000" stroke-width="2"/>
+<line x1="57.3" y1="153.6" x2="128.7" y2="176.8" stroke="#000" stroke-width="2"/>
+<line x1="200.0" y1="125.0" x2="244.1" y2="260.7" stroke="#000" stroke-width="2"/>
+<line x1="271.3" y1="176.8" x2="155.9" y2="260.7" stroke="#000" stroke-width="2"/>
+<line x1="244.1" y1="260.7" x2="128.7" y2="176.8" stroke="#000" stroke-width="2"/>
+<line x1="155.9" y1="260.7" x2="200.0" y2="125.0" stroke="#000" stroke-width="2"/>
+<line x1="128.7" y1="176.8" x2="271.3" y2="176.8" stroke="#000" stroke-width="2"/>
+<circle cx="200.0" cy="50.0" r="4.5" fill="#000"/>
+<circle cx="200.0" cy="125.0" r="4.5" fill="#000"/>
+<circle cx="342.7" cy="153.6" r="4.5" fill="#000"/>
+<circle cx="271.3" cy="176.8" r="4.5" fill="#000"/>
+<circle cx="288.2" cy="321.4" r="4.5" fill="#000"/>
+<circle cx="244.1" cy="260.7" r="4.5" fill="#000"/>
+<circle cx="111.8" cy="321.4" r="4.5" fill="#000"/>
+<circle cx="155.9" cy="260.7" r="4.5" fill="#000"/>
+<circle cx="57.3" cy="153.6" r="4.5" fill="#000"/>
+<circle cx="128.7" cy="176.8" r="4.5" fill="#000"/>
+<text x="200.0" y="28.0" text-anchor="middle" dominant-baseline="middle">A</text>
+<text x="363.6" y="146.8" text-anchor="middle" dominant-baseline="middle">B</text>
+<text x="301.1" y="339.2" text-anchor="middle" dominant-baseline="middle">C</text>
+<text x="98.9" y="339.2" text-anchor="middle" dominant-baseline="middle">D</text>
+<text x="36.4" y="146.8" text-anchor="middle" dominant-baseline="middle">E</text>
+<text x="220.0" y="125.0" text-anchor="middle" dominant-baseline="middle">A'</text>
+<text x="277.5" y="195.8" text-anchor="middle" dominant-baseline="middle">B'</text>
+<text x="227.9" y="272.4" text-anchor="middle" dominant-baseline="middle">C'</text>
+<text x="139.7" y="248.9" text-anchor="middle" dominant-baseline="middle">D'</text>
+<text x="134.9" y="157.8" text-anchor="middle" dominant-baseline="middle">E'</text>
+</svg>

@@ -7,7 +7,7 @@ difficulty: 3
 duration_min: 20
 tags: [principe-des-tiroirs, paires, graphe, construction]
 adapted_from: null
-see_also: []
+see_also: ["42223"]
 same_as: []
 created: 2026-12-11
 source:

@@ -3,9 +3,9 @@
   "name": "problems.ru, base de problèmes du МЦНМО",
   "url": "https://problems.ru/view_by_subject_new.php?parent=189",
   "language": "ru",
-  "kind": "Base de problèmes en ligne du МЦНМО (Moscou). Import du thème Комбинаторика >> Классическая комбинаторика (parent=189), 506 problèmes, dont 469 marqués pour la 8e classe russe ou au-delà.",
+  "kind": "Base de problèmes en ligne du МЦНМО (Moscou). Import du thème Комбинаторика >> Классическая комбинаторика (parent=189), 506 problèmes, dont 469 marqués pour la 8e classe russe ou au-delà. Puis import du thème Комбинаторика >> Теория графов (parent=192), 396 problèmes, dont 334 nouveaux marqués pour la 8e classe russe ou au-delà (les 33 autres étaient déjà traités avec parent=189).",
   "structure": "Énoncé, souvent une solution et une réponse, parfois une indication. Chaque problème a une page qui donne sa source d'origine (livre, olympiade, cercle). 80 problèmes n'ont pas de solution.",
   "citation": "problems.ru, задача <numéro> (<source d'origine donnée sur la page du problème>)",
-  "local_copy": "sources/originals/problems-ru/: page*.html (listes avec solutions), problems.json (extrait), details/<id>.html (page de chaque problème)",
+  "local_copy": "sources/originals/problems-ru/: page*.html (listes avec solutions), problems.json (extrait), details/<id>.html (page de chaque problème) ; pour parent=192 : sources/originals/problems-ru-192/ (même structure).",
   "added": "2026-12-11"
 }

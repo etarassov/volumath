@@ -7,8 +7,8 @@ difficulty: 4
 duration_min: 40
 tags: [graphe, formule-euler, double-comptage, raisonnement-par-l-absurde, demonstration]
 adapted_from: null
-see_also: []
-same_as: []
+see_also: ["42106"]
+same_as: ["42121"]
 created: 2026-09-20
 source:
   name: "MathCircles.org (National Association of Math Circles), The Game of Criss-Cross (Sam Vandervelde)"

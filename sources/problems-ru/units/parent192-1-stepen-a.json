@@ -1,0 +1,171 @@
+{
+  "unit": "parent192-1-stepen-a",
+  "source": "problems-ru",
+  "title": "Теория графов (parent=192), part 1",
+  "files": [
+    "sources/originals/problems-ru-192/problems.json"
+  ],
+  "scope": "problèmes 30420, 30421, 30422, 30424, 30425, 30426, 30781, 30782, 30792, 30809, 30810, 30811, 30817, 30818, 30823, 31069, 31070, 31075, 31076, 31077, 31079, 31081, 31082, 31091, 31092, 31093, 31095, 31096, 31104, 32006, 32022, 32117, 32824, 32991, 32993, 35222, 35363, 35473, 35585, 35587, 35598, 35734, 35765, 60628, 60632, 64362, 64490, 64683, 65063, 65548, 65661, 65749, 66699, 67205, 67252, 67652",
+  "problems": [
+    "30420",
+    "30421",
+    "30422",
+    "30424",
+    "30425",
+    "30426",
+    "30781",
+    "30782",
+    "30792",
+    "30809",
+    "30810",
+    "30811",
+    "30817",
+    "30818",
+    "30823",
+    "31069",
+    "31070",
+    "31075",
+    "31076",
+    "31077",
+    "31079",
+    "31081",
+    "31082",
+    "31091",
+    "31092",
+    "31093",
+    "31095",
+    "31096",
+    "31104",
+    "32006",
+    "32022",
+    "32117",
+    "32824",
+    "32991",
+    "32993",
+    "35222",
+    "35363",
+    "35473",
+    "35585",
+    "35587",
+    "35598",
+    "35734",
+    "35765",
+    "60628",
+    "60632",
+    "64362",
+    "64490",
+    "64683",
+    "65063",
+    "65548",
+    "65661",
+    "65749",
+    "66699",
+    "67205",
+    "67252",
+    "67652"
+  ],
+  "id_block": [
+    "41801",
+    "41900"
+  ],
+  "status": "done",
+  "imported": [
+    "41801",
+    "41802",
+    "41803",
+    "41804",
+    "41806",
+    "41807",
+    "41808",
+    "41809",
+    "41810",
+    "41811",
+    "41812",
+    "41813",
+    "41814",
+    "41815",
+    "41816",
+    "41817",
+    "41818",
+    "41819",
+    "41820",
+    "41821",
+    "41822",
+    "41823",
+    "41824",
+    "41825",
+    "41826",
+    "41827",
+    "41828",
+    "41829",
+    "41830",
+    "41831",
+    "41832",
+    "41833",
+    "41834",
+    "41835",
+    "41836",
+    "41837",
+    "41838",
+    "41839",
+    "41840",
+    "41841",
+    "41842",
+    "41843"
+  ],
+  "skipped": [
+    {
+      "ref": "30425",
+      "reason": "Même énoncé que 31069 (importé en 41805) : le nombre de personnes ayant serré un nombre impair de mains est pair. Doublon dans l'unité, on garde un seul."
+    },
+    {
+      "ref": "60628",
+      "reason": "Même énoncé que 31069 (importé en 41805) : doublon dans l'unité."
+    },
+    {
+      "ref": "31082",
+      "reason": "Les États des États-Unis ayant un nombre impair de voisins : même problème que 4215 (départements français), déjà en 4e."
+    },
+    {
+      "ref": "32993",
+      "reason": "Les ponts de Königsberg : déjà présent en 0234 (4e)."
+    },
+    {
+      "ref": "35363",
+      "reason": "Le scarabée sur le cube : traité en c) de 41826 (32022)."
+    },
+    {
+      "ref": "35473",
+      "reason": "Le carré et ses diagonales d'un seul trait : traité en a) de 41818 (31092)."
+    },
+    {
+      "ref": "35587",
+      "reason": "Élèves de sixième et de cinquième : même énoncé que 0576, déjà en 4e."
+    },
+    {
+      "ref": "31093",
+      "reason": "Énoncé qui renvoie à une « картинка » absente du texte extrait et du HTML (la figure n'est pas récupérable) ; impossible de poser le problème sans la figure."
+    },
+    {
+      "ref": "64362",
+      "reason": "Olympiade de Russie 2013, 11.4 : preuve de la source très longue (lemme de Turán, constructions et réponses adaptatives) ; non réglé de façon fiable dans le temps imparti, niveau Terminale 5."
+    },
+    {
+      "ref": "67205",
+      "reason": "Olympiade de Moscou 2023, polyèdre : la preuve de la source affirme que toute arête entre deux voisins d'un sommet est l'opposée d'une face triangulaire, ce qui est faux si un triangle d'arêtes n'est pas une face ; à reprendre, non réglé."
+    },
+    {
+      "ref": "67252",
+      "reason": "Olympiade Charyguine 2023, triangles enlacés dans l'espace : définition géométrique et preuve de la source trop elliptiques pour être publiées sans les reconstruire."
+    },
+    {
+      "ref": "67652",
+      "reason": "Tournoi des villes 2025/26, tours sur l'échiquier 2n × 2n : preuve de la source en cascade d'ensembles, non vérifiée ; niveau Terminale 5."
+    }
+  ],
+  "notes": "43 exercices 41801 à 41843 (le 41831 réunit 30817 et 30818). Aucune erreur de source trouvée dans les réponses : toutes les réponses numériques ont été vérifiées (par programme : 64490 n = 4 et 6 par recherche exhaustive jusqu'à 8, prisme 35585, répartition du cube 32006 b)). Corrections de la source : dans 31091 la preuve imprimée est confuse (n n sommets), réécrite avec la preuve de Pósa. Dans 30817 la preuve renvoie à 30815 (absent de l'unité) : le cas de six personnes est redémontré dans 41831. Les problèmes 30781, 30809, 30823, 31091, 31096 renvoient à d'autres exercices du livre (30806 théorème d'Euler, 87972) : le théorème d'Euler est démontré en 41822 et admis dans 41821, 41823, 41824, 41825. Figures : 41821 (grille 5 × 5) et 41827 (cube étiqueté) redessinées en SVG ; les images de problems.ru n'étaient que des icônes, aucune autre figure récupérable. Doublons possibles avec d'autres unités (à arbitrer) : 41805 avec 41901 (lemme des poignées de main) et 41902 (parties d'échecs impaires), même niveau 4e ; 41827 a) avec 41917 a) et 0713 (cube 1..12) ; 41822 b) avec 42012 (tracé sans lever le crayon, 2de) ; 41842 a) avec 42231 (Mantel pour 100 points) ; 41821 voisin de 41914 (village 3 × 3). Doublon exact avec 0252 à un autre niveau : 41801, lié par same_as. ARBITRAGE (coordinateur, 2026-12-11) : 41805 (problème 31069, 30 personnes, nombre pair de personnes de degré impair) retiré : c'est exactement la question b) de 41901 (unité parent192-2, même grade 4e), qui demande plus. Survivant : 41901. Les liens vers 41805 pointent désormais vers 41901.",
+  "updated": "2026-12-11",
+  "retired_ids": [
+    "41805"
+  ]
+}

@@ -7,7 +7,7 @@ difficulty: 1
 duration_min: 10
 tags: [denombrement, diagonales, polygone, double-comptage, reformulation]
 adapted_from: null
-see_also: ["41403", "41336", "41510", "41532"]
+see_also: ["41403", "41336", "41510", "41532", "41903"]
 same_as: []
 created: 2026-12-11
 source:

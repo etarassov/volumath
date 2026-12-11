@@ -7,8 +7,8 @@ difficulty: 3
 duration_min: 20
 tags: [principe-des-tiroirs, graphe, connexite]
 adapted_from: null
-see_also: []
-same_as: []
+see_also: ["42022"]
+same_as: ["41908"]
 created: 2026-09-19
 source:
   name: "Los Angeles Math Circle (UCLA), Intermediate, Graphs and Geometry"

@@ -1,0 +1,179 @@
+{
+  "unit": "parent192-4-planarnye-obkhod",
+  "source": "problems-ru",
+  "title": "Теория графов (parent=192), part 4",
+  "files": [
+    "sources/originals/problems-ru-192/problems.json"
+  ],
+  "scope": "problèmes 35362, 65677, 66597, 66727, 67474, 78020, 78266, 98105, 98365, 98443, 109782, 116875, 30795, 30796, 30797, 30798, 30799, 30800, 30801, 30802, 30803, 30805, 31087, 31110, 32992, 66972, 67277, 98618, 105113, 109425, 115396, 30807, 30808, 30821, 30824, 31089, 31097, 32095, 35514, 60635, 64639, 64722, 65307, 67162, 67325, 67489, 73653, 78171, 78242, 78246, 78825, 78828, 79610, 79616, 98000, 98010",
+  "problems": [
+    "35362",
+    "65677",
+    "66597",
+    "66727",
+    "67474",
+    "78020",
+    "78266",
+    "98105",
+    "98365",
+    "98443",
+    "109782",
+    "116875",
+    "30795",
+    "30796",
+    "30797",
+    "30798",
+    "30799",
+    "30800",
+    "30801",
+    "30802",
+    "30803",
+    "30805",
+    "31087",
+    "31110",
+    "32992",
+    "66972",
+    "67277",
+    "98618",
+    "105113",
+    "109425",
+    "115396",
+    "30807",
+    "30808",
+    "30821",
+    "30824",
+    "31089",
+    "31097",
+    "32095",
+    "35514",
+    "60635",
+    "64639",
+    "64722",
+    "65307",
+    "67162",
+    "67325",
+    "67489",
+    "73653",
+    "78171",
+    "78242",
+    "78246",
+    "78825",
+    "78828",
+    "79610",
+    "79616",
+    "98000",
+    "98010"
+  ],
+  "id_block": [
+    "42101",
+    "42200"
+  ],
+  "status": "done",
+  "imported": [
+    "42101",
+    "42102",
+    "42103",
+    "42104",
+    "42105",
+    "42106",
+    "42107",
+    "42108",
+    "42109",
+    "42110",
+    "42111",
+    "42112",
+    "42113",
+    "42114",
+    "42115",
+    "42116",
+    "42117",
+    "42118",
+    "42119",
+    "42120",
+    "42121",
+    "42122",
+    "42123",
+    "42124",
+    "42125",
+    "42126",
+    "42127",
+    "42128",
+    "42129",
+    "42130",
+    "42131",
+    "42132",
+    "42133",
+    "42134",
+    "42135",
+    "42136",
+    "42137",
+    "42138",
+    "42139",
+    "42140",
+    "42141"
+  ],
+  "skipped": [
+    {
+      "ref": "60635",
+      "reason": "Doublon exact du 5902 (« La souris et le cube de fromage », même niveau 4e) : conservé."
+    },
+    {
+      "ref": "30799",
+      "reason": "Intégré à 42124 (même inégalité E ≤ 3V − 6, cas non connexe traité en complément). L'énoncé source est faux pour deux points reliés par un segment."
+    },
+    {
+      "ref": "79616",
+      "reason": "Doublon de 64639 (cas n = 5 et n quelconque), importé sous 42132 ; le cas n = 4 est importé séparément en 4e sous 42114."
+    },
+    {
+      "ref": "65677",
+      "reason": "Démonstration très longue (lemme à quatre cas, 5 étoiles) ; non reprise à ce niveau."
+    },
+    {
+      "ref": "66727",
+      "reason": "Solution source tronquée ; la partie b) (récurrence sur un graphe avec cycle) n'a pas pu être rédigée et vérifiée proprement."
+    },
+    {
+      "ref": "66972",
+      "reason": "Argument des « nuages » non rigoureux (points de contact pouvant coïncider) ; non importé."
+    },
+    {
+      "ref": "67277",
+      "reason": "Preuve longue avec trois figures, 5 étoiles ; non reprise."
+    },
+    {
+      "ref": "98365",
+      "reason": "Preuve longue reposant sur une figure et un argument de feuilles de forêt non rédigeable à ce niveau ; non importé."
+    },
+    {
+      "ref": "98443",
+      "reason": "Preuve renvoyant à 98365 et à une autre tâche (88042), 5 étoiles ; non importé."
+    },
+    {
+      "ref": "105113",
+      "reason": "Solution source tronquée et dépendante de la figure ; non vérifiée."
+    },
+    {
+      "ref": "65307",
+      "reason": "L'énoncé dépend d'une figure absente de la page (graphe des ruisseaux) et d'un calcul de probabilités ; non importé."
+    },
+    {
+      "ref": "73653",
+      "reason": "Problème de 5 étoiles avec cinq figures (parcours du cavalier sur le bord) ; non repris."
+    },
+    {
+      "ref": "78242",
+      "reason": "La construction du parcours de la tour n'est pas donnée dans la source (« se construit facilement ») ; non rédigée."
+    },
+    {
+      "ref": "78828",
+      "reason": "Théorème de Robbins : solution source tronquée, preuve non reprise."
+    },
+    {
+      "ref": "64722",
+      "reason": "Solution source incomplète (récurrence sur le produit des étiquettes) ; non reprise."
+    }
+  ],
+  "notes": "41 exercices importés (42101 à 42141). Erreurs de la source : 78266 omet « tous les points sont reliés » (faux pour deux segments disjoints), condition ajoutée ; 30797 (2E ≥ 3F) est faux pour un seul segment, hypothèses « d'un seul tenant » et « au moins trois points » ajoutées ; 30799 (E ≤ 3V − 6 pour tout graphe plan) est faux pour deux points reliés par un segment ; 31110 (E ≥ 2F) demande aussi un dessin d'un seul tenant ; 115396 : la condition « routes sans croisement » est inutile et a été supprimée, la connexité du réseau est explicitée ; 30824 n'avait pas de solution : rédigée et vérifiée ; 30805 : la source écrit une égalité là où il faut 2E ≥ ... (corrigé). Doublons avec la base : 30795 = 2021 (same_as, 3e/1re) ; 30800 = 5712 (same_as) ; 30796 voisin de 17831 (see_also) ; 30821 est la partie a) de 41451 (see_also) ; 31097 voisin de 2023 (see_also). Doublons entre unités : 78266 / 31098 (unité 3, arbres) ; 31089 / 30828 (unité 5, chemin hamiltonien d'un tournoi) ; 30808 et 30824 / 30806 (théorème d'Euler, autre unité). Vérifications par script : 42109 (chemin de 9 arêtes), 42110 (BFS, 280 positions, l'alternance est inaccessible), 42114 et 42132 (aucune paire répétée), 42113 (cycle hamiltonien des 54 carrés trouvé), 42139 (arbre à 85 points et 84 lignes), 42116 (décomposition), 42131 (simulation sur graphes cubiques).",
+  "updated": "2026-12-11"
+}

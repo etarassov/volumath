@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+<rect width="260" height="260" fill="#ffffff"/>
+<line x1="40" y1="220" x2="40" y2="40" stroke="#aaaaaa" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="40" y1="220" x2="220" y2="220" stroke="#aaaaaa" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="76" y1="220" x2="76" y2="40" stroke="#aaaaaa" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="40" y1="184" x2="220" y2="184" stroke="#aaaaaa" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="112" y1="220" x2="112" y2="40" stroke="#aaaaaa" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="40" y1="148" x2="220" y2="148" stroke="#aaaaaa" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="148" y1="220" x2="148" y2="40" stroke="#aaaaaa" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="40" y1="112" x2="220" y2="112" stroke="#aaaaaa" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="184" y1="220" x2="184" y2="40" stroke="#aaaaaa" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="40" y1="76" x2="220" y2="76" stroke="#aaaaaa" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="220" y1="220" x2="220" y2="40" stroke="#aaaaaa" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="40" y1="40" x2="220" y2="40" stroke="#aaaaaa" stroke-width="1" stroke-dasharray="4 4"/>
+<circle cx="40" cy="220" r="6" fill="#000000"/>
+<circle cx="220" cy="220" r="6" fill="#000000"/>
+<circle cx="220" cy="40" r="6" fill="#000000"/>
+<circle cx="40" cy="40" r="6" fill="#000000"/>
+<circle cx="76" cy="148" r="6" fill="#000000"/>
+<circle cx="112" cy="76" r="6" fill="#000000"/>
+<circle cx="148" cy="184" r="6" fill="#000000"/>
+<circle cx="184" cy="112" r="6" fill="#000000"/>
+</svg>

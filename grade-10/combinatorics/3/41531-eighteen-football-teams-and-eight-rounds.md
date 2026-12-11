@@ -7,7 +7,7 @@ difficulty: 3
 duration_min: 25
 tags: [graphe, double-comptage, tournoi, raisonnement-par-l-absurde, majoration]
 adapted_from: null
-see_also: []
+see_also: ["41913"]
 same_as: []
 created: 2026-12-11
 source:

@@ -7,7 +7,7 @@ difficulty: 4
 duration_min: 35
 tags: [graphe, cycle, parite, degre, demonstration]
 adapted_from: null
-see_also: []
+see_also: ["42302"]
 same_as: []
 created: 2026-12-11
 source:

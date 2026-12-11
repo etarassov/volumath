@@ -7,7 +7,7 @@ difficulty: 4
 duration_min: 35
 tags: [graphe, parite, degre, cube, demonstration]
 adapted_from: null
-see_also: []
+see_also: ["42012", "41914", "41916", "41932", "41936", "42109"]
 same_as: []
 created: 2026-09-19
 source:

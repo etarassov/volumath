@@ -7,7 +7,7 @@ difficulty: 4
 duration_min: 35
 tags: [parite, graphe, chemins, ponts, raisonnement-par-l-absurde]
 adapted_from: null
-see_also: []
+see_also: ["41818", "41822", "42012", "41914", "42107"]
 same_as: []
 created: 2026-09-18
 source:

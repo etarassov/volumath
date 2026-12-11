@@ -7,7 +7,7 @@ difficulty: 5
 duration_min: 35
 tags: [principe-des-tiroirs, disjonction-de-cas, graphe, demonstration]
 adapted_from: null
-see_also: ["11219"]
+see_also: ["11219", "42305", "42224", "41831"]
 same_as: []
 created: 2026-09-18
 source:
