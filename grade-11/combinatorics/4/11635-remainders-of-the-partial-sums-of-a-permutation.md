@@ -8,7 +8,7 @@ duration_min: 40
 tags: [restes, division-euclidienne, principe-des-tiroirs, permutations, raisonnement-par-l-absurde, partie-entiere]
 adapted_from: null
 see_also: []
-same_as: []
+same_as: ["41528"]
 created: 2026-10-01
 source:
   name: "POFM, envoi d'entraînement 2015-2016 n° 5 (pot-pourri)"

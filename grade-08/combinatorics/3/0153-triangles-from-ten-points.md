@@ -7,7 +7,7 @@ difficulty: 3
 duration_min: 20
 tags: [denombrement, triangle, alignement, choix, repetition]
 adapted_from: null
-see_also: []
+see_also: ["41403", "41423"]
 same_as: []
 created: 2026-09-18
 source:

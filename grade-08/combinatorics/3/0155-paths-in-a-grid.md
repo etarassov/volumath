@@ -7,7 +7,7 @@ difficulty: 3
 duration_min: 25
 tags: [denombrement, quadrillage, chemins, triangle-de-pascal, choix]
 adapted_from: null
-see_also: ["2405"]
+see_also: ["2405", "41321", "41450", "41539"]
 same_as: ["0401"]
 created: 2026-09-18
 source:

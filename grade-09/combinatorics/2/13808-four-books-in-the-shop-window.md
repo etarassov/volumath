@@ -7,7 +7,7 @@ difficulty: 2
 duration_min: 15
 tags: [denombrement, combinaisons]
 adapted_from: null
-see_also: []
+see_also: ["41415"]
 same_as: []
 created: 2026-10-01
 source:

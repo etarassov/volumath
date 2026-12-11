@@ -7,7 +7,7 @@ difficulty: 3
 duration_min: 30
 tags: [denombrement, combinaisons-avec-repetition, bijection, cloisons]
 adapted_from: null
-see_also: []
+see_also: ["41204", "41207", "41222"]
 same_as: []
 created: 2026-09-20
 source:

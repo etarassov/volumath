@@ -7,7 +7,7 @@ difficulty: 3
 duration_min: 30
 tags: [denombrement, bijection, puissances-de-deux, somme]
 adapted_from: null
-see_also: ["5204"]
+see_also: ["5204", "41205"]
 same_as: []
 created: 2026-09-20
 source:

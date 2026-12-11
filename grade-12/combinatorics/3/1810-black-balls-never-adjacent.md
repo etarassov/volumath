@@ -7,7 +7,7 @@ difficulty: 3
 duration_min: 30
 tags: [denombrement, combinaisons, boules, bijection]
 adapted_from: null
-see_also: []
+see_also: ["41243", "41244"]
 same_as: []
 created: 2026-09-19
 source:

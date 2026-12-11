@@ -7,7 +7,7 @@ difficulty: 3
 duration_min: 25
 tags: [denombrement, quadrillage, combinaisons, paires]
 adapted_from: null
-see_also: []
+see_also: ["41424", "41425", "41505"]
 same_as: []
 created: 2026-09-19
 source:

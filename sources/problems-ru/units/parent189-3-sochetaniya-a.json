@@ -1,0 +1,240 @@
+{
+  "unit": "parent189-3-sochetaniya-a",
+  "source": "problems-ru",
+  "title": "Сочетания и размещения (1), перестановки",
+  "files": [
+    "sources/originals/problems-ru/problems.json"
+  ],
+  "scope": "problèmes 65096, 65358, 65473, 65767, 65779, 66102, 66107, 73649, 78487, 78503, 78548, 78628, 79433, 97804, 97836, 97993, 98399, 98612, 104045, 104073, 105054, 105064, 105076, 109512, 109718, 109814, 109833, 111870, 115409, 116840, 30343, 30349, 30352, 30356, 30689, 30690, 30693, 30694, 30695, 30697, 30701, 30703, 30706, 30707, 30710, 30722, 30723, 30730, 30735, 30740, 30746, 30747, 30748, 30804, 31363, 31373, 34851, 34862, 34981, 35166, 35399, 35768, 58106, 58107, 58316, 60364, 60377, 60378, 60381, 60382, 60383, 60384, 60385, 60391, 60395, 60396, 60397, 60402, 60414",
+  "problems": [
+    "65096",
+    "65358",
+    "65473",
+    "65767",
+    "65779",
+    "66102",
+    "66107",
+    "73649",
+    "78487",
+    "78503",
+    "78548",
+    "78628",
+    "79433",
+    "97804",
+    "97836",
+    "97993",
+    "98399",
+    "98612",
+    "104045",
+    "104073",
+    "105054",
+    "105064",
+    "105076",
+    "109512",
+    "109718",
+    "109814",
+    "109833",
+    "111870",
+    "115409",
+    "116840",
+    "30343",
+    "30349",
+    "30352",
+    "30356",
+    "30689",
+    "30690",
+    "30693",
+    "30694",
+    "30695",
+    "30697",
+    "30701",
+    "30703",
+    "30706",
+    "30707",
+    "30710",
+    "30722",
+    "30723",
+    "30730",
+    "30735",
+    "30740",
+    "30746",
+    "30747",
+    "30748",
+    "30804",
+    "31363",
+    "31373",
+    "34851",
+    "34862",
+    "34981",
+    "35166",
+    "35399",
+    "35768",
+    "58106",
+    "58107",
+    "58316",
+    "60364",
+    "60377",
+    "60378",
+    "60381",
+    "60382",
+    "60383",
+    "60384",
+    "60385",
+    "60391",
+    "60395",
+    "60396",
+    "60397",
+    "60402",
+    "60414"
+  ],
+  "id_block": [
+    "41401",
+    "41500"
+  ],
+  "status": "done",
+  "imported": [
+    "41401",
+    "41402",
+    "41403",
+    "41404",
+    "41405",
+    "41406",
+    "41407",
+    "41408",
+    "41409",
+    "41410",
+    "41411",
+    "41412",
+    "41413",
+    "41414",
+    "41415",
+    "41416",
+    "41417",
+    "41418",
+    "41419",
+    "41420",
+    "41421",
+    "41422",
+    "41423",
+    "41424",
+    "41425",
+    "41426",
+    "41427",
+    "41428",
+    "41429",
+    "41430",
+    "41431",
+    "41432",
+    "41433",
+    "41434",
+    "41435",
+    "41436",
+    "41437",
+    "41438",
+    "41439",
+    "41440",
+    "41441",
+    "41442",
+    "41443",
+    "41444",
+    "41445",
+    "41446",
+    "41447",
+    "41448",
+    "41449",
+    "41450",
+    "41451",
+    "41452",
+    "41453",
+    "41454",
+    "41455",
+    "41456",
+    "41457",
+    "41458",
+    "41459"
+  ],
+  "skipped": [
+    {
+      "ref": "30693",
+      "reason": "doublon au même niveau de 0153 (4e, triangles avec 10 points dont jamais trois alignés)"
+    },
+    {
+      "ref": "60382",
+      "reason": "doublon au même niveau de 8470 (2de, triangles formés par n droites en position générale)"
+    },
+    {
+      "ref": "60383",
+      "reason": "doublon au même niveau de 5720 (3e, croisements des segments entre deux rangées de points, cas général inclus)"
+    },
+    {
+      "ref": "34981",
+      "reason": "doublon au même niveau de 0538 (2de, points de croisement des diagonales d'un polygone convexe)"
+    },
+    {
+      "ref": "60402",
+      "reason": "doublon au même niveau de 0402 (2de, nombres de six chiffres strictement décroissants)"
+    },
+    {
+      "ref": "30356",
+      "reason": "doublon au même niveau de 0527 (2de, répartir des personnes en paires ; 0527 demande davantage)"
+    },
+    {
+      "ref": "30710",
+      "reason": "doublon de 0155 (4e) et 0401 (2de) : chemins monotones dans un quadrillage, seules les dimensions changent ; la version générale 60395 est importée"
+    },
+    {
+      "ref": "60385",
+      "reason": "doublon au même niveau de 41417 (échanger des bonbons : choisir 5 parmi 7 et 5 parmi 9, mêmes outils, seuls les nombres changent)"
+    },
+    {
+      "ref": "60396",
+      "reason": "doublon au même niveau de 41311 (sauterelle dans le cube 10×10×10, problems.ru 30749)"
+    },
+    {
+      "ref": "30747",
+      "reason": "calcul à la main trop lourd (vingt-cinq termes à sommer) pour une seule idée de comptage ; réponse de la source illisible (image) ; non retenu"
+    },
+    {
+      "ref": "60414",
+      "reason": "énoncé illisible : l'identité à démontrer est une image absente de la copie locale (renvoie à 60413)"
+    },
+    {
+      "ref": "65473",
+      "reason": "preuve olympiade très longue (tri par blocs croissants), hors de portée d'un cercle ; non traité"
+    },
+    {
+      "ref": "78548",
+      "reason": "théorème de Dirac (graphes hamiltoniens) : preuve longue et hors programme ; non traité"
+    },
+    {
+      "ref": "78628",
+      "reason": "preuve de théorie des nombres sur permutations cycliques, trop technique ; non traité"
+    },
+    {
+      "ref": "97836",
+      "reason": "problème de processus (invariant de type monovariant) sans lien avec le dénombrement, preuve longue ; non traité"
+    },
+    {
+      "ref": "105054",
+      "reason": "solution renvoyée à la tâche 98434, absente de la copie locale ; non réglé"
+    },
+    {
+      "ref": "105064",
+      "reason": "la réponse n'est qu'une figure (disposition des nombres) sans démonstration disponible ; non réglé"
+    },
+    {
+      "ref": "115409",
+      "reason": "preuve de graphes (arbres, automorphismes) longue et hors programme ; non traité"
+    },
+    {
+      "ref": "116840",
+      "reason": "preuve de dynamique de permutation (fiches sur une bande) trop longue ; non traité"
+    },
+    {
+      "ref": "30804",
+      "reason": "graphes planaires (K11 bicolore) : hors programme de lycée ; non traité"
+    }
+  ],
+  "notes": "Source : 65358 (problems.ru) a été importé en probabilités (41458) car son esprit est l'espérance. 109833 : la source calcule 1 + 6·2 + 18·3 + 54·4 + 162·5 + 122·6 = 1845, la somme exacte est 1825 (conclusion inchangée) ; signalé dans source.reference de 41455. 35399 : l'énoncé ne dit pas si le groupe vide est permis, la réponse de la source est C(20,10), qui le compte ; précisé dans l'énoncé de 41449. Les identifiants 41456 et 41466 cités par l'ancienne agente dans see_also de 41417 et 41428 n'existaient pas : retirés. Paires internes : 41447 (60384, coffre) et 41448 (35166, questions du test) sont le même modèle (C(9,5) et C(10,4)), liées par see_also. Doublons possibles avec d'autres unités : 41311 (30749) / 60396 sauté ; 41450 (60395, chemins dans un quadrillage m×n) est la version générale de 0155/0401 (liés en see_also).",
+  "updated": "2026-12-11"
+}

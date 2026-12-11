@@ -7,7 +7,7 @@ difficulty: 2
 duration_min: 10
 tags: [denombrement, permutations, principe-multiplicatif]
 adapted_from: null
-see_also: []
+see_also: ["41307"]
 same_as: []
 created: 2026-10-01
 source:

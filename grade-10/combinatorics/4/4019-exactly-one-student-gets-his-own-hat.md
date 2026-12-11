@@ -7,7 +7,7 @@ difficulty: 4
 duration_min: 25
 tags: [denombrement, permutations, derangements, disjonction-de-cas]
 adapted_from: null
-see_also: []
+see_also: ["41333"]
 same_as: []
 created: 2026-09-19
 source:

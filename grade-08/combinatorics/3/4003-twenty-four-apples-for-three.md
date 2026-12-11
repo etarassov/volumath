@@ -7,7 +7,7 @@ difficulty: 3
 duration_min: 20
 tags: [denombrement, partage, somme-des-premiers-entiers]
 adapted_from: null
-see_also: []
+see_also: ["41206"]
 same_as: []
 created: 2026-09-19
 source:

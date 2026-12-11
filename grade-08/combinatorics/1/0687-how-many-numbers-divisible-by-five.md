@@ -7,7 +7,7 @@ difficulty: 1
 duration_min: 10
 tags: [denombrement, multiples, divisibilite]
 adapted_from: null
-see_also: []
+see_also: ["41625"]
 same_as: []
 created: 2026-09-19
 source:

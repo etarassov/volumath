@@ -8,7 +8,7 @@ duration_min: 20
 tags: [denombrement, ensembles, coloriage, principe-multiplicatif]
 adapted_from: null
 see_also: []
-same_as: []
+same_as: ["41219"]
 created: 2026-09-20
 source:
   name: "POFM, stage olympique de Valbonne 2017"
