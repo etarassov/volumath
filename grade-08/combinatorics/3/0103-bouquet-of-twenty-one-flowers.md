@@ -7,7 +7,7 @@ difficulty: 3
 duration_min: 20
 tags: [denombrement, principe-multiplicatif, cas-impossible]
 adapted_from: null
-see_also: []
+see_also: ["41206", "41222"]
 same_as: []
 created: 2026-09-18
 source:

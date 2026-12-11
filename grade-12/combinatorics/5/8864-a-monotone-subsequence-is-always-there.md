@@ -8,7 +8,7 @@ duration_min: 45
 tags: [principe-des-tiroirs, suites, sous-suite, monotonie, couples]
 adapted_from: null
 see_also: []
-same_as: []
+same_as: ["41653"]
 created: 2026-09-20
 source:
   name: "POFM, stage olympique de Valbonne 2025, cours de Groupe B, « Combinatoire : Révisions » (Maryam), d'après les stages de Valbonne 2018 et 2023"

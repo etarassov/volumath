@@ -7,7 +7,7 @@ difficulty: 4
 duration_min: 35
 tags: [denombrement, combinaisons, coefficient-binomial, permutations]
 adapted_from: null
-see_also: []
+see_also: ["41426"]
 same_as: []
 created: 2026-09-19
 source:

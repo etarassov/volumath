@@ -1,0 +1,259 @@
+{
+  "unit": "parent189-6-prochee",
+  "source": "problems-ru",
+  "title": "Классическая комбинаторика (прочее) et problèmes hors sous-thème",
+  "files": [
+    "sources/originals/problems-ru/problems.json"
+  ],
+  "scope": "problèmes 61498, 64517, 64595, 64628, 65344, 65345, 65515, 65550, 65841, 65883, 66576, 67320, 67412, 67444, 67459, 73627, 73697, 76447, 76449, 76531, 76535, 77913, 77985, 78097, 78178, 78596, 78599, 78714, 79545, 86513, 97885, 97910, 97920, 97963, 97994, 98333, 98366, 98376, 98387, 98400, 98442, 98498, 103880, 107636, 108803, 108978, 109436, 109634, 109703, 109770, 109805, 110065, 111880, 115360, 115450, 116441, 116634, 30778, 65858, 67032, 67331, 78627, 79405, 88217, 97762, 97936, 97983, 98070, 98160, 98331, 105135, 107776, 111804, 115987",
+  "problems": [
+    "61498",
+    "64517",
+    "64595",
+    "64628",
+    "65344",
+    "65345",
+    "65515",
+    "65550",
+    "65841",
+    "65883",
+    "66576",
+    "67320",
+    "67412",
+    "67444",
+    "67459",
+    "73627",
+    "73697",
+    "76447",
+    "76449",
+    "76531",
+    "76535",
+    "77913",
+    "77985",
+    "78097",
+    "78178",
+    "78596",
+    "78599",
+    "78714",
+    "79545",
+    "86513",
+    "97885",
+    "97910",
+    "97920",
+    "97963",
+    "97994",
+    "98333",
+    "98366",
+    "98376",
+    "98387",
+    "98400",
+    "98442",
+    "98498",
+    "103880",
+    "107636",
+    "108803",
+    "108978",
+    "109436",
+    "109634",
+    "109703",
+    "109770",
+    "109805",
+    "110065",
+    "111880",
+    "115360",
+    "115450",
+    "116441",
+    "116634",
+    "30778",
+    "65858",
+    "67032",
+    "67331",
+    "78627",
+    "79405",
+    "88217",
+    "97762",
+    "97936",
+    "97983",
+    "98070",
+    "98160",
+    "98331",
+    "105135",
+    "107776",
+    "111804",
+    "115987"
+  ],
+  "id_block": [
+    "41701",
+    "41800"
+  ],
+  "status": "done",
+  "imported": [
+    "41703",
+    "41705",
+    "41708",
+    "41709",
+    "41715",
+    "41718",
+    "41721",
+    "41722",
+    "41728",
+    "41729",
+    "41734",
+    "41740",
+    "41742",
+    "41751",
+    "41759",
+    "41760",
+    "41761",
+    "41762",
+    "41763",
+    "41764",
+    "41765",
+    "41766",
+    "41767",
+    "41768",
+    "41769",
+    "41770",
+    "41771",
+    "41772",
+    "41773",
+    "41774",
+    "41775",
+    "41776",
+    "41777",
+    "41778",
+    "41779",
+    "41780",
+    "41781",
+    "41782",
+    "41783",
+    "41784",
+    "41785",
+    "41786",
+    "41787"
+  ],
+  "skipped": [
+    {
+      "ref": "65883",
+      "reason": "Preuve par deux lemmes sur des « motifs » de sauts, trop technique pour le club ; non importé."
+    },
+    {
+      "ref": "67320",
+      "reason": "Démonstration asymptotique (récurrence de type Fibonacci sur le nombre de mélodies), trop technique ; non importé."
+    },
+    {
+      "ref": "78627",
+      "reason": "Démonstration longue et peu comptable (engendrer toutes les dispositions par échanges), sans énoncé réutilisable simple ; non importé."
+    },
+    {
+      "ref": "79405",
+      "reason": "Niveau olympique très élevé (minimum d'échanges autour d'une table, minoration délicate) ; non importé."
+    },
+    {
+      "ref": "78714",
+      "reason": "Démonstration par récurrence dont l'idée tient en une phrase, sans intérêt de comptage ; non importé."
+    },
+    {
+      "ref": "97885",
+      "reason": "Très difficile (comptage de cases battues, 20 pièces), énoncé abstrait ; non importé."
+    },
+    {
+      "ref": "97963",
+      "reason": "Cavalier sur une échelle infinie, preuve par coloration et décompte très longue ; non importé."
+    },
+    {
+      "ref": "97994",
+      "reason": "Graphe : 1988 villes, 4000 routes, existence d'un cycle court ; hors niveau et hors comptage ; non importé."
+    },
+    {
+      "ref": "98366",
+      "reason": "Cas n = 10 du problème 98376 (figures, niveau très élevé) ; non importé."
+    },
+    {
+      "ref": "98376",
+      "reason": "Triangle équilatéral découpé en cellules, maximum de cellules marquées : figures nombreuses et preuve très difficile ; non importé."
+    },
+    {
+      "ref": "98387",
+      "reason": "Maximum de diagonales sans point commun : demande une figure à redessiner pour la construction à 16 diagonales ; reporté, non importé."
+    },
+    {
+      "ref": "98442",
+      "reason": "Suite de Thue-Morse, estimations sur 1000 et 10^6 termes : preuve calculatoire longue ; non importé."
+    },
+    {
+      "ref": "98070",
+      "reason": "Retournement d'un paquet de cartes (5, 27, 17 et 26 opérations) : preuve très technique ; non importé."
+    },
+    {
+      "ref": "98160",
+      "reason": "Permutations d'un tableau par mouvements de lignes et colonnes (trois coups) : énoncé abstrait, preuve longue ; non importé."
+    },
+    {
+      "ref": "98331",
+      "reason": "Inégalités sur des nombres de chemins dans un réseau planaire (lemme de Lindström), hors niveau ; non importé."
+    },
+    {
+      "ref": "105135",
+      "reason": "Preuve par récurrence peu transparente sur le cinéma (échanges de voisins) ; non importé faute de temps pour la vérifier avec soin."
+    },
+    {
+      "ref": "107776",
+      "reason": "Énoncé ambigu (trajets et retours à la ville) et solution sans formule : non vérifiable proprement ; non importé."
+    },
+    {
+      "ref": "108803",
+      "reason": "Géométrie dans l'espace (distance entre arêtes opposées d'un tétraèdre régulier), sans comptage ; hors sujet ; non importé."
+    },
+    {
+      "ref": "109634",
+      "reason": "Comités de la Douma (double comptage avec inégalité de Cauchy), niveau très élevé ; non importé."
+    },
+    {
+      "ref": "109703",
+      "reason": "Segments d'un réseau triangulaire sans triangle : figure à redessiner et preuve par coloration délicate ; non importé."
+    },
+    {
+      "ref": "109805",
+      "reason": "Tournoi orienté sur 1001 villes : preuve de forte connexité par ensembles, très difficile ; non importé."
+    },
+    {
+      "ref": "110065",
+      "reason": "Triangles formés par trois familles de droites parallèles : figure et décompte difficile ; non importé."
+    },
+    {
+      "ref": "111880",
+      "reason": "Employés et buffet, réponse en fonction de x : niveau très élevé ; non importé."
+    },
+    {
+      "ref": "115360",
+      "reason": "Nombres « heureux » : arithmétique (exposants 0, 1, 2, 3, 4, 6, 8), hors thème combinatoire et très technique ; non importé."
+    },
+    {
+      "ref": "115987",
+      "reason": "Sages en colonne et chapeaux numérotés 1 à 1001 : stratégie très élaborée ; non importé."
+    },
+    {
+      "ref": "65858",
+      "reason": "Fourmi sur le dodécaèdre : preuve par recomposition de cycles, trop abstraite ; non importé."
+    },
+    {
+      "ref": "67331",
+      "reason": "Tablette de chocolat qui tourne : figure et énoncé à reconstruire, parties a) et b) difficiles à vérifier ; non importé."
+    },
+    {
+      "ref": "97762",
+      "reason": "Permutations avec a_k divisible par k : preuve par cycles, niveau élevé ; non importé."
+    },
+    {
+      "ref": "97936",
+      "reason": "Échanges d'appartements en deux jours : décomposition d'une permutation cyclique en deux symétries, trop abstrait ; non importé."
+    },
+    {
+      "ref": "107636",
+      "reason": "Variante du problème 98400 (cube de côté 10, sommes nulles, réponse -1) : même idée, même niveau, doublon au même niveau ; 98400 est importé (exercice 41787)."
+    }
+  ],
+  "notes": "Les problèmes 67444 (12 participants) et 67459 (100 participants) sont fusionnés dans l'exercice 41761 (deux questions). Le problème 98400 est importé en 41787 ; son jumeau 107636 est écarté. Doublons possibles avec d'autres unités ou le fonds : 77913 (Catalan, 20 points) relié par same_as à 5202 (poignées de main qui ne se croisent pas, 3e/2de) ; 116441 (10 villes) et 78596 (10 lignes de métro) sont le même graphe de Petersen (see_also) ; 76531 et 76535 forment une paire (réseau de bus, plan projectif d'ordre 2 puis 7) ; 41774 relié à 0154 (huit tours). Aucune erreur de source trouvée : toutes les réponses numériques ont été revérifiées par programme (61498 : 55252 ; 98498 : 68 ; 65515 : 6 poids ; 78599 : 14 partitions ; 64628 : formule vérifiée par force brute sur les mots de 3 lettres ; 67412 : longueurs 1, 3, 7 pour 1, 2, 3 chiffres ; 66576, 111804, 64517, 30778 etc.). Dans 98498 la solution du livre parle de « 16·2+2 » par motif, soit 34 ; elle est refaite ici avec le même résultat, 68.",
+  "updated": "2026-12-11"
+}

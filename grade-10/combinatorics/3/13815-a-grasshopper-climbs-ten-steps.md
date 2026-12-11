@@ -8,7 +8,7 @@ duration_min: 20
 tags: [denombrement, recurrence, fibonacci, escalier]
 adapted_from: null
 see_also: []
-same_as: []
+same_as: ["41633"]
 created: 2026-10-01
 source:
   name: "Coupe Animath de printemps 2018, éliminatoires"

@@ -7,7 +7,7 @@ difficulty: 3
 duration_min: 25
 tags: [denombrement, combinaisons, separateurs, equation-en-entiers]
 adapted_from: null
-see_also: []
+see_also: ["41205", "41221"]
 same_as: []
 created: 2026-09-19
 source:

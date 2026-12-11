@@ -8,7 +8,7 @@ duration_min: 20
 tags: [denombrement, diviseurs, decomposition-en-facteurs-premiers, puissances]
 adapted_from: null
 see_also: []
-same_as: []
+same_as: ["41212"]
 created: 2026-10-01
 source:
   name: "Coupe Animath d'automne 2016 (test de rentrée OFM), éliminatoires"

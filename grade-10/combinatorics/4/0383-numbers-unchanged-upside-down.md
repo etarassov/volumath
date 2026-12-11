@@ -8,7 +8,7 @@ duration_min: 25
 tags: [denombrement, chiffres, symetrie, principe-multiplicatif]
 adapted_from: null
 see_also: []
-same_as: []
+same_as: ["41631"]
 created: 2026-09-18
 source:
   name: "Малый мехмат МГУ, пособие для преподавателей (А. А. Аксёнов, А. А. Севастьянов)"

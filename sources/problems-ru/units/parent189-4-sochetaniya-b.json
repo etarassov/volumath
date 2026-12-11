@@ -1,0 +1,251 @@
+{
+  "unit": "parent189-4-sochetaniya-b",
+  "source": "problems-ru",
+  "title": "Сочетания и размещения (2)",
+  "files": [
+    "sources/originals/problems-ru/problems.json"
+  ],
+  "scope": "problèmes 60418, 60445, 64593, 64731, 64948, 65185, 65245, 65289, 65291, 65292, 65299, 65302, 65317, 65319, 65337, 65342, 65346, 65482, 65769, 65770, 65775, 65780, 65783, 65953, 66005, 66096, 66861, 67027, 67057, 67301, 73575, 73582, 73673, 73754, 76445, 78166, 78236, 78237, 78595, 78598, 79399, 79438, 79479, 79498, 88193, 97855, 97906, 97962, 98014, 98031, 98184, 103787, 104046, 107802, 109151, 109714, 110061, 110131, 111039, 111336, 111868, 111922, 115502, 116146, 116219, 116428, 116444, 116600, 116695, 116699, 116799, 116856, 116885, 116891, 116990, 30321, 30348, 30355, 30358",
+  "problems": [
+    "60418",
+    "60445",
+    "64593",
+    "64731",
+    "64948",
+    "65185",
+    "65245",
+    "65289",
+    "65291",
+    "65292",
+    "65299",
+    "65302",
+    "65317",
+    "65319",
+    "65337",
+    "65342",
+    "65346",
+    "65482",
+    "65769",
+    "65770",
+    "65775",
+    "65780",
+    "65783",
+    "65953",
+    "66005",
+    "66096",
+    "66861",
+    "67027",
+    "67057",
+    "67301",
+    "73575",
+    "73582",
+    "73673",
+    "73754",
+    "76445",
+    "78166",
+    "78236",
+    "78237",
+    "78595",
+    "78598",
+    "79399",
+    "79438",
+    "79479",
+    "79498",
+    "88193",
+    "97855",
+    "97906",
+    "97962",
+    "98014",
+    "98031",
+    "98184",
+    "103787",
+    "104046",
+    "107802",
+    "109151",
+    "109714",
+    "110061",
+    "110131",
+    "111039",
+    "111336",
+    "111868",
+    "111922",
+    "115502",
+    "116146",
+    "116219",
+    "116428",
+    "116444",
+    "116600",
+    "116695",
+    "116699",
+    "116799",
+    "116856",
+    "116885",
+    "116891",
+    "116990",
+    "30321",
+    "30348",
+    "30355",
+    "30358"
+  ],
+  "id_block": [
+    "41501",
+    "41600"
+  ],
+  "status": "done",
+  "imported": [
+    "41501",
+    "41502",
+    "41503",
+    "41504",
+    "41505",
+    "41506",
+    "41507",
+    "41508",
+    "41509",
+    "41510",
+    "41511",
+    "41512",
+    "41513",
+    "41514",
+    "41515",
+    "41516",
+    "41517",
+    "41518",
+    "41519",
+    "41520",
+    "41521",
+    "41522",
+    "41523",
+    "41524",
+    "41525",
+    "41526",
+    "41527",
+    "41528",
+    "41529",
+    "41530",
+    "41531",
+    "41532",
+    "41533",
+    "41534",
+    "41535",
+    "41536",
+    "41537",
+    "41538",
+    "41539",
+    "41540",
+    "41541",
+    "41542",
+    "41543",
+    "41544",
+    "41545",
+    "41546",
+    "41547",
+    "41548",
+    "41558",
+    "41560",
+    "41563",
+    "41564",
+    "41569",
+    "41570"
+  ],
+  "skipped": [
+    {
+      "ref": "60445",
+      "reason": "Démonstration par inclusion-exclusion sur des aires, qui renvoie à d'autres problèmes du site (58106, 58107) : hors sujet pour le club"
+    },
+    {
+      "ref": "64593",
+      "reason": "Jeu de paris sur 100 boîtes : les réponses sont des formules perdues à l'extraction et la preuve est trop longue pour être vérifiée proprement"
+    },
+    {
+      "ref": "65245",
+      "reason": "Problème de sommes de chiffres (suites n-bonnes), sans idée combinatoire : relève de l'arithmétique avancée, niveau 5"
+    },
+    {
+      "ref": "65302",
+      "reason": "Réponse sous forme de somme dont les formules sont perdues à l'extraction ; suite de 65299, trop lourd à vérifier"
+    },
+    {
+      "ref": "66861",
+      "reason": "Bijection entre rondes de danse et permutations : la preuve est trop délicate à rédiger au niveau des élèves"
+    },
+    {
+      "ref": "67057",
+      "reason": "Problème de géométrie (symétries centrales) avec majoration par C(2020,1010) : trop difficile à rédiger honnêtement ici"
+    },
+    {
+      "ref": "73673",
+      "reason": "Identité sur des coefficients binomiaux démontrée par dérivation de polynômes ; la formule de l'énoncé est perdue à l'extraction"
+    },
+    {
+      "ref": "73754",
+      "reason": "Parallélépipèdes déterminés par quatre points de l'espace : géométrie dans l'espace, réponse 29 non vérifiée"
+    },
+    {
+      "ref": "78166",
+      "reason": "Théorème de Sperner (antichaînes) : borne dont la formule est perdue et preuve de niveau 5+"
+    },
+    {
+      "ref": "78595",
+      "reason": "Pesées de boules radioactives : stratégies de recherche trop longues, non vérifiables dans le temps imparti"
+    },
+    {
+      "ref": "79438",
+      "reason": "Doublon exact de 13457 (vingt îles et 172 lignes de ferry, 3e), même niveau : ignoré. Note : l'exercice 13457 pourrait descendre en 4e"
+    },
+    {
+      "ref": "97906",
+      "reason": "Visites entre élèves : la non-existence en 6 soirs demande le théorème de Sperner ; sans cela il ne reste que la question de suffisance, trop mince"
+    },
+    {
+      "ref": "98184",
+      "reason": "Ensembles de 100 caractères à distance ≥ 51 (borne de Plotkin) : niveau 5-, hors programme du club"
+    },
+    {
+      "ref": "109151",
+      "reason": "Identité dont l'énoncé (somme de binomiaux) est perdu à l'extraction"
+    },
+    {
+      "ref": "109714",
+      "reason": "Quatre couleurs sur un tableau 100×100 : niveau 5, démonstration longue à vérifier"
+    },
+    {
+      "ref": "110131",
+      "reason": "Pesées de 17 pièces avec deux fausses : preuve par comptage des séquences, trop longue pour être rédigée sûrement"
+    },
+    {
+      "ref": "111336",
+      "reason": "Carrés parfaits obtenus par complications d'un nombre : estimations de grands nombres à 600 chiffres, trop technique"
+    },
+    {
+      "ref": "111868",
+      "reason": "Blitz de 2n+3 joueurs : solution trop longue qui s'appuie sur une figure"
+    },
+    {
+      "ref": "111922",
+      "reason": "Les deux nombres sont des formules binomiales perdues à l'extraction, et la preuve renvoie à la tâche 60413"
+    },
+    {
+      "ref": "115502",
+      "reason": "Ligne brisée de 37 segments : l'exemple à 9 droites repose sur une figure impossible à reconstruire de façon vérifiable (voir aussi 116428)"
+    },
+    {
+      "ref": "116428",
+      "reason": "Même problème que 115502 avec 31 segments : l'exemple de 9 droites n'est pas fourni en texte"
+    },
+    {
+      "ref": "116219",
+      "reason": "Nombre de sommes écrites une seule fois : preuve en deux temps (ordres totaux, coefficients) trop délicate à rédiger"
+    },
+    {
+      "ref": "116695",
+      "reason": "Nombre chromatique des triples d'un ensemble à 2^k éléments : niveau 5+, preuve longue"
+    },
+    {
+      "ref": "30321",
+      "reason": "Colorier une grille 2×2 : trop élémentaire (2^4), sans idée de dénombrement, déjà couvert par d'autres fiches"
+    }
+  ],
+  "notes": "Erreurs de source : 65780 (le corrigé écrit 252/2048 au dernier terme, il faut 252/1024, le résultat ≈ 1,707 est bon) ; 110061 (le corrigé écrit 106·105:2 = 5460, c'est 105·104:2 ; le raisonnement est refait avec 105 nombres) ; 65299 b) : réponse « 1 » valable seulement si les spectacles ont même effectif (non repris) ; 65317 : la question c) dépend d'une figure (non reprise), énoncé b) écrit « (6. 6) » pour (6, 6). 73575 : seule la question a) est reprise (b : formule perdue). 65769 et 65775 sont fusionnés dans 41510 (cas particulier hexagone et cas général). Doublons : 79438 identique à 13457 (3e) ; 41528 (97855) est la version à 100 nombres de 11635 (grade 11), liées par same_as. Paires de modèles : 41521 et 41535 (deux inconnus ont exactement 2 connaissances communes), 41503 et 41536 (placements sans attaque / tours), 41510, 41532 et 41404 (diagonales d'un polygone). Doublons entre unités : aucun repéré.",
+  "updated": "2026-12-11"
+}

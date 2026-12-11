@@ -7,7 +7,7 @@ difficulty: 4
 duration_min: 30
 tags: [probabilite, denombrement, combinaisons, polygone-regulier]
 adapted_from: null
-see_also: []
+see_also: ["41252"]
 same_as: []
 created: 2026-09-19
 source:

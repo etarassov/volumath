@@ -1,0 +1,227 @@
+{
+  "unit": "parent189-5-pravilo-proizvedeniya",
+  "source": "problems-ru",
+  "title": "Правило произведения, прочее (début)",
+  "files": [
+    "sources/originals/problems-ru/problems.json"
+  ],
+  "scope": "problèmes 30744, 31377, 34931, 35071, 35415, 35547, 35667, 58313, 60335, 60336, 60337, 60340, 60341, 60344, 60345, 60347, 60349, 60409, 60413, 60535, 60537, 60897, 64509, 64585, 64591, 65313, 65457, 65675, 65676, 73560, 73648, 76510, 77915, 78175, 78829, 78840, 79258, 79344, 79488, 97857, 97919, 98025, 98232, 98398, 98409, 98522, 98564, 98625, 102839, 102877, 102883, 103802, 103824, 104123, 105112, 109189, 109769, 111817, 111837, 115515, 115709, 115978, 30604, 32040, 32044, 32052, 34993, 35215, 35296, 58317, 60315, 60320, 60352, 60380, 60428, 60438, 60439, 61473, 61474",
+  "problems": [
+    "30744",
+    "31377",
+    "34931",
+    "35071",
+    "35415",
+    "35547",
+    "35667",
+    "58313",
+    "60335",
+    "60336",
+    "60337",
+    "60340",
+    "60341",
+    "60344",
+    "60345",
+    "60347",
+    "60349",
+    "60409",
+    "60413",
+    "60535",
+    "60537",
+    "60897",
+    "64509",
+    "64585",
+    "64591",
+    "65313",
+    "65457",
+    "65675",
+    "65676",
+    "73560",
+    "73648",
+    "76510",
+    "77915",
+    "78175",
+    "78829",
+    "78840",
+    "79258",
+    "79344",
+    "79488",
+    "97857",
+    "97919",
+    "98025",
+    "98232",
+    "98398",
+    "98409",
+    "98522",
+    "98564",
+    "98625",
+    "102839",
+    "102877",
+    "102883",
+    "103802",
+    "103824",
+    "104123",
+    "105112",
+    "109189",
+    "109769",
+    "111817",
+    "111837",
+    "115515",
+    "115709",
+    "115978",
+    "30604",
+    "32040",
+    "32044",
+    "32052",
+    "34993",
+    "35215",
+    "35296",
+    "58317",
+    "60315",
+    "60320",
+    "60352",
+    "60380",
+    "60428",
+    "60438",
+    "60439",
+    "61473",
+    "61474"
+  ],
+  "id_block": [
+    "41601",
+    "41700"
+  ],
+  "status": "done",
+  "imported": [
+    "41601",
+    "41602",
+    "41603",
+    "41604",
+    "41605",
+    "41606",
+    "41607",
+    "41608",
+    "41609",
+    "41610",
+    "41611",
+    "41612",
+    "41613",
+    "41614",
+    "41615",
+    "41616",
+    "41617",
+    "41618",
+    "41619",
+    "41620",
+    "41621",
+    "41622",
+    "41623",
+    "41624",
+    "41625",
+    "41626",
+    "41627",
+    "41628",
+    "41629",
+    "41630",
+    "41631",
+    "41632",
+    "41633",
+    "41634",
+    "41635",
+    "41636",
+    "41637",
+    "41638",
+    "41639",
+    "41640",
+    "41641",
+    "41642",
+    "41643",
+    "41644",
+    "41645",
+    "41646",
+    "41647",
+    "41648",
+    "41649",
+    "41650",
+    "41651",
+    "41652",
+    "41653",
+    "41654",
+    "41655",
+    "41656",
+    "41657",
+    "41658",
+    "41659",
+    "41660",
+    "41661",
+    "41662"
+  ],
+  "skipped": [
+    {
+      "ref": "60336",
+      "reason": "Trop élémentaire (nombres de téléphone à sept chiffres, 9·10⁶) et redondant avec les exercices 41609 et 41625."
+    },
+    {
+      "ref": "60409",
+      "reason": "Même type de problème que 35547 (lire un mot dans un escalier de lettres, importé en 41605) au même niveau : doublon au même niveau, on garde 41605."
+    },
+    {
+      "ref": "105112",
+      "reason": "Repris dans 41660 (point b) de 98522, même problème)."
+    },
+    {
+      "ref": "97919",
+      "reason": "Preuve de type Hall (sélection de représentants sur l'échiquier) trop longue et sans corrigé fiable à ce niveau ; non réglé dans le temps imparti."
+    },
+    {
+      "ref": "79258",
+      "reason": "Problème de niveau très élevé (réponse 2^15), corrigé non établi de façon fiable ; non réglé."
+    },
+    {
+      "ref": "78840",
+      "reason": "Invariant modulo 10 sur l'échiquier avec carrés 3×3 et 4×4 : hors thème dénombrement, corrigé non établi ; non réglé."
+    },
+    {
+      "ref": "98564",
+      "reason": "Résultat 4904 vérifié (formule 2(n²−n+2) confirmée par ordinateur pour n de 2 à 7), mais la démonstration de structure est trop longue pour être rédigée à ce niveau dans le temps imparti. À reprendre en priorité."
+    },
+    {
+      "ref": "98625",
+      "reason": "Table 4×4 de signes, algèbre linéaire sur F2, sans réponse dans la source ; non réglé."
+    },
+    {
+      "ref": "109189",
+      "reason": "Cordes d'un cercle et graphes d'intersection : hors thème, preuve de non-existence longue."
+    },
+    {
+      "ref": "109769",
+      "reason": "Hydre de Hercule (100 cous, N = 10) : preuve très longue, niveau trop élevé."
+    },
+    {
+      "ref": "111817",
+      "reason": "Bureaucrates et commissions : Ramsey avec seuil 17, preuve longue et sans réponse dans la source."
+    },
+    {
+      "ref": "111837",
+      "reason": "Tour de magie avec deux chiffres masqués (N = 101) : preuve d'optimalité trop longue."
+    },
+    {
+      "ref": "115515",
+      "reason": "Jeu des chapeaux et écharpes : preuve de la stratégie optimale trop longue."
+    },
+    {
+      "ref": "115709",
+      "reason": "Dépend des lettres Р et Ш des noms de nombres russes : non transposable en français."
+    },
+    {
+      "ref": "115978",
+      "reason": "Super-échecs 100×100 avec 20 pièces : preuve par choix probabiliste/glouton non établie ici."
+    },
+    {
+      "ref": "35215",
+      "reason": "Segments sur une droite, borne 1/k : analyse, hors dénombrement, preuve non établie ici."
+    }
+  ],
+  "notes": "Ids 41601 à 41662 écrits et construits (62 exercices, aucun avertissement pandoc ; vm.py check sans erreur sur ces fichiers). Problèmes fusionnés : 64585 et 64591 dans 41619 ; 98522 (a et b) contient aussi 105112 (41660) ; 60320 : seul le point a) est repris (41646), le point b) (formule (n+1)·2^n − 1) est laissé de côté ; 61474 : points a), b), c) repris (41657), pas le d). Erreurs de la source : 30604 (41644) : la réponse imprimée 2858 compte aussi n = 10000, la réponse correcte pour n < 10000 est 2857 ; 78829 (41643) : la condition « strictement inférieurs à x » a disparu du texte de problems.ru, rétablie d'après l'exemple K(5/2) = 3 et la réponse 9801. Doublons avec la base existante liés par same_as : 41631 / 0383 (demi-tour d'un nombre de 9 chiffres), 41633 / 13815 (escalier de dix marches), 41652 / 1011 (chiffres 1 et 2 et puissance de 2), 41653 / 8864 (suite monotone, cas n = 10). Hors unité : aucune paire suspecte détectée dans les autres unités. Reste à faire : 98564 (2×50), à reprendre.",
+  "updated": "2026-12-11"
+}

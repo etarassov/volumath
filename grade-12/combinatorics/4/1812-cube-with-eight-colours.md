@@ -8,7 +8,7 @@ duration_min: 40
 tags: [denombrement, symetrie, rotation, cube, factorielle]
 adapted_from: null
 see_also: []
-same_as: []
+same_as: ["41320"]
 created: 2026-09-19
 source:
   name: "Los Angeles Math Circle (UCLA), Advanced, Combinations and Pascal's Triangle"

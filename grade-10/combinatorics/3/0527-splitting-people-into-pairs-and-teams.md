@@ -7,8 +7,8 @@ difficulty: 3
 duration_min: 35
 tags: [denombrement, paires, equipes, combinaisons]
 adapted_from: null
-see_also: []
-same_as: []
+see_also: ["41202"]
+same_as: ["41201"]
 created: 2026-09-18
 source:
   name: "Малый мехмат МГУ, пособие для преподавателей"

@@ -7,7 +7,7 @@ difficulty: 2
 duration_min: 25
 tags: [diviseurs, nombre-de-diviseurs, decomposition-en-facteurs-premiers, nombres-premiers, denombrement]
 adapted_from: null
-see_also: ["13810"]
+see_also: ["13810", "41570"]
 same_as: []
 created: 2026-10-25
 source:

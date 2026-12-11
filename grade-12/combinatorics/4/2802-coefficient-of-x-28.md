@@ -7,7 +7,7 @@ difficulty: 4
 duration_min: 40
 tags: [denombrement, polynome, developpement, inclusion-exclusion]
 adapted_from: null
-see_also: []
+see_also: ["41216"]
 same_as: []
 created: 2026-09-19
 source:

@@ -7,7 +7,7 @@ difficulty: 2
 duration_min: 15
 tags: [denombrement, palindrome, chiffres]
 adapted_from: null
-see_also: ["4015"]
+see_also: ["4015", "41234"]
 same_as: []
 created: 2026-09-19
 source:

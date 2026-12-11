@@ -7,7 +7,7 @@ difficulty: 3
 duration_min: 20
 tags: [denombrement, chemins, quadrillage, codage]
 adapted_from: null
-see_also: ["5420"]
+see_also: ["5420", "41450"]
 same_as: ["0155"]
 created: 2026-09-18
 source:
