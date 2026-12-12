@@ -11,7 +11,7 @@ blocks:
     exercises: ["41450", "41221", "41442", "42005", "42323"]
   3:
     title: "Pour aller plus loin"
-    exercises: ["41443", "41449", "42310", "41830", "41547"]
+    exercises: ["41443", "41449", "42310", "41532", "41547"]
 ---
 
 ## Overview
@@ -25,8 +25,8 @@ villes et des routes, des enfants et leurs grands-pères, des lignes de bus et l
 Une fois la reformulation trouvée, la solution tient en quelques lignes.
 
 **Deux sortes d'exercices, mélangées.** Environ deux exercices de dénombrement pour un exercice
-de graphes. Les élèves n'ont jamais vu de graphe : le vocabulaire est donné au tableau dans la
-partie 1. Les exercices de graphes (les numéros 4, 8, 9, 12 et 13) sont placés entre les
+de graphes (dix et quatre). Les élèves n'ont jamais vu de graphe : le vocabulaire est donné au tableau dans la
+partie 1. Les exercices de graphes (les numéros 4, 8, 9 et 12) sont placés entre les
 autres.
 
 **Organisation.** Trois parties. Les deux premières sont pour tout le monde : neuf exercices,
@@ -95,7 +95,7 @@ sommet. Ne pas donner le lemme des poignées de main : c'est l'exercice 4.
 - Le 4 : chaque poignée de main est annoncée par les deux invités, donc la somme des nombres
   annoncés est le double du nombre de poignées de main ; une somme paire a un nombre pair de
   termes impairs. Écrire la conclusion au tableau : **la somme des degrés est le double du
-  nombre d'arêtes, et le nombre de sommets de degré impair est pair.** Elle resservira au 13.
+  nombre d'arêtes, et le nombre de sommets de degré impair est pair.**
 
 ## Block 2
 
@@ -153,11 +153,14 @@ nécessaire de les faire corriger tous.
   $k$ et $l$, et l'arrêt $\{k, l\}$ leur échappe ; neuf lignes n'en laissent qu'une, et chaque
   arrêt est desservi par deux lignes, donc par l'une des neuf. Même modèle que l'exercice 41447
   de la base (un cadenas par groupe de membres qui ne doit pas pouvoir ouvrir).
-- Le 13 : on raisonne par l'absurde, en supposant que chaque nombre de connaissances est
-  partagé par au plus trois élèves. Les nombres possibles vont de $68$ à $101$, soit $34$ valeurs,
-  et $3 \times 34 = 102$ : chaque valeur est prise par exactement trois élèves. Il y a alors $17$
-  valeurs impaires prises trois fois, soit $51$ élèves de degré impair, ce qui contredit
-  l'exercice 4.
+- Le 13 : $\binom{n}{4} + \frac{n(n-3)}{2} + 1$ parties ($4$, $11$, $25$, $50$ pour
+  $n = 4, 5, 6, 7$). On trace les diagonales une à une : une diagonale qui en coupe $m$ déjà
+  tracées est partagée en $m + 1$ segments, et chacun coupe une partie en deux. Donc chaque
+  diagonale ajoute une partie et chaque point de croisement en ajoute une. Reste à compter les
+  croisements, et c'est là la reformulation : **un point de croisement, c'est un choix de
+  quatre sommets** (les deux diagonales d'un quadrilatère convexe se coupent une fois), d'où
+  $\binom{n}{4}$. Faire d'abord dessiner $n = 4$ et $n = 5$ ; pour $n = 6$, prévenir que l'hexagone
+  régulier a trois diagonales concourantes, il faut le dessiner un peu de travers.
 - Le 14 : $\binom{2n}{n}^2$. Idée : un pas du chemin est une des quatre directions. Après
   rotation de $45^\circ$, un pas devient deux demi-pas indépendants, $\pm 1$ dans chaque
   coordonnée. Un chemin fermé de longueur $2n$ correspond à deux suites de $2n$ signes, chacune
