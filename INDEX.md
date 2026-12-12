@@ -690,7 +690,7 @@ Fichier produit par `python3 tools/vm.py index`. Ne pas modifier à la main.
 | ●●●○○ | 41815 | Un polyèdre à sept arêtes n'existe pas | [md](grade-08/combinatorics/3/41815-no-polyhedron-has-exactly-seven-edges.md) |
 | ●●●○○ | 41816 | Chevaliers et menteurs, amis et pairs | [md](grade-08/combinatorics/3/41816-knights-and-liars-friends-and-parity.md) |
 | ●●●○○ | 41817 | Trente équipes, quatre-vingt-deux matchs, deux conférences | [md](grade-08/combinatorics/3/41817-thirty-teams-eighty-two-games-two-conferences.md) |
-| ●●●○○ | 41818 | Dessiner d'un seul trait : le carré et ses diagonales | [md](grade-08/combinatorics/3/41818-drawing-in-one-stroke-the-square-and-its-diagonals.md) |
+| ●●●○○ | 41818 | Dessiner d'un seul trait : rectangle, pentagone, hexagone | [md](grade-08/combinatorics/3/41818-drawing-in-one-stroke-rectangle-pentagon-hexagon.md) |
 | ●●●○○ | 41906 | Chats et chattes à l'exposition | [md](grade-08/combinatorics/3/41906-cats-at-the-show.md) |
 | ●●●○○ | 41907 | Sept garçons qui ont au moins trois frères | [md](grade-08/combinatorics/3/41907-seven-boys-three-brothers.md) |
 | ●●●○○ | 41908 | Des villes qui ont au moins la moitié des routes | [md](grade-08/combinatorics/3/41908-degree-at-least-half-connected.md) |

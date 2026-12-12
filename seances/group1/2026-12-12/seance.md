@@ -64,7 +64,7 @@ séance :
 - **La parité des degrés** : le 3 b), le 6 (des élèves et leurs amis) et le 9 (dessiner d'un
   seul trait). Dans chaque cas, on compte les points d'où part un nombre impair de traits.
 - **Les paires** : le 7 b) et le 8. On compte avec l'ordre, puis on divise.
-- **Les parties d'un ensemble** : le 10 b) (descendre un escalier) et le 11 a) (la tour sur la
+- **Les parties d'un ensemble** : le 10 a) (descendre un escalier) et le 11 a) (la tour sur la
   bande) : chaque élément est « pris » ou « laissé », d'où une puissance de $2$.
 
 **Pas de division sans raison.** Chaque fois qu'on divise, faire dire aux élèves pourquoi :
@@ -137,12 +137,14 @@ ordre : $\binom{n}{2} = \dfrac{n(n-1)}{2}$.
   et chaque segment est compté deux fois, une fois par extrémité. **C'est exactement le calcul
   de l'exercice 3 a)** : $n$ points tous reliés forment un graphe où tous les degrés valent
   $n - 1$.
-- Le 9 : a) oui, b) non. Quand on dessine d'un seul trait, chaque passage par un point utilise
-  deux traits, un pour arriver et un pour repartir. Seuls le point de départ et le point
-  d'arrivée peuvent avoir un nombre impair de traits. Le carré avec ses diagonales a
-  exactement deux points de degré impair ($3$) : on part de l'un, on finit à l'autre.
-  L'hexagone avec toutes ses diagonales a six points de degré $5$ : impossible. Raconter les
-  sept ponts de Königsberg à la correction.
+- Le 9 : a) non, b) oui, c) non. Quand on dessine d'un seul trait, chaque passage par un point
+  utilise deux traits, un pour arriver et un pour repartir. Seuls le point de départ et le point
+  d'arrivée peuvent avoir un nombre impair de traits. Le rectangle avec ses diagonales a quatre
+  sommets de degré $3$ : impossible. Le pentagone avec toutes ses diagonales a cinq sommets de
+  degré $4$ : possible, en faisant le tour puis l'étoile $A \to C \to E \to B \to D \to A$.
+  L'hexagone avec toutes ses diagonales a six sommets de degré $5$ : impossible. Les croisements
+  de diagonales ont toujours un degré pair, ils ne changent rien. Raconter les sept ponts de
+  Königsberg à la correction.
 
 **Débrief à faire à la fin de la partie : « qu'ont en commun les exercices 3, 6, 8 et 9 ? »**
 Laisser les élèves répondre. Il faut arriver à : dans chaque cas, on compte des traits par
@@ -151,21 +153,25 @@ une parité (un nombre pair de points de degré impair).
 
 ## Block 4
 
-**À écrire au tableau : le même escalier, deux questions.** L'exercice 10 a) est classique :
-on note $u_n$ le nombre de façons de monter $n$ marches avec des sauts de une ou deux marches.
-Le dernier saut part de la marche $n - 1$ ou de la marche $n - 2$, donc
-$u_n = u_{n-1} + u_{n-2}$ : $1, 2, 3, 5, 8, 13, 21, 34, 55, 89$.
+**Le même escalier, deux questions.** La descente vient en premier, parce qu'elle se fait
+sans calcul dès qu'on voit le bon modèle. La montée demande une récurrence : ne pas l'écrire
+au tableau avant, c'est la question b) elle-même.
 
 **L'exercice.**
 
-- Le 10 a) : $89$. Pour la question b), les élèves essaient de nouveau une récurrence : les
+- Le 10 a) : $2^9 = 512$. Les élèves essaient souvent de compter les sauts un par un : les
   laisser chercher un peu, puis demander de combien de façons chaque marche peut être traitée.
-  En descente, chaque marche est soit « utilisée », soit « sautée », et ces choix sont libres :
-  $2^9 = 512$. Les élèves qui trouvent une formule en $2^n$ par récurrence ($v_n = 2 v_{n-1}$)
-  ont aussi raison.
-- Le message : **un même escalier, deux questions, deux modèles.** La question a) est une
-  suite de sauts, la question b) est le choix d'une partie de l'ensemble des marches. Il faut
-  se demander à chaque fois de quel problème connu on est proche.
+  En descente, chaque marche est soit « utilisée », soit « sautée », et ces choix sont libres.
+  Les élèves qui trouvent une formule en $2^n$ par récurrence ($v_n = 2 v_{n-1}$) ont aussi
+  raison.
+- Le 10 b) : $89$. Les élèves qui reprennent l'idée du a) voient vite qu'elle ne marche plus :
+  on ne peut pas sauter deux marches de suite. Les aider avec « d'où vient-on au dernier
+  saut ? ». Le dernier saut part de la marche $n - 1$ ou de la marche $n - 2$, donc
+  $u_n = u_{n-1} + u_{n-2}$ : $1, 2, 3, 5, 8, 13, 21, 34, 55, 89$. L'écrire au tableau à la
+  correction.
+- Le message : **un même escalier, deux questions, deux modèles.** La question a) est le choix
+  d'une partie de l'ensemble des marches, la question b) est une suite de sauts. Il faut se
+  demander à chaque fois de quel problème connu on est proche.
 - Garder cette idée de « partie d'un ensemble » pour l'exercice 11 a), où la même chose revient
   sur une bande de cases.
 
@@ -175,7 +181,7 @@ $u_n = u_{n-1} + u_{n-2}$ : $1, 2, 3, 5, 8, 13, 21, 34, 55, 89$.
 Le 11 est accessible à presque tous, le 14 est difficile.
 
 - Le 11 a) : $2^{28}$, parce que chaque case intermédiaire est visitée ou non (même modèle que
-  l'exercice 10 b)). Le 11 b) : $6$ cases intermédiaires parmi $28$, soit
+  l'exercice 10 a)). Le 11 b) : $6$ cases intermédiaires parmi $28$, soit
   $\binom{28}{6} = 376\,740$.
 - Le 12 : $56$ routes, une de moins que de villages. a) On part d'un village et on avance sans
   jamais faire demi-tour ; comme il n'y a qu'un itinéraire entre deux villages, on ne repasse

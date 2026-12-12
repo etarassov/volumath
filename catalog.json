@@ -16197,7 +16197,7 @@
     "created": "2026-12-11",
     "source": {
       "name": "problems.ru (МЦНМО)",
-      "reference": "problems.ru, задача 104123 ; кружок ВМШ при 57 школе, 7 класс, 2005/06, занятие 17 («Step by step»), задача 3. Le a) est le problème 13815 ; le b) est propre à cette version",
+      "reference": "problems.ru, задача 104123 ; кружок ВМШ при 57 школе, 7 класс, 2005/06, занятие 17 («Step by step»), задача 3. Le b) est le problème 13815 ; le a) est propre à cette version. Les deux questions sont inversées par rapport à la source, la descente étant la plus facile",
       "url": "https://problems.ru/view_problem_details_new.php?id=104123",
       "original_language": "ru",
       "local_copy": "sources/originals/problems-ru/details/104123.html"
@@ -16843,7 +16843,7 @@
   },
   {
     "id": "41818",
-    "title": "Dessiner d'un seul trait : le carré et ses diagonales",
+    "title": "Dessiner d'un seul trait : rectangle, pentagone, hexagone",
     "grade": 8,
     "theme": "combinatorics",
     "difficulty": 3,
@@ -16866,12 +16866,12 @@
     "created": "2026-12-11",
     "source": {
       "name": "problems.ru (МЦНМО)",
-      "reference": "problems.ru, задача 31092 ; Иванов С.В., Математический кружок, гл. 5 «Графы», задача 24 ; énoncé voisin : 35473",
+      "reference": "problems.ru, задача 31092 ; Иванов С.В., Математический кружок, гл. 5 «Графы», задача 24 ; énoncé voisin : 35473. Adapté : la source demande le carré et l'hexagone ; ici rectangle, pentagone et hexagone, pour qu'une des trois figures soit possible",
       "url": "https://problems.ru/view_problem_details_new.php?id=31092",
       "original_language": "ru",
       "local_copy": "sources/originals/problems-ru-192/details/31092.html"
     },
-    "path": "grade-08/combinatorics/3/41818-drawing-in-one-stroke-the-square-and-its-diagonals.md",
+    "path": "grade-08/combinatorics/3/41818-drawing-in-one-stroke-rectangle-pentagon-hexagon.md",
     "sections": [
       "Hints",
       "Solution",
