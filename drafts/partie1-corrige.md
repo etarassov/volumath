@@ -127,9 +127,7 @@ $$\ge \frac32 \cdot 3 - \frac14 \cdot 3 - \frac94 = \frac92 - \frac34 - \frac94 
 **4.4**
 
 1. Non : $a = 1$, $b = c = 10$.
-2. $f(a) = \frac{a}{3 - a}$ vérifie $f(1) = \frac12$ et $f'(1) = \frac34$. En réduisant au même dénominateur,
-
-$\frac{a}{3-a} - \frac12 - \frac34(a - 1) = \frac{3(a-1)^2}{4(3 - a)} \ge 0$.
+2. $f(a) = \frac{a}{3 - a}$ vérifie $f(1) = \frac12$ et $f'(1) = \frac34$. En réduisant au même dénominateur, $\frac{a}{3-a} - \frac12 - \frac34(a - 1) = \frac{3(a-1)^2}{4(3 - a)} \ge 0$.
 3. Multiplier $a, b, c$ par un même nombre ne change pas les fractions, donc on peut supposer $a + b + c = 3$. Alors $b + c = 3 - a$, et on additionne : $\ge \frac32 + \frac34(a + b + c - 3) = \frac32$.
 
 *Leçon :* une somme peut être vraie quand chaque terme est faux ; la tangente « répartit » les écarts. Et une inégalité homogène permet de choisir $a + b + c$. *Prépare : 9.*
